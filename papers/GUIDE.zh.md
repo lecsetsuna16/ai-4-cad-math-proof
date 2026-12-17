@@ -1,4 +1,4 @@
-# 九轮理论导读与审计入口
+# 十二轮理论导读与审计入口
 
 **主问题。** 同一份几何记录可能对应哪些真实设计？在指定任务、公差与记忆预算下，哪些差异必须保留，哪些能靠补测恢复？优先核对第 4 轮的程序计价、第 8 轮的几何实现和第 9 轮从程序到区间覆盖的推导。文末两处修订影响对原文的解读。
 
@@ -19,6 +19,10 @@ $C_R(M,\varepsilon)$ 是持久状态数至多 $M$ 时保证全部合法情况正
 7. [两片连续回缩](Research-07.md)。由分层式得[锁定后继和剩余匹配](../proofs/Fibers.lean)。每侧非固定前驱唯一时用权重 1、2。多对一时须保留内部竞争。[交换引理](../proofs/Reserve.lean) 只覆盖局部步骤。两片分类、参数化算法和次指数界另审，固定截低规则的完整分类仍开放。
 8. [表示、补测与记忆](Research-08.md)。直接回到 A₁，不能套无强制边的分层删边法。[补测判据](../proofs/InitialTests.lean) 用误差集合的笛卡尔积，极小冲突与横截集是经典思路。重点查[两层证书](../proofs/TwoLayers.lean)如何由[实际曲面](../proofs/SamplePatch.lean)实现，尤其是 $2^k$ 组冲突与静态、在线之差。
 9. [可行性与全解读数](Research-09.md)。回到第 2 轮标量判据，先分有解与无解，再对全部合法解共用读出。左右零空间是已有工具。重点查[共同读出](../proofs/EditVerdict.lean)如何转成[区间下界](../proofs/WindowTable.lean)。要留意命令范围、外部裕量承诺、窗口两端可同时达到，以及初始标签和最终读出能否复用。
+
+10. [可见命令与导出字段](Research-10.md)。从此轮开始，回答距离时可以看到命令和查询点。先审查[实际三维距离](../proofs/CutShell.lean)和[对全部命令的等价界](../proofs/VisibleCode.lean)，再核对[最少辅助字段](../proofs/ExportField.lean)中的严格不等号。10 位和 12 位对应两种不同的参数记录。
+11. [怎样选测](Research-11.md)。两次带噪的距离测量对应 11 位。检查误差加在参数上还是读数上。用[上界](../proofs/ShellPlan.lean)和[下界](../proofs/MinimaxPair.lean)对照窄开口实例，区分固定两测和自适应测量。比较[求解程序](../checks/SelectProbes.mjs)与[证书检查器](../checks/VerifyProbes.mjs)共用的 Z3 依赖。
+12. [怎样证明曲面没有漏测](Research-12.md)。[最近点偏移](../proofs/TiltProbe.lean)将实际探针联系到名义足点。[有限控制](../proofs/SectionBound.lean)依赖可逆样条矩阵和先验斜率界。审查[自适应下界](../proofs/AdaptiveRows.lean)时，要核对共同记录是否合法。[深坑反例](../proofs/HiddenPocket.lean)放宽了可变化的局部尺度。它和六次足够的命题使用不同的曲面族。
 
 ## 两处勘误与补证
 

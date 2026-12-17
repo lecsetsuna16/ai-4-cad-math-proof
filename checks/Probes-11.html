@@ -1,0 +1,67 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>同一份记录，两个未来答案</title><style>
+*{box-sizing:border-box}body{margin:0;background:#f7f7f4;color:#132f39;font:16px/1.65 system-ui,"Microsoft YaHei",sans-serif}main{max-width:960px;margin:auto;padding:28px 19px}h1{font-size:clamp(25px,4vw,38px);margin:3px 0}h2{font-size:19px;margin:0 0 10px}small,.hint{color:#4b6470;font-size:14px}.eyebrow{color:#116b69;font-weight:bold;letter-spacing:2px}p{margin:8px 0 14px}.row{display:flex;flex-wrap:wrap;align-items:center;gap:12px}.panel{background:white;border:1px solid #d6dede;border-radius:14px;padding:17px 20px;margin:14px 0}button,select{border:1px solid #97abad;background:white;color:#132f39;font:inherit;padding:6px 10px;border-radius:7px;cursor:pointer}button{color:white;background:#14535e}#status{font-weight:bold}#delta{font-variant-numeric:tabular-nums;font-size:24px;font-weight:bold}table{border-collapse:collapse;width:100%;white-space:nowrap;font-variant-numeric:tabular-nums}td,th{border-bottom:1px solid #dee6e6;text-align:right;padding:5px 12px}td:first-child,th:first-child{padding-left:0;text-align:left}th{font-size:14px;color:#506871}svg{width:100%;height:auto;display:block}input{max-width:230px;accent-color:#146f78}#record{overflow:auto}output{display:inline-block;min-width:62px;font-variant-numeric:tabular-nums}.one{color:#006966}.two{color:#ae471d}.muted{color:#647981}strong{font-weight:650}.foot{font-size:13px}
+</style>
+<main><div class="eyebrow">11　/　圆柱壳的开口</div>
+<h1>同一份记录，两个未来答案</h1>
+<p>先看开口缩窄后沿用旧测点的后果，再切换到“自动选择”。每种方案都展示一对对它最不利的设计。换方案时，这对设计也会随之改变。</p>
+<div class="row"><label>设计族　<select id="family"><option value="narrow">窄开口 · 3.25 mm</option><option value="original">原开口 · 6 mm</option><option value="floor">严格公差 · 3.25 mm</option><option value="switch">响应切换 · 4.8 mm</option><option value="short">小开口 · 1.8 mm</option></select></label>
+<label>布点　<select id="scheme"></select></label></div>
+<section class="panel"><div class="row"><h2>试改时，两件都能交出同一份记录</h2><span id="status"></span></div>
+<div id="params"></div><div id="record"></div><p class="hint">表格中的位置与距离以 mm 计。每次都允许 ±0.01 mm 误差。最后一列取两理想读数的中点，恰好相差 0.02 mm 时也能混同。</p></section>
+<section class="panel"><div class="row"><h2>未来查询能把两件分开多远</h2><span id="delta"></span></div>
+<div class="row"><label>命令 u　<input id="u" type="range" min="-1" max="1" step="0.001"><output id="ou"></output></label><label>高度 z　<input id="z" type="range" min="32" max="48" step="0.000001"><output id="oz"></output></label><button id="reset">跳到最大差</button></div>
+<svg viewBox="0 0 820 282" role="img" aria-label="两种设计的正面距离随查询高度的变化，竖线为当前查询" id="plot"></svg>
+<div id="read"></div><p id="bound"></p></section>
+<div class="hint">曲线画的是查询点到材料的距离。位置在正面母线 (40, 0, z)，开口越窄，曲线越低。曲线几乎重合时看数值。切换族的中心为 a + b u + g |u|，其余族为 a + b u。</div>
+<p class="foot muted">离线自构几何示例 · 读取已保存的最坏情形证书 · 显示按小数舍入，精确分数见 Probes-11.json · 达标按读取原始记录判定，未计额外量化误差。</p>
+</main><script>
+const db={"narrow":{"h":3.25,"eps":0.05,"groups":[{"label":"沿用原方案","tests":[["-1","42000"],["1","36000"]],"D":"2770","x":["39805","-575"],"y":["41200","800"]},{"label":"自动选择","tests":[["-17/32","41625"],["17/32","38375"]],"D":"640/17","x":["77601/2","-12960/17"],"y":["77601/2","-800"]},{"label":"均匀布点","tests":[["-17/32","39000"],["17/32","41000"]],"D":"31265/17","x":["38800","800"],"y":["39425","-7040/17"]},{"label":"删去第 1 次","tests":[["17/32","38375"]],"D":"2470","x":["40330","800"],"y":["41200","-800"]},{"label":"删去第 2 次","tests":[["-17/32","41625"]],"D":"2470","x":["39670","800"],"y":["38800","-800"]}]},"original":{"h":6,"eps":0.05,"groups":[{"label":"自动选择","tests":[["-1","42000"],["1","36000"]],"D":"20","x":["38800","-3199/4"],"y":["155279/4","-800"]},{"label":"均匀布点","tests":[["-1","39000"],["1","41000"]],"D":"2020","x":["159239/4","-841/4"],"y":["38800","800"]},{"label":"删去第 1 次","tests":[["1","36000"]],"D":"3220","x":["38800","800"],"y":["40420","-800"]},{"label":"删去第 2 次","tests":[["-1","42000"]],"D":"3220","x":["38800","-800"],"y":["40420","800"]}]},"floor":{"h":3.25,"eps":0.01,"groups":[{"label":"自动选择","tests":[["-1","38000"],["-1","41230"],["1","38000"],["1","41230"]],"D":"20","x":["41200","101/2"],"y":["164761/4","161/4"]},{"label":"均匀布点","tests":[["-1","38500"],["-1","39500"],["1","40500"],["1","41500"]],"D":"20","x":["156157/4","-3161/4"],"y":["78099/2","-800"]},{"label":"删去第 1 次","tests":[["-1","41230"],["1","38000"],["1","41230"]],"D":"1560","x":["323361/8","-159/8"],"y":["41200","-800"]},{"label":"删去第 2 次","tests":[["-1","38000"],["1","38000"],["1","41230"]],"D":"770","x":["326521/8","-3319/8"],"y":["41200","-800"]},{"label":"删去第 3 次","tests":[["-1","38000"],["-1","41230"],["1","41230"]],"D":"1560","x":["161679/4","81/4"],"y":["41200","800"]},{"label":"删去第 4 次","tests":[["-1","38000"],["-1","41230"],["1","38000"]],"D":"770","x":["41200","800"],"y":["163261/4","1659/4"]}]},"switch":{"h":4.8,"eps":0.05,"groups":[{"label":"自动选择","tests":[["-1","36600"],["0","1424501/35"],["1","1449001/35"]],"D":"20","x":["39300","-1399/4","-350"],"y":["78601/2","-350","-1323/4"]},{"label":"均匀布点","tests":[["-1","117200/3"],["0","40000"],["1","122800/3"]],"D":"2860/3","x":["40700","350","350"],"y":["162799/4","-3043/24","-3031/24"]},{"label":"删去第 1 次","tests":[["0","1424501/35"],["1","1449001/35"]],"D":"1420","x":["39300","350","-350"],"y":["39320","-350","350"]},{"label":"删去第 2 次","tests":[["-1","36600"],["1","1449001/35"]],"D":"720","x":["39300","-350","350"],"y":["40020","-350","-350"]},{"label":"删去第 3 次","tests":[["-1","36600"],["0","1424501/35"]],"D":"1420","x":["39300","-350","-350"],"y":["39320","350","350"]}]},"short":{"h":1.8,"eps":0.05,"groups":[{"label":"自动选择","tests":[["-1","39780"],["-1","41560"],["1","39780"],["1","41560"]],"D":"20","x":["636243/16","75/16"],"y":["636561/16","77/16"]},{"label":"均匀布点","tests":[["-1","38500"],["-1","39500"],["1","40500"],["1","41500"]],"D":"720","x":["41200","-800"],"y":["163361/4","-1759/4"]},{"label":"删去第 1 次","tests":[["-1","41560"],["1","39780"],["1","41560"]],"D":"1780","x":["38800","800"],"y":["158761/4","-359/4"]},{"label":"删去第 2 次","tests":[["-1","39780"],["1","39780"],["1","41560"]],"D":"1800","x":["77939/2","800"],"y":["81179/2","-800"]},{"label":"删去第 3 次","tests":[["-1","39780"],["-1","41560"],["1","41560"]],"D":"1780","x":["158759/4","361/4"],"y":["38800","-800"]},{"label":"删去第 4 次","tests":[["-1","39780"],["-1","41560"],["1","39780"]],"D":"1800","x":["81199/2","800"],"y":["77959/2","-800"]}]}}
+const el=id=>document.getElementById(id)
+const n=t=>{const [a,b=1]=String(t).split('/');return Number(a)/Number(b)}
+const fmt=(a,k=5)=>String(Number(a.toFixed(k)))
+const c=(p,u)=>p[0]+p[1]*u+(p[2]||0)*Math.abs(u)
+const val=(p,u,z)=>Math.max(0,F.h-Math.abs(z-c(p,u)))
+let F,G,X,Y,D
+function show(){
+ const u=+el("u").value,z=+el('z').value
+ el('ou').value=fmt(u);el('oz').value=fmt(z)
+ const a=val(X,u,z),b=val(Y,u,z)
+ el('delta').textContent=fmt(Math.abs(a-b),6)+' mm'
+ el('read').innerHTML='<strong class="one">甲　'+fmt(a,6)+' mm</strong>　<strong class="two">乙　'+fmt(b,6)+' mm</strong>'
+ const px=v=>50+745*(v-32)/16,py=v=>232-200*v/F.h
+ let s=''
+ for(let i=32;i<=48;i+=2)s+='<path stroke="#e3e9ec" d="M'+px(i)+' 20V232"/><text x="'+px(i)+'" y="254" text-anchor="middle">'+i+'</text>'
+ for(let a of [0,F.h/2,F.h])s+='<path stroke="#dbe3e5" d="M50 '+py(a)+'H795"/><text text-anchor="end" x="44" y="'+(5+py(a))+'">'+a+'</text>'
+ for(let [p,col,dash] of [[X,'#007c79',''],[Y,'#ba4e22','8 6']]){
+   const t=c(p,u),points=[32,t-F.h,t,t+F.h,48].map(v=>px(v)+','+py(val(p,u,v))).join(' ')
+   s+='<polyline stroke="'+col+'" stroke-width="3" stroke-dasharray="'+dash+'" fill="none" points="'+points+'"/><circle cx="'+px(z)+'" cy="'+py(val(p,u,z))+'" r="5" fill="'+col+'"/>'
+ }
+ s+='<path stroke="#314554" stroke-width="1.3" d="M'+px(z)+' 12V232"/><text x="420" y="277" text-anchor="middle">查询高度 z（mm）</text>'
+ el('plot').innerHTML='<g font-size="15" fill="#435762">'+s+'</g>'
+}
+function reset(){
+ const u=[-1,0,1].sort((a,b)=>Math.abs(c(X,b)-c(Y,b))-Math.abs(c(X,a)-c(Y,a)))[0]
+ el('u').value=u;el('z').value=c(X,u);show()
+}
+function choose(){
+ G=F.groups[+el('scheme').value]
+ X=G.x.map(t=>n(t)/1000);Y=G.y.map(t=>n(t)/1000);D=n(G.D)/1000
+ const pass=D<=2*F.eps
+ el('status').textContent=pass?'公差内可回答':'证书显示超差'
+ el('status').className=pass?'one':'two'
+ el('params').innerHTML='<span class="one">甲　('+X.map(a=>fmt(a,6)).join(', ')+')</span>　<span class="two">乙　('+Y.map(a=>fmt(a,6)).join(', ')+')</span><br><small>仅用于解释反例。选测程序看不到这两组真实参数。</small>'
+ el('record').innerHTML='<table><tr><th>命令 u</th><th>测点 z</th><th>甲理想值</th><th>乙理想值</th><th>共同记录</th></tr>'+G.tests.map(([v,w])=>{
+   const u=n(v),z=n(w)/1000,a=val(X,u,z),b=val(Y,u,z)
+   return '<tr>'+[u,z,a,b,(a+b)/2].map(x=>'<td>'+fmt(x,6)+'</td>').join('')+'</tr>'
+ }).join('')+'</table>'
+ el('bound').textContent='该方案的全域最大差为 '+fmt(D,7)+' mm，最小最坏误差为 '+fmt(D/2,7)+' mm。要求为 ±'+F.eps+' mm。'
+ reset()
+}
+function init(){
+ F=db[el('family').value]
+ el('scheme').innerHTML=F.groups.map((r,i)=>'<option value="'+i+'">'+r.label+'</option>').join('')
+ el('scheme').value=0;choose()
+}
+el('family').onchange=init;el('scheme').onchange=choose;el('u').oninput=show;el('z').oninput=show;el('reset').onclick=reset;init()
+</script></html>

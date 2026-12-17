@@ -1,0 +1,31 @@
+{"test":"independent 3D point-to-solid oracle","pairs":1800,"checked":180000,"peakError":5.773159728050814e-15}
+{"test":"changed angular origin","reparam":720}
+{"test":"finite joint record code vs translated-box formula","cases":72,"recordSets":1386,"impossible":30,"largest":12}
+{"test":"exact","eta":0,"lower":768,"max":932,"tiled":808,"bitL":10,"bitU":10}
+{"test":"noise in each parameter","eta":10,"lower":2090,"max":2357,"tiled":2186,"bitL":12,"bitU":12}
+{"test":"exact B-Rep without dependency","eps":50,"labels":"no decoder"}
+{"test":"exact B-Rep without dependency","eps":800,"labels":"infinite"}
+{"test":"exact B-Rep without dependency","eps":810,"labels":120}
+{"test":"exact B-Rep without dependency","eps":850,"labels":24}
+{"test":"exact B-Rep without dependency","eps":900,"labels":12}
+{"test":"exact B-Rep without dependency","eps":1000,"labels":6}
+{"test":"exact B-Rep without dependency","eps":2000,"labels":1}
+{"test":"exact B-Rep without dependency","eps":3000,"labels":1}
+{"test":"slope-only field","tags":17,"per":408,"labels":6936,"bits":13}
+{"test":"two different centres 1 micrometre apart","opposites":18496}
+{"test":"grid of front probes","h":6,"positionsPerCommand":3,"leastObservedRatio":1}
+{"test":"grid of front probes","h":1,"positionsPerCommand":9,"leastObservedRatio":0.75581}
+{"test":"grid of front probes","h":0.2,"positionsPerCommand":41,"leastObservedRatio":0.76744}
+{"test":"grid of front probes","h":0.11,"positionsPerCommand":74,"leastObservedRatio":0.76308}
+{"test":"grid of front probes","h":0.1,"positionsPerCommand":81,"leastObservedRatio":0.75527}
+{"test":"grid of front probes","h":0.05,"positionsPerCommand":161,"leastObservedRatio":0.7697}
+{"test":"near threshold","eps":0.125,"eta":0.109375,"lowerBits":13,"upperBits":13}
+{"test":"near threshold","eps":0.0625,"eta":0.05859375,"lowerBits":17,"upperBits":17}
+{"test":"near threshold","eps":0.03125,"eta":0.0302734375,"lowerBits":21,"upperBits":21}
+{"test":"near threshold","eps":0.015625,"eta":0.015380859375,"lowerBits":25,"upperBits":25}
+{"test":"near threshold","eps":0.0078125,"eta":0.00775146484375,"lowerBits":29,"upperBits":29}
+{"test":"near threshold","eps":0.00390625,"eta":0.0038909912109375,"lowerBits":33,"upperBits":33}
+{"test":"visible command previous menu","M":4,"best":5}
+{"test":"visible command previous menu","M":5,"best":5}
+{"test":"visible command previous menu","M":6,"best":3}
+{"status":"PASS"}

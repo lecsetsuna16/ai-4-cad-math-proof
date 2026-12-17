@@ -1,0 +1,12 @@
+{"node":"v24.24.0","solver":"Z3 version 4.13.4 - 64 bit","mode":"independent QF_LRA satisfiability + exact rational witnesses"}
+{"name":"original","status":"enough","actions":{"measurements":2,"nonzeroTrials":2},"D":"20","deletedD":["3220","3220"],"uniformD":"2020","pairs":7,"masterChecks":2,"maxChecks":7,"newUnsatChecks":8}
+{"name":"narrow","status":"enough","actions":{"measurements":2,"nonzeroTrials":2},"D":"640/17","deletedD":["2470","2470"],"uniformD":"31265/17","reuseD":"2770","pairs":10,"masterChecks":4,"maxChecks":10,"newUnsatChecks":12}
+{"name":"switch","status":"enough","actions":{"measurements":3,"nonzeroTrials":2},"D":"20","deletedD":["1420","720","1420"],"uniformD":"2860/3","pairs":9,"masterChecks":3,"maxChecks":9,"newUnsatChecks":11}
+{"name":"floor","status":"enough","actions":{"measurements":4,"nonzeroTrials":2},"D":"20","deletedD":["1560","770","1560","770"],"uniformD":"20","pairs":18,"masterChecks":6,"maxChecks":18,"newUnsatChecks":9}
+{"name":"short","status":"enough","actions":{"measurements":4,"nonzeroTrials":2},"D":"20","deletedD":["1780","1800","1780","1800"],"uniformD":"720","pairs":15,"masterChecks":2,"maxChecks":15,"newUnsatChecks":13}
+{"name":"limited","status":"budget-excluded","pairs":1,"masterChecks":0,"maxChecks":1,"newUnsatChecks":0}
+{"name":"impossible","status":"all-probes-impossible","pairs":2,"masterChecks":0,"maxChecks":1,"newUnsatChecks":0}
+{"name":"undecided","status":"search-inconclusive","pairs":10,"masterChecks":2,"maxChecks":10,"newUnsatChecks":0}
+{"name":"closed","status":"enough","actions":{"measurements":0,"nonzeroTrials":0},"D":"100","pairs":1,"masterChecks":0,"maxChecks":1,"newUnsatChecks":0}
+{"coding":"two exact command positions, +/-10 um each, 50 um answer","core":7520800,"outer":8985600,"lower":1176,"upper":1404,"bits":11}
+{"status":"PASS","pairs":73,"masterChecks":19,"maxChecks":72,"uniqueUnsatChecks":53}

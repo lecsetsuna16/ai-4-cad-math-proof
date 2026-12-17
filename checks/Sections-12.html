@@ -1,0 +1,130 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>测线之间还有什么？</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f3f5f2;color:#1f343a;font:16px/1.6 system-ui,"Microsoft YaHei",sans-serif}
+main{max-width:1160px;margin:auto;padding:26px 20px}.top{font-size:14px;font-weight:650;color:#13605c;letter-spacing:1.5px}
+h1{font-size:clamp(26px,4vw,42px);line-height:1.3;margin:6px 0 10px}p{margin:6px 0 13px}
+.row{display:flex;align-items:center;gap:16px;flex-wrap:wrap}.pair{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(300px,1fr);gap:14px;margin-top:16px}
+article{background:white;border:1px solid #d4dcda;border-radius:14px;padding:16px}h2{font-size:18px;margin:0 0 10px}
+select{font:inherit;color:inherit;background:white;border-radius:8px;border:1px solid #829995;padding:7px 13px}
+small,.hint{font-size:14px;color:#50636a}canvas,svg{display:block;width:100%;height:auto}canvas{background:#f7f7f2;border-radius:5px}
+#flag{font-size:23px;font-weight:680;margin-bottom:8px}.yes{color:#00635d}.no{color:#a13f1a}
+.scale{height:9px;width:142px;display:inline-block;border-radius:6px;background:linear-gradient(90deg,#2365b1,#faf8f0,#c34a26)}
+table{font-variant-numeric:tabular-nums;font-size:14px;width:100%;border-collapse:collapse}th,td{border-bottom:1px solid #dce0e0;text-align:right;padding:6px 4px}th{color:#4d6567}#table{overflow:auto}.cap{font-size:13px;color:#546a70}.bottom{margin-top:13px}.banner{margin-top:12px;border-left:4px solid #6d8986;padding-left:14px}#slice{font-variant-numeric:tabular-nums;font-weight:600}
+@media(max-width:880px){.pair{grid-template-columns:1fr}}
+</style><main>
+<div class="top">第十二轮　/　六个自由度的斜面</div>
+<h1>测线之间还有什么？</h1>
+<p>选择一套布点方案。成功时显示一件合成样品和直接解码结果。失败时切换到专门漏过该方案的两件曲面。</p>
+<div class="row"><label>起伏区　<select id="family"><option value="base">原位置</option><option value="moved">更换位置和结点间距</option></select></label>
+<label>方案　<select id="scheme"></select></label></div>
+<div class="pair"><article>
+<h2>俯视图　<span class="hint">颜色表示相对基准斜面的起伏</span></h2>
+<canvas width="1020" height="676" id="map" role="img" aria-label="平面俯视图，标出起伏区、实际扫描线和名义足点"></canvas>
+<div class="row hint"><span>−0.16　<span class="scale"></span>　+0.16 mm</span><span>● 探针位置　○ 名义足点　＋ 反例查询</span></div>
+<p class="cap">虚线框是已知的可动范围。探针与名义足点沿 x 相差 1.5 mm。真实最近点会随曲面移动。</p>
+<div class="row"><label>剖面位置　<input id="cut" type="range" min="0" max="240" step="0.125"></label><span id="slice"></span></div>
+<svg id="curve" viewBox="0 0 700 187" role="img" aria-label="选定位置沿着 y 方向的实际曲面高度变化"></svg>
+<div id="key" class="hint"></div>
+</article><article>
+<div id="flag"></div><p id="text"></p>
+<div id="table"></div>
+<p class="hint" id="reason"></p>
+<div class="banner" id="claim"></div>
+</article></div>
+<article class="bottom">
+<h2>没有局部尺度先验时，整个测量平面也可能看不见坑底</h2>
+<p>下面是另一个超出上述先验的例子。两件材料的深浅不同，周围的坑沿完全相同。所有允许的探针都能先碰到共有部分。即使没有读数误差，也无法从扫描平面分辨这两件材料。</p>
+<svg id="pocket" viewBox="0 0 900 235" role="img" aria-label="同一底面位置的浅坑和深坑剖面差异"></svg>
+<small>左图是穿过坑心、沿 y 方向的剖面。实际探针不在这个剖面内。右侧数值由三维距离证明给出。</small>
+</article>
+<p class="cap">坐标及误差单位均为毫米。离线图形仅作说明，显示数值经过舍入。原始有理数见 SectionProof-12.json 与 Decoder-12.jsonl。所有样例为自构造几何。</p>
+</main>
+<script>
+const db={"base":{"B":{"X":[24,40,56,72,88,104],"Y":[24,42,60,78,96]},"e":{"case":"base","readings":["1223/500","2567/1000","2427/1000","49/20","2559/1000","241/100"],"truth":["3/20","-1/5","9/50","1/10","-17/100","23/100"],"theta":["18/125","-189/1000","9/50","11/100","-7/40","239/1000"],"readingBound":"127112921359313/3214848000000000","uniformBound":"17490205003013/419328000000000","coeffMaxError":"11/1000","uniformBoundMM":0.0417100813754698,"fixturesChecked":5},"list":[{"name":"自动选测","S":[{"u":"0","x":"44","y":"93/2","point":["85/2","93/2","45"]},{"u":"0","x":"44","y":"147/2","point":["85/2","147/2","45"]},{"u":"0","x":"64","y":"93/2","point":["125/2","93/2","60"]},{"u":"0","x":"64","y":"147/2","point":["125/2","147/2","60"]},{"u":"0","x":"84","y":"93/2","point":["165/2","93/2","75"]},{"u":"0","x":"84","y":"147/2","point":["165/2","147/2","75"]}],"w":null},{"name":"等距扫描","S":[{"u":"0","x":"165/4","y":"75/2","point":["159/4","75/2","687/16"]},{"u":"0","x":"165/4","y":"225/2","point":["159/4","225/2","687/16"]},{"u":"0","x":"483/4","y":"75/2","point":["477/4","75/2","1641/16"]},{"u":"0","x":"483/4","y":"225/2","point":["477/4","225/2","1641/16"]},{"u":"0","x":"801/4","y":"75/2","point":["795/4","75/2","2595/16"]},{"u":"0","x":"801/4","y":"225/2","point":["795/4","225/2","2595/16"]}],"w":{"status":"collision","one":["0","1/4","0","0","0","0"],"other":"negative of one","v":"0","box":{"lo":"2498601/1000000","hi":"5/2","common":"4998601/2000000","ok":true},"future":{"u":"0","x":"44","y":"147/2","z":"44153/1024","gap":"1890625/10204208"}}},{"name":"切比雪夫点","S":[{"u":"0","x":"29359/1000","y":"4318/125","point":["27859/1000","4318/125","136077/4000"]},{"u":"0","x":"29359/1000","y":"10682/125","point":["27859/1000","10682/125","136077/4000"]},{"u":"0","x":"64","y":"4318/125","point":["125/2","4318/125","60"]},{"u":"0","x":"64","y":"10682/125","point":["125/2","10682/125","60"]},{"u":"0","x":"98641/1000","y":"4318/125","point":["97141/1000","4318/125","343923/4000"]},{"u":"0","x":"98641/1000","y":"10682/125","point":["97141/1000","10682/125","343923/4000"]}],"w":{"status":"collision","one":["1/4","0","0","0","0","0"],"other":"negative of one","v":"434281/81000000","box":{"lo":"498861/200000","hi":"626073/250000","common":"4998597/2000000","ok":true},"future":{"u":"0","x":"44","y":"93/2","z":"44153/1024","gap":"1890625/10204208"}}},{"name":"删掉第 1 点","S":[{"u":"0","x":"44","y":"147/2","point":["85/2","147/2","45"]},{"u":"0","x":"64","y":"93/2","point":["125/2","93/2","60"]},{"u":"0","x":"64","y":"147/2","point":["125/2","147/2","60"]},{"u":"0","x":"84","y":"93/2","point":["165/2","93/2","75"]},{"u":"0","x":"84","y":"147/2","point":["165/2","147/2","75"]}],"w":{"status":"collision","one":["1/4","-1/88","-11/262","1/524","1/524","-1/11528"],"other":"negative of one","v":"0","box":{"lo":"2498601/1000000","hi":"5/2","common":"4998601/2000000","ok":true},"future":{"u":"0","x":"44","y":"93/2","z":"11567779/268288","gap":"70078125/381928928"}}},{"name":"删掉第 2 点","S":[{"u":"0","x":"44","y":"93/2","point":["85/2","93/2","45"]},{"u":"0","x":"64","y":"93/2","point":["125/2","93/2","60"]},{"u":"0","x":"64","y":"147/2","point":["125/2","147/2","60"]},{"u":"0","x":"84","y":"93/2","point":["165/2","93/2","75"]},{"u":"0","x":"84","y":"147/2","point":["165/2","147/2","75"]}],"w":{"status":"collision","one":["-1/88","1/4","1/524","-11/262","-1/11528","1/524"],"other":"negative of one","v":"0","box":{"lo":"2498601/1000000","hi":"5/2","common":"4998601/2000000","ok":true},"future":{"u":"0","x":"44","y":"147/2","z":"11567779/268288","gap":"70078125/381928928"}}},{"name":"删掉第 3 点","S":[{"u":"0","x":"44","y":"93/2","point":["85/2","93/2","45"]},{"u":"0","x":"44","y":"147/2","point":["85/2","147/2","45"]},{"u":"0","x":"64","y":"147/2","point":["125/2","147/2","60"]},{"u":"0","x":"84","y":"93/2","point":["165/2","93/2","75"]},{"u":"0","x":"84","y":"147/2","point":["165/2","147/2","75"]}],"w":{"status":"collision","one":["-1/88","1/1936","1/4","-1/88","-1/88","1/1936"],"other":"negative of one","v":"0","box":{"lo":"2498601/1000000","hi":"5/2","common":"4998601/2000000","ok":true},"future":{"u":"0","x":"64","y":"93/2","z":"14404259/247808","gap":"70078125/352774048"}}},{"name":"删掉第 4 点","S":[{"u":"0","x":"44","y":"93/2","point":["85/2","93/2","45"]},{"u":"0","x":"44","y":"147/2","point":["85/2","147/2","45"]},{"u":"0","x":"64","y":"93/2","point":["125/2","93/2","60"]},{"u":"0","x":"84","y":"93/2","point":["165/2","93/2","75"]},{"u":"0","x":"84","y":"147/2","point":["165/2","147/2","75"]}],"w":{"status":"collision","one":["1/1936","-1/88","-1/88","1/4","1/1936","-1/88"],"other":"negative of one","v":"0","box":{"lo":"2498601/1000000","hi":"5/2","common":"4998601/2000000","ok":true},"future":{"u":"0","x":"64","y":"147/2","z":"14404259/247808","gap":"70078125/352774048"}}},{"name":"删掉第 5 点","S":[{"u":"0","x":"44","y":"93/2","point":["85/2","93/2","45"]},{"u":"0","x":"44","y":"147/2","point":["85/2","147/2","45"]},{"u":"0","x":"64","y":"93/2","point":["125/2","93/2","60"]},{"u":"0","x":"64","y":"147/2","point":["125/2","147/2","60"]},{"u":"0","x":"84","y":"147/2","point":["165/2","147/2","75"]}],"w":{"status":"collision","one":["1/524","-1/11528","-11/262","1/524","1/4","-1/88"],"other":"negative of one","v":"0","box":{"lo":"2498601/1000000","hi":"5/2","common":"4998601/2000000","ok":true},"future":{"u":"0","x":"84","y":"93/2","z":"19616419/268288","gap":"70078125/381928928"}}},{"name":"删掉第 6 点","S":[{"u":"0","x":"44","y":"93/2","point":["85/2","93/2","45"]},{"u":"0","x":"44","y":"147/2","point":["85/2","147/2","45"]},{"u":"0","x":"64","y":"93/2","point":["125/2","93/2","60"]},{"u":"0","x":"64","y":"147/2","point":["125/2","147/2","60"]},{"u":"0","x":"84","y":"93/2","point":["165/2","93/2","75"]}],"w":{"status":"collision","one":["-1/11528","1/524","1/524","-11/262","-1/88","1/4"],"other":"negative of one","v":"0","box":{"lo":"2498601/1000000","hi":"5/2","common":"4998601/2000000","ok":true},"future":{"u":"0","x":"84","y":"147/2","z":"19616419/268288","gap":"70078125/381928928"}}}]},"moved":{"B":{"X":[136,150,162,178,193,205],"Y":[46,62,75,90,108],"reuse":"base"},"e":{"case":"moved","readings":["61/25","643/250","97/40","49/20","2559/1000","2411/1000"],"truth":["3/20","-1/5","9/50","1/10","-17/100","23/100"],"theta":["147/1000","-19/100","179/1000","14/125","-7/40","237/1000"],"readingBound":"46713914667828351453591/1094789417867200000000000","uniformBound":"147517887752243128760773/3284368253601600000000000","coeffMaxError":"3/250","uniformBoundMM":0.044915148473523556,"fixturesChecked":5},"list":[{"name":"自动选测","S":[{"u":"0","x":"153","y":"261/4","point":["303/2","261/4","507/4"]},{"u":"0","x":"153","y":"345/4","point":["303/2","345/4","507/4"]},{"u":"0","x":"170","y":"261/4","point":["337/2","261/4","279/2"]},{"u":"0","x":"170","y":"345/4","point":["337/2","345/4","279/2"]},{"u":"0","x":"757/4","y":"261/4","point":["751/4","261/4","2463/16"]},{"u":"0","x":"757/4","y":"345/4","point":["751/4","345/4","2463/16"]}],"w":null},{"name":"沿用旧方案","S":[{"u":"0","x":"44","y":"93/2","point":["85/2","93/2","45"]},{"u":"0","x":"44","y":"147/2","point":["85/2","147/2","45"]},{"u":"0","x":"64","y":"93/2","point":["125/2","93/2","60"]},{"u":"0","x":"64","y":"147/2","point":["125/2","147/2","60"]},{"u":"0","x":"84","y":"93/2","point":["165/2","93/2","75"]},{"u":"0","x":"84","y":"147/2","point":["165/2","147/2","75"]}],"w":{"status":"collision","one":["1/4","0","0","0","0","0"],"other":"negative of one","v":"0","box":{"lo":"1248713/500000","hi":"5/2","common":"2498713/1000000","ok":true},"future":{"u":"0","x":"153","y":"261/4","z":"9448962869/75665408","gap":"151612828125/759505720064"}}},{"name":"等距扫描","S":[{"u":"0","x":"165/4","y":"75/2","point":["159/4","75/2","687/16"]},{"u":"0","x":"165/4","y":"225/2","point":["159/4","225/2","687/16"]},{"u":"0","x":"483/4","y":"75/2","point":["477/4","75/2","1641/16"]},{"u":"0","x":"483/4","y":"225/2","point":["477/4","225/2","1641/16"]},{"u":"0","x":"801/4","y":"75/2","point":["795/4","75/2","2595/16"]},{"u":"0","x":"801/4","y":"225/2","point":["795/4","225/2","2595/16"]}],"w":{"status":"collision","one":["1/4","0","0","0","0","0"],"other":"negative of one","v":"0","box":{"lo":"1248713/500000","hi":"5/2","common":"2498713/1000000","ok":true},"future":{"u":"0","x":"153","y":"261/4","z":"9448962869/75665408","gap":"151612828125/759505720064"}}},{"name":"切比雪夫点","S":[{"u":"0","x":"70311/500","y":"1377/25","point":["69561/500","1377/25","234933/2000"]},{"u":"0","x":"70311/500","y":"2473/25","point":["69561/500","2473/25","234933/2000"]},{"u":"0","x":"341/2","y":"1377/25","point":["169","1377/25","1119/8"]},{"u":"0","x":"341/2","y":"2473/25","point":["169","2473/25","1119/8"]},{"u":"0","x":"100189/500","y":"1377/25","point":["99439/500","1377/25","324567/2000"]},{"u":"0","x":"100189/500","y":"2473/25","point":["99439/500","2473/25","324567/2000"]}],"w":{"status":"collision","one":["1/4","0","0","0","0","0"],"other":"negative of one","v":"463761/83148800","box":{"lo":"498591/200000","hi":"500893/200000","common":"249871/100000","ok":true},"future":{"u":"0","x":"153","y":"261/4","z":"9448962869/75665408","gap":"151612828125/759505720064"}}},{"name":"删掉第 1 点","S":[{"u":"0","x":"153","y":"345/4","point":["303/2","345/4","507/4"]},{"u":"0","x":"170","y":"261/4","point":["337/2","261/4","279/2"]},{"u":"0","x":"170","y":"345/4","point":["337/2","345/4","279/2"]},{"u":"0","x":"757/4","y":"261/4","point":["751/4","261/4","2463/16"]},{"u":"0","x":"757/4","y":"345/4","point":["751/4","345/4","2463/16"]}],"w":{"status":"collision","one":["1/4","-165/14012","-163/3296","26895/11545888","15/6592","-2475/23091776"],"other":"negative of one","v":"0","box":{"lo":"1248713/500000","hi":"5/2","common":"2498713/1000000","ok":true},"future":{"u":"0","x":"153","y":"261/4","z":"69576290621737/557158371328","gap":"1105996852640625/5592581619399424"}}},{"name":"删掉第 2 点","S":[{"u":"0","x":"153","y":"261/4","point":["303/2","261/4","507/4"]},{"u":"0","x":"170","y":"261/4","point":["337/2","261/4","279/2"]},{"u":"0","x":"170","y":"345/4","point":["337/2","345/4","279/2"]},{"u":"0","x":"757/4","y":"261/4","point":["751/4","261/4","2463/16"]},{"u":"0","x":"757/4","y":"345/4","point":["751/4","345/4","2463/16"]}],"w":{"status":"collision","one":["-377/37356","1/4","61451/30781344","-163/3296","-1885/20520896","15/6592"],"other":"negative of one","v":"0","box":{"lo":"1248713/500000","hi":"5/2","common":"2498713/1000000","ok":true},"future":{"u":"0","x":"153","y":"345/4","z":"2132049801225/17073385472","gap":"33515056140625/171377307934976"}}},{"name":"删掉第 3 点","S":[{"u":"0","x":"153","y":"261/4","point":["303/2","261/4","507/4"]},{"u":"0","x":"153","y":"345/4","point":["303/2","345/4","507/4"]},{"u":"0","x":"170","y":"345/4","point":["337/2","345/4","279/2"]},{"u":"0","x":"757/4","y":"261/4","point":["751/4","261/4","2463/16"]},{"u":"0","x":"757/4","y":"345/4","point":["751/4","345/4","2463/16"]}],"w":{"status":"collision","one":["-39/4156","6435/14558468","1/4","-165/14012","-15/1304","2475/4567912"],"other":"negative of one","v":"0","box":{"lo":"1248713/500000","hi":"5/2","common":"2498713/1000000","ok":true},"future":{"u":"0","x":"170","y":"261/4","z":"75770449858169/550543025888","gap":"1105996852640625/5526178849168154"}}},{"name":"删掉第 4 点","S":[{"u":"0","x":"153","y":"261/4","point":["303/2","261/4","507/4"]},{"u":"0","x":"153","y":"345/4","point":["303/2","345/4","507/4"]},{"u":"0","x":"170","y":"261/4","point":["337/2","261/4","279/2"]},{"u":"0","x":"757/4","y":"261/4","point":["751/4","261/4","2463/16"]},{"u":"0","x":"757/4","y":"345/4","point":["751/4","345/4","2463/16"]}],"w":{"status":"collision","one":["4901/12937628","-39/4156","-377/37356","1/4","1885/4059352","-15/1304"],"other":"negative of one","v":"0","box":{"lo":"1248713/500000","hi":"5/2","common":"2498713/1000000","ok":true},"future":{"u":"0","x":"170","y":"345/4","z":"2321861663993/16870666912","gap":"33515056140625/169342482379246"}}},{"name":"删掉第 5 点","S":[{"u":"0","x":"153","y":"261/4","point":["303/2","261/4","507/4"]},{"u":"0","x":"153","y":"345/4","point":["303/2","345/4","507/4"]},{"u":"0","x":"170","y":"261/4","point":["337/2","261/4","279/2"]},{"u":"0","x":"170","y":"345/4","point":["337/2","345/4","279/2"]},{"u":"0","x":"757/4","y":"345/4","point":["751/4","345/4","2463/16"]}],"w":{"status":"collision","one":["39/23279","-6435/81546337","-1039/23279","171435/81546337","1/4","-165/14012"],"other":"negative of one","v":"0","box":{"lo":"1248713/500000","hi":"5/2","common":"2498713/1000000","ok":true},"future":{"u":"0","x":"757/4","y":"261/4","z":"92053747193177/605400005888","gap":"1105996852640625/6076816071601904"}}},{"name":"删掉第 6 点","S":[{"u":"0","x":"153","y":"261/4","point":["303/2","261/4","507/4"]},{"u":"0","x":"153","y":"345/4","point":["303/2","345/4","507/4"]},{"u":"0","x":"170","y":"261/4","point":["337/2","261/4","279/2"]},{"u":"0","x":"170","y":"345/4","point":["337/2","345/4","279/2"]},{"u":"0","x":"757/4","y":"261/4","point":["751/4","261/4","2463/16"]}],"w":{"status":"collision","one":["-4901/72467527","39/23279","391703/217402581","-1039/23279","-377/37356","1/4"],"other":"negative of one","v":"0","box":{"lo":"1248713/500000","hi":"5/2","common":"2498713/1000000","ok":true},"future":{"u":"0","x":"757/4","y":"345/4","z":"2820841893785/18551686912","gap":"33515056140625/186216035820496"}}}]}}
+const $=s=>document.getElementById(s)
+const n=t=>{const [x,y=1]=String(t).split('/');return Number(x)/Number(y)}
+const fmt=(v,k=4)=>String(Number(n(v).toFixed(k)))
+const range=m=>Array.from({length:m},(_,j)=>j)
+const path=(pairs,col,extra='')=>'<polyline points="'+pairs.map(p=>p.join(',')).join(' ')+'" fill="none" stroke="'+col+'" stroke-width="3" '+extra+'/>'
+const text=(x,y,s,col='#48646b',size=16)=>'<text x="'+x+'" y="'+y+'" fill="'+col+'" font-size="'+size+'">'+s+'</text>'
+function row(T,t){
+ let a=T.slice(1).map((r,i)=>+(T[i]<=t&&t<r))
+ for(let j=1;j<=2;j++)a=a.slice(1).map((_,i)=>a[i]*(t-T[i])/(T[i+j]-T[i])+a[i+1]*(T[i+j+1]-t)/(T[i+j+1]-T[i+1]))
+ return a
+}
+let B,G,O,A,F,first,second
+const val=(r,t,M)=>r.reduce((s,x,i)=>s+x*(t[0]*M[2*i]+t[1]*M[2*i+1]),0)
+const ctx=$('map').getContext('2d')
+function draw(){
+ const W=960,H=600,xp=x=>42+4*x,yp=y=>628-4*y
+ const xs=range(W).map(i=>row(B.X,(i+.5)/4)),ys=range(H).map(j=>row(B.Y,150-(j+.5)/4))
+ let pic=ctx.createImageData(W,H)
+ for(let j=0;j<H;j++)for(let i=0;i<W;i++){
+  const a=val(xs[i],ys[j],first),k=Math.min(1,Math.abs(a)/.16),t=(i+j*W)*4
+  pic.data[t]=250-(a<0?215:55)*k;pic.data[t+1]=248-(a<0?147:174)*k;pic.data[t+2]=240-(a<0?63:202)*k;pic.data[t+3]=255
+ }
+ ctx.clearRect(0,0,1020,676);ctx.putImageData(pic,42,28)
+ ctx.font='22px sans-serif';ctx.fillStyle='#48646b';ctx.lineWidth=1
+ ctx.strokeStyle='#b8c6c5';ctx.strokeRect(42,28,W,H)
+ for(let i=0;i<=240;i+=40)ctx.fillText(i,xp(i)-14,655)
+ for(let i=0;i<=150;i+=30)ctx.fillText(i,1,yp(i)+6)
+ ctx.setLineDash([8,8]);ctx.strokeStyle='#718588';ctx.lineWidth=2
+ ctx.strokeRect(xp(B.X[0]),yp(B.Y.at(-1)),4*(B.X.at(-1)-B.X[0]),4*(B.Y.at(-1)-B.Y[0]));ctx.setLineDash([])
+ const line=(x1,y1,x2,y2,c,w)=>{ctx.beginPath();ctx.moveTo(x1,y1);ctx.lineTo(x2,y2);ctx.strokeStyle=c;ctx.lineWidth=w;ctx.stroke()}
+ for(let x of new Set(O.S.map(s=>n(s.point[0]))))line(xp(x),28,xp(x),628,'#334950',2)
+ for(const s of O.S)for(const open of [false,true]){
+   ctx.fillStyle=open?'#fff':'#122c39';ctx.strokeStyle=open?'#122c39':'#fff';ctx.lineWidth=2
+   ctx.beginPath();ctx.arc(xp(n(open?s.x:s.point[0])),yp(n(s.y)),open?4.6:6.2,0,Math.PI*2);ctx.fill();ctx.stroke()
+ }
+ if(A){
+   const X=xp(n(A.future.x)),Y=yp(n(A.future.y))
+   for(let [col,w] of [['#fff',8],['#941733',4]]){line(X-12,Y,X+12,Y,col,w);line(X,Y-12,X,Y+12,col,w)}
+ }
+ F=ctx.getImageData(0,0,1020,676)
+ slice()
+}
+function slice(){
+ ctx.putImageData(F,0,0)
+ const x=+$('cut').value
+ ctx.fillStyle='#ae7423';ctx.fillRect(41+4*x,28,2,600)
+ $('slice').textContent='x = '+fmt(x)+' mm'
+ let v=''
+ for(let y=0;y<=150;y+=30)v+=text(60+y*4,178,y)
+ for(let j of [-.15,0,.15])v+='<path d="M63 '+(87-440*j)+'H663" stroke="#c7d4d4"/>'+text(12,92-440*j,j)
+ const r=row(B.X,x)
+ for(let [M,col,dash] of [[first,'#176c79',''],[second,'#bc5028','stroke-dasharray="7 4"']])
+ v+=path(range(601).map(i=>[63+i,87-440*val(r,row(B.Y,i/4),M)]),col,dash)
+ $('curve').innerHTML=v+text(675,178,'y')
+}
+function change(){
+ O=G.list[+$('scheme').value];A=O.w
+ first=(A?A.one:G.e.truth).map(n);second=A?first.map(x=>-x):G.e.theta.map(n)
+ $('cut').value=n(A?A.future.x:O.S[2].x)
+ const hi=A?A.future:null
+ $('flag').textContent=A?'有漏检反例':'六个读数足够';$('flag').className=A?'no':'yes'
+ $('text').textContent=A?'两件曲面可以逐项给出下表最后一列的共同记录。每次允许 ±0.01 mm 误差。':'一件样品的合成记录。解码器只接收公开先验和下表读数。每次允许 ±0.01 mm 误差。'
+ $('table').innerHTML='<table><tr><th>点</th><th>x</th><th>y</th><th>z</th><th>'+(A?'共同读数':'距离读数')+'</th></tr>'+O.S.map((s,i)=>'<tr><td>'+(1+i)+'</td>'+s.point.map(e=>'<td>'+fmt(e)+'</td>').join('')+'<td>'+fmt(A?A.box.common:G.e.readings[i],7)+'</td></tr>').join('')+'</table>'
+ $('reason').textContent=A?'两件的全部理想读数都在 ['+fmt(A.box.lo,6)+', '+fmt(A.box.hi,6)+'] mm 内，所以该共同记录确实可出现。':'此样品的控制系数最大误差为 '+fmt(G.e.coeffMaxError)+' mm。地图和剖面依据真实曲面参数绘制。'
+ $('claim').innerHTML=A?'在 <strong>('+[hi.x,hi.y,hi.z].map(t=>fmt(t,7)).join(', ')+')</strong> 处，两件的真实答案至少相差 <strong>'+fmt(Math.floor(n(hi.gap)*10000)/10000)+' mm</strong>，超过两倍公差 0.10 mm。查询坐标按小数显示，证明使用精确分数。':'对整个设计族，直接解码后的三维距离最坏误差上界为 <strong>'+fmt(Math.ceil(n(G.e.uniformBound)*1e5)/1e5,5)+' mm</strong>。含控制系数取整误差。'
+ $('key').textContent=A?'实线表示第一件的起伏，虚线表示第二件。地图绘制第一件。':'实线表示原件起伏，虚线表示解码得到的近似曲面。'
+ draw()
+}
+function init(){
+ G=db[$('family').value];B=G.B
+ $('scheme').innerHTML=G.list.map((r,i)=>'<option value="'+i+'">'+r.name+'</option>').join('')
+ $('scheme').value=0;change()
+}
+function pocket(){
+ const fade=(x,a,b)=>{const t=Math.min(1,Math.max(0,(Math.abs(x)-a)/(b-a)));return 1-3*t*t+2*t*t*t}
+ let s=''
+ for(const j of [0,.04,.25])s+='<path d="M58 '+(22+j*650)+'H527" stroke="#c6d4d4"/>'+text(0,26+j*650,-j)
+ for(let i of [0,1])s+=path(range(501).map(k=>{const y=(k-250)/1000;return [58+.94*k,22+650*(.04*fade(y,.16,.2)+i*.21*fade(y,.125,.15))]}),i?'#af481d':'#006d78',i?'stroke-dasharray="6 3"':'')
+ s+=text(175,219,'相对坑心的 y 位置（mm）')+text(65,214,'−0.25')+text(486,214,'0.25')
+ s+=text(565,30,'浅坑　0.04 mm','#006d78',19)+text(565,66,'深坑　0.25 mm','#af481d',19)
+ s+=text(565,111,'共有材料的距离平方 ≤ 6.29 mm²')+text(565,143,'两件差异区的距离平方 ≥ 6.41 mm²')+text(565,191,'另一个查询至少相差 0.125 mm','#192d34',18)
+ $('pocket').innerHTML=s
+}
+$('family').onchange=init;$('scheme').onchange=change;$('cut').oninput=slice
+init();pocket()
+</script></html>

@@ -1,0 +1,11 @@
+{
+  "original": {"domain":{"h":6000,"eps":50,"noise":10,"commands":[-1,1],"rail":[0,80000],"bounds":[[38800,41200],[-800,800]],"knots":[]},"limit":8},
+  "narrow": {"domain":{"h":3250,"eps":50,"noise":10,"commands":[-1,1],"rail":[0,80000],"bounds":[[38800,41200],[-800,800]],"knots":[]},"limit":8,"reuse":"original"},
+  "switch": {"domain":{"h":4800,"eps":50,"noise":10,"commands":[-1,1],"rail":[0,80000],"bounds":[[39300,40700],[-350,350],[-350,350]],"knots":[0]},"limit":8},
+  "floor": {"domain":{"h":3250,"eps":10,"noise":10,"commands":[-1,1],"rail":[0,80000],"bounds":[[38800,41200],[-800,800]],"knots":[]},"limit":8},
+  "short": {"domain":{"h":1800,"eps":50,"noise":10,"commands":[-1,1],"rail":[0,80000],"bounds":[[38800,41200],[-800,800]],"knots":[]},"limit":8},
+  "limited": {"domain":{"h":6000,"eps":50,"noise":10,"commands":[-1,1],"rail":[0,80000],"bounds":[[38800,41200],[-800,800]],"knots":[]},"limit":1},
+  "impossible": {"domain":{"h":6000,"eps":50,"noise":60,"commands":[-1,1],"rail":[0,80000],"bounds":[[38800,41200],[-800,800]],"knots":[]},"limit":8},
+  "undecided": {"domain":{"h":1800,"eps":50,"noise":10,"commands":[-1,1],"rail":[0,80000],"bounds":[[38800,41200],[-800,800]],"knots":[]},"limit":3},
+  "closed": {"domain":{"h":100,"eps":50,"noise":10,"commands":[-1,1],"rail":[0,80000],"bounds":[[38800,41200],[-800,800]],"knots":[]},"limit":0}
+}

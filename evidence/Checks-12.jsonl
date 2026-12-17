@@ -1,0 +1,8 @@
+{"decoder":"base","upperIndependent":0.041753516841990045,"replayed":6}
+{"case":"base","points":6,"lines":3,"x":["44","64","84"],"y":["93/2","147/2"],"u":["0"],"N":2.8131868131868134,"mu":0.2973950143125,"K":1.275526,"rho":0.3472375,"errorUpper":0.04288995909863132,"taskLower":0.13934202438836998,"missingOneAtLeast":0.18348472677094518,"regular":0.185278955505415,"cheb":0.185278955505415,"knotInsertion":{"knot":"64","identities":54},"collisions":11,"axisChoices":1189}
+{"decoder":"moved","upperIndependent":0.044962252048783805,"replayed":6}
+{"case":"moved","points":6,"lines":3,"x":["153","170","757/4"],"y":["261/4","345/4"],"u":["0"],"N":2.8738812146356087,"mu":0.2599714855644863,"K":1.284824,"rho":0.3879305,"errorUpper":0.04942172781796477,"taskLower":0.13541212401231073,"missingOneAtLeast":0.17997943084199272,"regular":0.1996203901034798,"cheb":0.1996203901034798,"reused":0.1996203901034798,"knotInsertion":{"knot":"170","identities":54},"collisions":12,"axisChoices":1189}
+{"decoder":"edit","upperIndependent":0.041753516841990045,"replayed":12}
+{"case":"edit","points":12,"lines":6,"x":["44","64","84"],"y":["93/2","147/2"],"u":["-1","1"],"N":2.8131868131868134,"mu":0.2973950143125,"K":1.275526,"rho":0.3472375,"errorUpper":0.04288995909863132,"taskLower":0.13934202438836998,"missingOneAtLeast":0.18348472677094518,"regular":0.185278955505415,"cheb":0.185278955505415,"noEdit":0.185278955505415,"knotInsertion":{"knot":"64","identities":54},"collisions":21,"axisChoices":1200}
+{"hidden":{"rimSqMax":"629/100","deepSqMin":"641/100","futureAtLeast":"1/8"}}
+{"status":"PASS","combinations":3578,"collisions":44,"pointConstraints":336,"knotChecks":162}

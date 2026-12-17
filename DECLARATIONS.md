@@ -1,6 +1,6 @@
 # Lean declarations by round
 
-308 names across 18 modules. Links point to the theorem statements. The last column gives the direct local imports at module level. See the [axiom ledger](evidence/axioms.jsonl) for the full per-name dependencies on axioms. R1 has no dedicated Lean module.
+391 names across 34 modules. Links point to the theorem statements. The last column gives the direct local imports at module level. See the [axiom ledger](evidence/axioms.jsonl) for the full per-name dependencies on axioms. R1 has no dedicated Lean module.
 
 | Round | Module | Named theorems | Local imports |
 |---|---|---:|---|
@@ -22,6 +22,22 @@
 | [9](papers/Research-09.md) | [WindowTable](#windowtable) | 9 | [Recovery](proofs/Recovery.lean) |
 | [9](papers/Research-09.md) | [StopPatch](#stoppatch) | 8 | [SamplePatch](proofs/SamplePatch.lean) |
 | [9](papers/Research-09.md) | [CriticalTable](#criticaltable) | 1 | [WindowTable](proofs/WindowTable.lean) |
+| [10](papers/Research-10.md) | [CutShell](#cutshell) | 8 | [Recovery](proofs/Recovery.lean) |
+| [10](papers/Research-10.md) | [VisibleCode](#visiblecode) | 10 | [CutShell](proofs/CutShell.lean) |
+| [10](papers/Research-10.md) | [StaticShell](#staticshell) | 6 | [VisibleCode](proofs/VisibleCode.lean) |
+| [10](papers/Research-10.md) | [ExportField](#exportfield) | 3 | [StaticShell](proofs/StaticShell.lean) |
+| [11](papers/Research-11.md) | [ProbeDesign](#probedesign) | 6 | [VisibleCode](proofs/VisibleCode.lean) |
+| [11](papers/Research-11.md) | [ShellPlan](#shellplan) | 7 | [ProbeDesign](proofs/ProbeDesign.lean) |
+| [11](papers/Research-11.md) | [DecisiveProbes](#decisiveprobes) | 3 | [ProbeDesign](proofs/ProbeDesign.lean) |
+| [11](papers/Research-11.md) | [ProbeSimulation](#probesimulation) | 3 | [ShellPlan](proofs/ShellPlan.lean) |
+| [11](papers/Research-11.md) | [Sweep](#sweep) | 5 | [ShellPlan](proofs/ShellPlan.lean) |
+| [11](papers/Research-11.md) | [MinimaxPair](#minimaxpair) | 8 | [Sweep](proofs/Sweep.lean) |
+| [12](papers/Research-12.md) | [GraphProbe](#graphprobe) | 7 | [CutShell](proofs/CutShell.lean) |
+| [12](papers/Research-12.md) | [TiltProbe](#tiltprobe) | 5 | [GraphProbe](proofs/GraphProbe.lean) |
+| [12](papers/Research-12.md) | [SectionBound](#sectionbound) | 2 | [TiltProbe](proofs/TiltProbe.lean) |
+| [12](papers/Research-12.md) | [HiddenPocket](#hiddenpocket) | 4 | [TiltProbe](proofs/TiltProbe.lean) |
+| [12](papers/Research-12.md) | [HeightBox](#heightbox) | 2 | [TiltProbe](proofs/TiltProbe.lean) |
+| [12](papers/Research-12.md) | [AdaptiveRows](#adaptiverows) | 4 | [GraphProbe](proofs/GraphProbe.lean) |
 
 ## Recovery
 
@@ -420,3 +436,166 @@
 [Source](proofs/CriticalTable.lean) · [R9 manuscript](papers/Research-09.md)
 
 - [`CriticalTable.sharp`](proofs/CriticalTable.lean#L18)
+
+## CutShell
+
+[Source](proofs/CutShell.lean) · [R10 manuscript](papers/Research-10.md)
+
+- [`CutShell.actual`](proofs/CutShell.lean#L37)
+- [`CutShell.near_le`](proofs/CutShell.lean#L41)
+- [`CutShell.coord`](proofs/CutShell.lean#L47)
+- [`CutShell.slide`](proofs/CutShell.lean#L52)
+- [`CutShell.move`](proofs/CutShell.lean#L66)
+- [`CutShell.meridian`](proofs/CutShell.lean#L94)
+- [`CutShell.one_way`](proofs/CutShell.lean#L115)
+- [`CutShell.at_fixed_command`](proofs/CutShell.lean#L130)
+
+## VisibleCode
+
+[Source](proofs/VisibleCode.lean) · [R10 manuscript](papers/Research-10.md)
+
+- [`VisibleCode.diameter`](proofs/VisibleCode.lean#L17)
+- [`VisibleCode.signs`](proofs/VisibleCode.lean#L54)
+- [`VisibleCode.endpoints`](proofs/VisibleCode.lean#L58)
+- [`VisibleCode.bounded`](proofs/VisibleCode.lean#L66)
+- [`VisibleCode.task_metric`](proofs/VisibleCode.lean#L74)
+- [`VisibleCode.fixed_probe`](proofs/VisibleCode.lean#L88)
+- [`VisibleCode.far`](proofs/VisibleCode.lean#L100)
+- [`VisibleCode.attain`](proofs/VisibleCode.lean#L105)
+- [`VisibleCode.corners`](proofs/VisibleCode.lean#L115)
+- [`VisibleCode.box_budget`](proofs/VisibleCode.lean#L125)
+
+## StaticShell
+
+[Source](proofs/StaticShell.lean) · [R10 manuscript](papers/Research-10.md)
+
+- [`StaticShell.bin`](proofs/StaticShell.lean#L16)
+- [`StaticShell.line_budget`](proofs/StaticShell.lean#L31)
+- [`StaticShell.regular_record`](proofs/StaticShell.lean#L73)
+- [`StaticShell.clipped`](proofs/StaticShell.lean#L84)
+- [`StaticShell.realized`](proofs/StaticShell.lean#L101)
+- [`StaticShell.exact_budget`](proofs/StaticShell.lean#L113)
+
+## ExportField
+
+[Source](proofs/ExportField.lean) · [R10 manuscript](papers/Research-10.md)
+
+- [`ExportField.hit_twice`](proofs/ExportField.lean#L21)
+- [`ExportField.tag_lower`](proofs/ExportField.lean#L29)
+- [`ExportField.tag_upper`](proofs/ExportField.lean#L78)
+
+## ProbeDesign
+
+[Source](proofs/ProbeDesign.lean) · [R11 manuscript](papers/Research-11.md)
+
+- [`ProbeDesign.overlap`](proofs/ProbeDesign.lean#L18)
+- [`ProbeDesign.criterion`](proofs/ProbeDesign.lean#L31)
+- [`ProbeDesign.one_side`](proofs/ProbeDesign.lean#L58)
+- [`ProbeDesign.anchored`](proofs/ProbeDesign.lean#L74)
+- [`ProbeDesign.window_obstacle`](proofs/ProbeDesign.lean#L81)
+- [`ProbeDesign.equality_flank`](proofs/ProbeDesign.lean#L91)
+
+## ShellPlan
+
+[Source](proofs/ShellPlan.lean) · [R11 manuscript](papers/Research-11.md)
+
+- [`ShellPlan.limits`](proofs/ShellPlan.lean#L12)
+- [`ShellPlan.valid_all`](proofs/ShellPlan.lean#L22)
+- [`ShellPlan.right_side`](proofs/ShellPlan.lean#L30)
+- [`ShellPlan.ramps`](proofs/ShellPlan.lean#L38)
+- [`ShellPlan.original`](proofs/ShellPlan.lean#L76)
+- [`ShellPlan.narrower`](proofs/ShellPlan.lean#L82)
+- [`ShellPlan.no_single_command`](proofs/ShellPlan.lean#L91)
+
+## DecisiveProbes
+
+[Source](proofs/DecisiveProbes.lean) · [R11 manuscript](papers/Research-11.md)
+
+- [`DecisiveProbes.necessary`](proofs/DecisiveProbes.lean#L16)
+- [`DecisiveProbes.one_landmark`](proofs/DecisiveProbes.lean#L40)
+- [`DecisiveProbes.need_two`](proofs/DecisiveProbes.lean#L52)
+
+## ProbeSimulation
+
+[Source](proofs/ProbeSimulation.lean) · [R11 manuscript](papers/Research-11.md)
+
+- [`ProbeSimulation.simulate`](proofs/ProbeSimulation.lean#L14)
+- [`ProbeSimulation.fixed`](proofs/ProbeSimulation.lean#L24)
+- [`ProbeSimulation.original`](proofs/ProbeSimulation.lean#L33)
+
+## Sweep
+
+[Source](proofs/Sweep.lean) · [R11 manuscript](papers/Research-11.md)
+
+- [`Sweep.slide_height`](proofs/Sweep.lean#L12)
+- [`Sweep.directed`](proofs/Sweep.lean#L25)
+- [`Sweep.dominance`](proofs/Sweep.lean#L58)
+- [`Sweep.symmetric`](proofs/Sweep.lean#L66)
+- [`Sweep.collision`](proofs/Sweep.lean#L81)
+
+## MinimaxPair
+
+[Source](proofs/MinimaxPair.lean) · [R11 manuscript](papers/Research-11.md)
+
+- [`MinimaxPair.small`](proofs/MinimaxPair.lean#L20)
+- [`MinimaxPair.direct`](proofs/MinimaxPair.lean#L26)
+- [`MinimaxPair.start`](proofs/MinimaxPair.lean#L47)
+- [`MinimaxPair.sweep`](proofs/MinimaxPair.lean#L60)
+- [`MinimaxPair.sorted`](proofs/MinimaxPair.lean#L87)
+- [`MinimaxPair.ordered`](proofs/MinimaxPair.lean#L128)
+- [`MinimaxPair.any_pair`](proofs/MinimaxPair.lean#L147)
+- [`MinimaxPair.lower`](proofs/MinimaxPair.lean#L153)
+
+## GraphProbe
+
+[Source](proofs/GraphProbe.lean) · [R12 manuscript](papers/Research-12.md)
+
+- [`GraphProbe.dsq`](proofs/GraphProbe.lean#L37)
+- [`GraphProbe.fsq`](proofs/GraphProbe.lean#L41)
+- [`GraphProbe.slope_of_lipschitz`](proofs/GraphProbe.lean#L44)
+- [`GraphProbe.ray_distance`](proofs/GraphProbe.lean#L62)
+- [`GraphProbe.gain`](proofs/GraphProbe.lean#L77)
+- [`GraphProbe.upper`](proofs/GraphProbe.lean#L118)
+- [`GraphProbe.gap_lower`](proofs/GraphProbe.lean#L133)
+
+## TiltProbe
+
+[Source](proofs/TiltProbe.lean) · [R12 manuscript](papers/Research-12.md)
+
+- [`TiltProbe.expansion`](proofs/TiltProbe.lean#L15)
+- [`TiltProbe.comparison`](proofs/TiltProbe.lean#L20)
+- [`TiltProbe.reference`](proofs/TiltProbe.lean#L31)
+- [`TiltProbe.footprint`](proofs/TiltProbe.lean#L41)
+- [`TiltProbe.null_band`](proofs/TiltProbe.lean#L59)
+
+## SectionBound
+
+[Source](proofs/SectionBound.lean) · [R12 manuscript](papers/Research-12.md)
+
+- [`SectionBound.nominal`](proofs/SectionBound.lean#L12)
+- [`SectionBound.task`](proofs/SectionBound.lean#L32)
+
+## HiddenPocket
+
+[Source](proofs/HiddenPocket.lean) · [R12 manuscript](papers/Research-12.md)
+
+- [`HiddenPocket.deep`](proofs/HiddenPocket.lean#L18)
+- [`HiddenPocket.rim`](proofs/HiddenPocket.lean#L26)
+- [`HiddenPocket.invisible`](proofs/HiddenPocket.lean#L36)
+- [`HiddenPocket.witness`](proofs/HiddenPocket.lean#L52)
+
+## HeightBox
+
+[Source](proofs/HeightBox.lean) · [R12 manuscript](papers/Research-12.md)
+
+- [`HeightBox.matching`](proofs/HeightBox.lean#L15)
+- [`HeightBox.interval`](proofs/HeightBox.lean#L56)
+
+## AdaptiveRows
+
+[Source](proofs/AdaptiveRows.lean) · [R12 manuscript](papers/Research-12.md)
+
+- [`AdaptiveRows.zero`](proofs/AdaptiveRows.lean#L16)
+- [`AdaptiveRows.kernel`](proofs/AdaptiveRows.lean#L22)
+- [`AdaptiveRows.scale`](proofs/AdaptiveRows.lean#L77)
+- [`AdaptiveRows.adaptive`](proofs/AdaptiveRows.lean#L102)

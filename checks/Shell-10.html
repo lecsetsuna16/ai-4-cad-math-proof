@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>圆柱壳上的窗口与编辑响应</title>
+<style>
+*{box-sizing:border-box}body{margin:0 auto;max-width:1110px;background:#f6f5ed;color:#172d32;padding:22px;font:16px/1.6 system-ui,"Microsoft YaHei",sans-serif}
+h1{font-size:clamp(22px,3vw,34px);margin:3px 0}p{margin:7px 0}h2{font-size:18px;margin:0}small,.sub{color:#536971;font-size:14px}
+.panel{margin-top:14px;padding:16px;background:#fff;border-radius:12px;border:1px solid #d7dfdb}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:18px}.trio{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+b{color:#005e60;font-weight:650}input{width:100%;accent-color:#037669}button{border:1px solid #bccdc6;background:#f8fbfa;border-radius:6px;padding:7px 12px;color:inherit;font:inherit;cursor:pointer}
+button:hover{border-color:#00786d;background:#e3f5ed}button:focus-visible{outline:3px solid #20918d}
+.row{display:flex;gap:8px;flex-wrap:wrap}.plot{width:100%;display:block}
+.card{padding:8px 13px;border-left:4px solid #037669}.card b{display:block;font-size:24px}.card:last-child{border-color:#b3581b}
+#status{padding:13px;background:#f3f6f3;border-radius:8px}
+@media(max-width:660px){.cols,.trio{grid-template-columns:1fr}body{padding:10px}.card b{display:inline;font-size:18px;margin-left:14px}}
+</style></head><body>
+<small>第十轮　/　全部长度单位为 mm　/　离线数学演示</small>
+<h1>同一个圆柱壳，编辑后窗口往哪儿走？</h1>
+<p>两份源设计的窗口起初都在 40 mm。设计甲沿命令方向移动，设计乙反向移动。当前实体和完整的静态几何测量都相同。</p>
+<section class="panel">
+<div class="row">
+<button id="home">编辑前</button><button id="edit">最大正向编辑</button><button id="limit">公差临界点</button>
+<button id="small">薄开口</button><button id="zero">开口消失</button>
+</div>
+<div class="trio" style="margin-top:14px">
+<label>命令 u　<b id="uv"></b><input id="u" type="range" min="-100" max="100" value="100"></label>
+<label>窗口半高　<b id="hv"></b><input id="h" type="range" min="0" max="1000" value="600"></label>
+<label>允许误差 ±　<b id="ev"></b><input id="eps" type="range" min="1" max="120" value="5"></label>
+</div>
+</section>
+<section class="panel">
+<div class="cols">
+<div><h2>窗口中心高度的横截面</h2>
+<svg id="cut" class="plot" viewBox="0 0 430 240" role="img" aria-label="圆柱壳横截面，开口位于右侧"></svg>
+<p class="sub">内半径 36，外半径 40。横向坐标大于 30 的材料在窗口范围内被贯穿切除。点划线为剖切平面。</p></div>
+<div><h2>沿正面母线测到材料的最短距离</h2>
+<svg id="curve" class="plot" viewBox="0 0 430 240" role="img" aria-label="两个设计的距离函数图"></svg>
+<p class="sub">横轴为轴向高度 z，纵轴为距离。<b>实线是甲</b>，<b style="color:#b24c13">虚线是乙</b>。灰线标出固定查询点 z = 37。纵轴随开口大小缩放。</p></div>
+</div>
+<div class="trio" style="margin-top:16px">
+<div class="card">甲、乙窗口中心<b id="centres"></b></div>
+<div class="card">此命令下最大差<b id="gap"></b></div>
+<div class="card">全部命令下最大差<b id="all"></b></div></div>
+<p id="pair"></p>
+</section>
+<section class="panel">
+<h2>整个连续设计族需要多少个初始标签？</h2>
+<p>现在允许窗口初始中心 a 在 38.8 到 41.2 之间，移动系数 b 在 −0.8 到 0.8 之间。窗口中心为 a + bu。初始化只读到没有编辑历史的精确 B-Rep，之后可看命令和查询点。</p>
+<div id="status" aria-live="polite"></div>
+<p class="sub">这里允许直接回答距离值，无须输出一个真实设计。移动命令滑块只改变上面的两个实例，整族结论始终覆盖全部命令。半高为零时实体没有窗口，图中中心仅是形式参数。</p>
+</section>
+<script>
+const get=id=>document.getElementById(id)
+const put=(id,s)=>get(id).textContent=s
+function plot(){
+ const u=Number(get('u').value)/100,H=Number(get('h').value),E=Number(get('eps').value),h=H/100
+ const a=40+.8*u,b=40-.8*u,fmt=x=>x.toFixed(3),gap=Math.min(h,Math.abs(a-b)),all=Math.min(H,160)/100
+ put('uv',u.toFixed(2));put('hv',fmt(h));put('ev',fmt(E/100))
+ const end=H?278:360
+ get('cut').innerHTML='<defs><clipPath id="cap"><rect width="'+end+'" height="240"/></clipPath></defs>'+
+ '<g clip-path="url(#cap)"><circle cx="200" cy="116" r="98.8" fill="none" stroke="#15575c" stroke-width="10.4"/></g>'+
+ '<path d="M278 6V226" stroke="#a05526" stroke-width="1.6" stroke-dasharray="7 4 1 4"/>'+
+ '<path d="M60 116H354M200 6V226" stroke="#a9bcbc" stroke-dasharray="3 4"/>'+
+ '<circle cx="200" cy="116" r="2.3" fill="#132e33"/><text x="312" y="107" font-size="14" fill="#793914">'+(H?'开口侧':'完整壳')+'</text>'+
+ '<text x="285" y="221" font-size="12" fill="#793914">X = 30</text><text x="358" y="121" font-size="14">X</text>'
+ const X=x=>40+(x-28)*15, Y=y=>196-y*150/(h||1)
+ const path=(c,color,dash)=>'<polyline points="'+[28,c-h,c,c+h,52].map(z=>X(z)+','+Y(Math.max(0,h-Math.abs(z-c)))).join(' ')+'" stroke="'+color+'" stroke-width="3.5" stroke-dasharray="'+dash+'" fill="none" stroke-linejoin="round"/>'
+ get('curve').innerHTML='<path d="M40 25V196H409" fill="none" stroke="#71898f"/>'+
+ '<path d="M175 24V196" stroke="#859b9e" stroke-dasharray="3 3"/>'+
+ '<text x="40" y="18" font-size="13">距离</text><text x="36" y="49" font-size="12" text-anchor="end">'+(h||1).toFixed(2)+'</text>'+
+ [28,32,37,40,44,48,52].map(z=>'<text x="'+X(z)+'" y="217" text-anchor="middle" font-size="13">'+z+'</text>').join('')+
+ '<text x="415" y="200">z</text>'+path(a,'#007169','none')+path(b,'#ba521a','7 4')
+ put('centres',fmt(a)+' / '+fmt(b));put('gap',fmt(gap));put('all',fmt(all))
+ put('pair','在 z = 37 处，两者的读数为 '+fmt(Math.max(0,h-Math.abs(a-37)))+' 和 '+fmt(Math.max(0,h-Math.abs(b-37)))+'。'+
+ (Math.min(H,160)<=2*E?'这两份源设计能共用一个标签回答全部查询。':'这两份源设计即使知道当前命令，也无法共用一个标签保证全部查询。'))
+ let label
+ if(H<=2*E)label='1 个标签即可。所有可能的窗口移动造成的距离差都不超过两倍公差。'
+ else if(E<80)label='信息不足。相同当前几何下，两条设计规则会使任务差超过两倍公差。再多标签也无法弥补。'
+ else if(E===80)label='逐条记录都可以作答，但有限个标签不够。每个不同的初始位置都需要独立标签。'
+ else {
+   const m=Math.ceil(240/(2*E-160))
+   label='恰需 '+m+' 个标签，即 '+Math.ceil(Math.log2(m))+' 位定长编号。共用一个标签的初始中心跨度至多 '+fmt((2*E-160)/100)+' mm。'
+ }
+ put('status',label)
+}
+for(const id of ['u','h','eps'])get(id).addEventListener('input',plot)
+for(const [id,u,h,e] of [['home',0,600,5],['edit',100,600,5],['limit',100,600,80],['small',100,10,5],['zero',100,0,5]]){
+ get(id).addEventListener('click',()=>{get('u').value=u;get('h').value=h;get('eps').value=e;plot()})
+}
+plot()
+</script></body></html>
