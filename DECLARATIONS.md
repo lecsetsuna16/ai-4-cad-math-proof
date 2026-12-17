@@ -1,6 +1,6 @@
 # Lean declarations by round
 
-391 names across 34 modules. Links point to the theorem statements. The last column gives the direct local imports at module level. See the [axiom ledger](evidence/axioms.jsonl) for the full per-name dependencies on axioms. R1 has no dedicated Lean module.
+433 names across 41 modules. Links point to the theorem statements. The last column gives the direct local imports at module level. See the [axiom ledger](evidence/axioms.jsonl) for the full per-name dependencies on axioms. R1 has no dedicated Lean module.
 
 | Round | Module | Named theorems | Local imports |
 |---|---|---:|---|
@@ -38,6 +38,13 @@
 | [12](papers/Research-12.md) | [HiddenPocket](#hiddenpocket) | 4 | [TiltProbe](proofs/TiltProbe.lean) |
 | [12](papers/Research-12.md) | [HeightBox](#heightbox) | 2 | [TiltProbe](proofs/TiltProbe.lean) |
 | [12](papers/Research-12.md) | [AdaptiveRows](#adaptiverows) | 4 | [GraphProbe](proofs/GraphProbe.lean) |
+| [13](papers/Research-13.md) | [BlendKnot](#blendknot) | 4 | [DecisiveProbes](proofs/DecisiveProbes.lean) |
+| [13](papers/Research-13.md) | [SeamCell](#seamcell) | 10 | [GraphProbe](proofs/GraphProbe.lean) |
+| [13](papers/Research-13.md) | [CellCost](#cellcost) | 4 | [SeamCell](proofs/SeamCell.lean) |
+| [13](papers/Research-13.md) | [OffsetBound](#offsetbound) | 3 | [CutShell](proofs/CutShell.lean) |
+| [14](papers/Research-14.md) | [FiveTerrain](#fiveterrain) | 11 | [CutShell](proofs/CutShell.lean) |
+| [14](papers/Research-14.md) | [FiveGlobal](#fiveglobal) | 5 | [FiveTerrain](proofs/FiveTerrain.lean) |
+| [14](papers/Research-14.md) | [TerrainRange](#terrainrange) | 5 | [FiveGlobal](proofs/FiveGlobal.lean) |
 
 ## Recovery
 
@@ -599,3 +606,80 @@
 - [`AdaptiveRows.kernel`](proofs/AdaptiveRows.lean#L22)
 - [`AdaptiveRows.scale`](proofs/AdaptiveRows.lean#L77)
 - [`AdaptiveRows.adaptive`](proofs/AdaptiveRows.lean#L102)
+
+## BlendKnot
+
+[Source](proofs/BlendKnot.lean) · [R13 manuscript](papers/Research-13.md)
+
+- [`BlendKnot.lip`](proofs/BlendKnot.lean#L29)
+- [`BlendKnot.shy`](proofs/BlendKnot.lean#L39)
+- [`BlendKnot.bridge`](proofs/BlendKnot.lean#L64)
+- [`BlendKnot.mandatory`](proofs/BlendKnot.lean#L114)
+
+## SeamCell
+
+[Source](proofs/SeamCell.lean) · [R13 manuscript](papers/Research-13.md)
+
+- [`SeamCell.capBound`](proofs/SeamCell.lean#L22)
+- [`SeamCell.toBand`](proofs/SeamCell.lean#L26)
+- [`SeamCell.lead`](proofs/SeamCell.lean#L38)
+- [`SeamCell.edge`](proofs/SeamCell.lean#L43)
+- [`SeamCell.match_now`](proofs/SeamCell.lean#L52)
+- [`SeamCell.high_close`](proofs/SeamCell.lean#L87)
+- [`SeamCell.low_far`](proofs/SeamCell.lean#L106)
+- [`SeamCell.now`](proofs/SeamCell.lean#L131)
+- [`SeamCell.flat`](proofs/SeamCell.lean#L135)
+- [`SeamCell.separate`](proofs/SeamCell.lean#L139)
+
+## CellCost
+
+[Source](proofs/CellCost.lean) · [R13 manuscript](papers/Research-13.md)
+
+- [`CellCost.radius`](proofs/CellCost.lean#L13)
+- [`CellCost.witness`](proofs/CellCost.lean#L29)
+- [`CellCost.transcript`](proofs/CellCost.lean#L49)
+- [`CellCost.lower`](proofs/CellCost.lean#L62)
+
+## OffsetBound
+
+[Source](proofs/OffsetBound.lean) · [R13 manuscript](papers/Research-13.md)
+
+- [`OffsetBound.support`](proofs/OffsetBound.lean#L13)
+- [`OffsetBound.linearCost`](proofs/OffsetBound.lean#L39)
+- [`OffsetBound.diagonal`](proofs/OffsetBound.lean#L51)
+
+## FiveTerrain
+
+[Source](proofs/FiveTerrain.lean) · [R14 manuscript](papers/Research-14.md)
+
+- [`FiveTerrain.atBody`](proofs/FiveTerrain.lean#L27)
+- [`FiveTerrain.far`](proofs/FiveTerrain.lean#L34)
+- [`FiveTerrain.zero`](proofs/FiveTerrain.lean#L41)
+- [`FiveTerrain.distSq`](proofs/FiveTerrain.lean#L46)
+- [`FiveTerrain.plane`](proofs/FiveTerrain.lean#L50)
+- [`FiveTerrain.cut_lower`](proofs/FiveTerrain.lean#L64)
+- [`FiveTerrain.sample`](proofs/FiveTerrain.lean#L75)
+- [`FiveTerrain.fan_Q`](proofs/FiveTerrain.lean#L86)
+- [`FiveTerrain.trueRadius`](proofs/FiveTerrain.lean#L88)
+- [`FiveTerrain.intersection`](proofs/FiveTerrain.lean#L103)
+- [`FiveTerrain.falseRejection`](proofs/FiveTerrain.lean#L130)
+
+## FiveGlobal
+
+[Source](proofs/FiveGlobal.lean) · [R14 manuscript](papers/Research-14.md)
+
+- [`FiveGlobal.nested`](proofs/FiveGlobal.lean#L9)
+- [`FiveGlobal.match_cut`](proofs/FiveGlobal.lean#L16)
+- [`FiveGlobal.tri`](proofs/FiveGlobal.lean#L54)
+- [`FiveGlobal.envelope`](proofs/FiveGlobal.lean#L75)
+- [`FiveGlobal.all_space`](proofs/FiveGlobal.lean#L92)
+
+## TerrainRange
+
+[Source](proofs/TerrainRange.lean) · [R14 manuscript](papers/Research-14.md)
+
+- [`TerrainRange.transport`](proofs/TerrainRange.lean#L10)
+- [`TerrainRange.oneWay`](proofs/TerrainRange.lean#L17)
+- [`TerrainRange.allQueries`](proofs/TerrainRange.lean#L30)
+- [`TerrainRange.bottleneck`](proofs/TerrainRange.lean#L42)
+- [`TerrainRange.profile`](proofs/TerrainRange.lean#L54)

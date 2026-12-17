@@ -18,6 +18,10 @@ For each claim, write down the quantifiers before checking the proof. Identify t
 | R10. Geometry and memory | [Cut solid](proofs/CutShell.lean), [visible query](proofs/VisibleCode.lean), [export](proofs/ExportField.lean) | Commands are visible at readout. Verify how the measurement error sets enter the area counts. Separate the field alphabet from the final label budget. |
 | R11. Experiment design | [Sufficiency](proofs/ProbeDesign.lean), [upper bound](proofs/ShellPlan.lean), [lower bound](proofs/MinimaxPair.lean), [simulation](proofs/ProbeSimulation.lean) | The narrow-window optimum is for two preselected probes. Check the general-width argument by hand. The 11-bit count also needs a planar covering estimate. |
 | R12. Spline sections | [Projection](proofs/GraphProbe.lean), [displacement](proofs/TiltProbe.lean), [adaptive rows](proofs/AdaptiveRows.lean), [hidden pocket](proofs/HiddenPocket.lean) | Check the spline derivative and matrix bounds, the common record on adaptive paths and the change of geometric prior in §9. The count is sharp for the stated interface. The grid search does not optimize actual error over all probe positions. |
+| R13. Unknown diagonals | [Edit threshold](proofs/OffsetBound.lean), [probe cost](proofs/CellCost.lean), [cell bounds](proofs/SeamCell.lean), [earlier corrections](papers/Errata-13.md) | Verify joint attainability across shared edges, the interior minimizer, monotonicity, and the step from an abstract transcript to physical queries. |
+| R14. Required interior point | [Five-point case](proofs/FiveTerrain.lean), [global risk](proofs/FiveGlobal.lean), [quantifiers and scalar profile](proofs/TerrainRange.lean) | Audit the set of feasible triangulations, completion of each empty triangle, angular cycle recurrence, numerical enclosures and the general cone projection argument. The exact five-point result has a separate Lean proof. |
+
+[Prior-art comparison for R13–14 (Chinese)](papers/Prior-art-13-14.zh.md) distinguishes standard tools from the specific geometric claims.
 
 ### Two explicit challenges
 
@@ -37,10 +41,10 @@ lake env node tools/check-lean.mjs
 node tools/check-examples.mjs
 ```
 
-- [Lean runner](tools/check-lean.mjs) builds the project modules in dependency order, with warnings as errors. Each invocation uses a fresh directory under `.lake/`. It checks the explicit `#print axioms` reports, allowing only `propext`, `Classical.choice` and `Quot.sound`, and compares the named dependencies and source hashes with [axioms.jsonl](evidence/axioms.jsonl). Expected total: 34 modules, 391 named declarations. Do not pass `--record` during review. That maintainer switch replaces the baseline.
+- [Lean runner](tools/check-lean.mjs) builds the project modules in dependency order, with warnings as errors. Each invocation uses a fresh directory under `.lake/`. It checks the explicit `#print axioms` reports, allowing only `propext`, `Classical.choice` and `Quot.sound`, and compares the named dependencies and source hashes with [axioms.jsonl](evidence/axioms.jsonl). Expected total: 41 modules, 433 named declarations. Do not pass `--record` during review. That maintainer switch replaces the baseline.
 - For an independent compilation path, use `lake build CadAudit`. After the build, an individual module can also be checked with `lake env lean -DwarningAsError=true proofs/CriticalTable.lean`. The standard build and the audit runner have separate project output directories.
 - The [declaration index](DECLARATIONS.md) locates every audited name. Inspect statement types, definitions, imports and assumptions in source. Historical [per-round logs](evidence/legacy/) overlap. Their different counts reflect different dependency closures.
-- [Example runner](tools/check-examples.mjs) checks ten suites and regenerates the R12 plan. It ignores runtime version strings and checks the R10 floating-point peak against the reported tolerance. Each file below can also be run with `node checks/<file>.mjs`. R9 checks satisfiability of finite encodings. The published costs are computed from the formulas, not independently optimized over arbitrary programs.
+- [Example runner](tools/check-examples.mjs) checks thirteen JSONL suites, regenerates the R12 plan, the R14 proof data and scale example, and verifies both rational endpoints of the R13 edit threshold. It ignores runtime version strings and checks the R10 floating-point peak against the reported tolerance. Each file below can also be run with `node checks/<file>.mjs`. R9 checks satisfiability of finite encodings. The published costs are computed from the formulas, not independently optimized over arbitrary programs.
 
 | Round | Program | Expected output | Scope |
 |---|---|---|---|
@@ -54,6 +58,11 @@ node tools/check-examples.mjs
 | 11 | [VerifyProbes](checks/VerifyProbes.mjs) | [results](evidence/Checks-11.jsonl) | Check the saved plan using Z3 satisfiability. Selection and verification share Z3. |
 | 12 | [VerifySections](checks/VerifySections.mjs) | [results](evidence/Checks-12.jsonl) | Recompute the spline bounds and collision witnesses using a second basis formula. Both scripts use SectionMath. |
 | 12 | [DecodeSections](checks/DecodeSections.mjs) | [results](evidence/Decoder-12.jsonl) | Direct recovery and rounding for 15 synthetic fixtures. |
+| 13 | [Audit](checks/Audit-13.mjs) | [results](evidence/Audit-13.jsonl) | Recheck R10–12 corrections, including adaptive measurements and planar bounds |
+| 13 | [CheckTransfer](checks/CheckTransfer-13.mjs) | [results](evidence/Transfer-13.jsonl) | Cell geometry, edit responses, partial edges and decision costs |
+| 14 | [Verify](checks/Verify-14.mjs) | [results](evidence/Checks-14.jsonl) | Noncrossing edge enumeration, combinatorial comparisons, distance enclosures and cone projections |
+
+The [R13 certificate](checks/Phase-13.json) is checked by [Phase-13](checks/Phase-13.mjs) in exact rational mode. The [R14 solver](checks/Solve-14.mjs) and [verifier](checks/Verify-14.mjs) share arithmetic and some data structures. They use different algorithms for enumerating the small cases and bounding local distances. Their agreement does not formally verify the implementation. For the examples in the R13 and R14 manuscripts, work in the checks directory.
 
 To rerun the two selectors from the repository root, use fresh output names. R11 optimizes with Z3 and may return a different tied solution across versions. R12 uses millimetres. R11 program inputs use micrometres.
 
@@ -71,4 +80,4 @@ Record the commit, module or manuscript section, precise hypothesis, verdict and
 
 ### Editorial scope
 
-Round 1 was reconstructed from the original derivation. Rounds 2–12 retain their historical setting. Links, runner instructions and review notices have been adapted for this repository. The per-round PowerShell scripts used local toolchain layouts and were replaced by the portable runners above. The R9 program locates Z3 through an argument, environment variable or PATH. R11 accepts Z3_PATH, Z3 or PATH in that order. Lean sources are unchanged. Citations link to the relevant external work rather than redistributing third-party papers.
+Round 1 was reconstructed from the original derivation. Rounds 2–14 retain their historical setting. Links, runner instructions and review notices have been adapted for this repository. The per-round PowerShell scripts used local toolchain layouts and were replaced by the portable runners above. The R9 program locates Z3 through an argument, environment variable or PATH. R11 accepts Z3_PATH, Z3 or PATH in that order. Lean sources are unchanged. Citations link to the relevant external work rather than redistributing third-party papers.

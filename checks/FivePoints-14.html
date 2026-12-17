@@ -1,0 +1,71 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>五个点，只能选一张网格</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#193342;background:#f1f4f0;font:16px/1.6 system-ui,"Microsoft YaHei",sans-serif}
+main{max-width:1110px;margin:auto;padding:26px 18px}h1{font-size:clamp(26px,4vw,40px);line-height:1.3;margin:9px 0}h2{font-size:20px;margin:0 0 7px}p{margin:8px 0 12px}
+.tag{letter-spacing:1px;font-weight:650;color:#10665d}.row{display:flex;gap:12px 22px;align-items:center;flex-wrap:wrap}.deck{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:14px 0}
+section,article{background:white;border:1px solid #d1dcda;border-radius:14px;padding:16px}article{padding:13px}article:last-child{background:#fff7ec;border-color:#dfb990}svg{width:100%;display:block}strong,td,output{font-variant-numeric:tabular-nums}input{width:210px;max-width:60vw;accent-color:#176c66}button,select{font:inherit;background:white;border:1px solid #9aaeb2;border-radius:8px;padding:5px 10px;color:inherit;cursor:pointer}
+button:hover{background:#e3f0ed}.good{color:#00695d}.bad{color:#a03619}.small{font-size:14px;color:#49616a}
+.grade{font-size:21px;font-weight:bold}.comp{display:grid;grid-template-columns:1fr 1fr;gap:15px}
+.note{background:#e8f3ef;padding:14px;border-radius:10px}.note:last-child{background:#fff1e3}
+section{margin:13px 0}.legend{display:inline-block;width:13px;height:13px;background:#11665d;border-radius:3px}
+table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums}td,th{text-align:left;padding:6px;border-bottom:1px solid #dce3df}td:nth-child(2){text-align:right}
+@media(max-width:850px){.deck{grid-template-columns:1fr 1fr}}@media(max-width:560px){.comp{grid-template-columns:1fr}.grade{font-size:17px}article{padding:9px}body{font-size:15px}}
+</style><main>
+<div class="tag">第十四轮　/　内部点必须成为顶点</div>
+<h1>五个点，只能选一张网格</h1>
+<p>四个外角的高度都是 10 mm，内部点 P 的高度为 11 mm。前三幅图是全部合法接法。最后一幅把各处最低的部分拼起来，已经不是其中任何一张。</p>
+<section><div class="row"><label>查询点离基面 <input id="dh" type="range" min=".03" max=".60" step=".01" value=".24"> <output id="num"></output></label>
+<label>外框宽高比 <select id="s"><option>1</option><option>2</option><option>4</option><option>8</option></select></label><button id="reset">回到五点例子</button></div>
+<p class="small">外框为 [−1,1] × [−1/s,1/s]，P 的水平坐标为 (0.5,0)。俯视图把短边拉伸到相同画幅。距离按照真实比例计算。色彩越深，顶面越高。红色十字是查询点的投影，白心圆是最近材料点的投影。</p></section>
+<div id="maps" class="deck"></div>
+<section><h2>能否保证误差不超过 ±0.05 mm？</h2>
+<div class="comp"><div class="note"><b>同一件设计始终用同一张网格</b><div class="grade" id="actual"></div><div id="aa"></div></div>
+<div class="note"><b>误把逐点最低面当成合法网格</b><div class="grade" id="wrong"></div><div id="ww"></div></div></div>
+<p id="factor"></p><p class="small">实际验收采用左侧结果。右侧失效时，单用右侧界只能说证据不足。前三种方案到查询点的距离最小为 0，最大为两张对角线网格的共同距离。</p></section>
+<section><h2>把查询点移到别处</h2>
+<p>在原始正方形上，点 (−1/7, 3/7, 10+4/7) 位于扇形顶面。它离 AC 方案的材料恰为 4/7 mm。若要覆盖全部空间位置，最小最坏误差为 <strong>2/7 mm</strong>。这个值由另一组证明给出，与上方滑块无关。</p></section>
+<section><h2>另一个有弯曲和测量误差的设计族</h2>
+<p>将内部点移至 (1/3,−1/6)。各顶点高度误差 ±0.002 mm，每片高度的二阶导数算子范数至多 0.02 mm⁻¹。编辑将顶面高度减去 u(x−y)。下表固定查询 (0,0,10.24)，最后一行改问第二个位置。</p>
+<table><thead><tr><th>可用记录</th><th>最坏误差 mm，向上显示</th><th>保证</th></tr></thead><tbody id="cases"></tbody></table>
+<p class="small">AC 是否存在是事先约定的一位信息。它能解决第一项查询，不能保证整件。第二个位置是 (−0.25,−0.25,10.5)。</p></section>
+<p class="small">上方基准五点构造来自独立复核。演示使用解析式及 Proof-14.json 的数值证书。几何为合成数据，非实物测量。</p>
+</main>
+<script>
+const $=id=>document.getElementById(id)
+const scenarios=[["u = 0","0.042945",true],["u = 0.5","0.054724",false],["u = 1","0.073749",false],["u = 1，AC 存在","0.010788",true],["u = 1，AC 不存在","0.014861",true],["AC 不存在，改问第二处（u = 1）","0.150153",false]]
+const pt=([x,y])=>[117+92*x,117-92*y]
+const point=t=>pt(t).join(',')
+const coords=[[-1,-1],[1,-1],[1,1],[-1,1],[.5,0]]
+function draw(k,foot){
+ const hull=k===0?[0,1,2,3]:k===1?[0,1,2]:k===2?[1,2,3]:[1,2]
+ let a='<rect x="25" y="25" width="184" height="184" fill="#f4f7f3" stroke="#354f54"/>'
+ const P=coords[4],outline=k<3?hull.map(i=>coords[i]):[[0,0],[1,-1],[1,1]]
+ for(let j=0;j<12;j++){
+   const t=j/12,points=outline.map(v=>point([v[0]*(1-t)+P[0]*t,v[1]*(1-t)])).join(' ')
+   a+='<polygon points="'+points+'" fill="hsl(172,32%,'+(92-4.7*j)+'%)" stroke="#ffffff" stroke-width=".6"/>'
+ }
+ const lines=k===0?[[0,4],[1,4],[2,4],[3,4]]:k===1?[[0,2],[0,4],[1,4],[2,4]]:k===2?[[1,3],[1,4],[2,4],[3,4]]:[[1,4],[2,4]]
+ for(let [i,j] of lines)a+='<polyline points="'+point(coords[i])+' '+point(coords[j])+'" stroke="#214e54" fill="none" stroke-width="1.6"/>'
+ if(k===3)a+='<path d="M209 25L117 117L209 209 M117 117L163 117" stroke="#993d19" stroke-dasharray="5 4" stroke-width="2" fill="none"/>'
+ coords.forEach((p,i)=>{const [x,y]=pt(p);a+='<circle cx="'+x+'" cy="'+y+'" r="3.6" fill="#153740"/><text x="'+(x+(p[0]<0?-16:7))+'" y="'+(y-4)+'" font-size="16" fill="#153740">'+"ABCDP"[i]+'</text>'})
+ const [X,Y]=pt(foot)
+ return a+'<path d="M108 117H126 M117 108V126" stroke="#c43434" stroke-width="2.5"/><circle cx="'+X+'" cy="'+Y+'" r="3.4" fill="white" stroke="#202330" stroke-width="1.8"/>'
+}
+function update(){
+ const s=+$('s').value,d=+$('dh').value,G=5+4*s*s,b=d/Math.sqrt(G),f=d/Math.sqrt(5)
+ $('num').value=d.toFixed(2)+' mm'
+ const feet=[[0,0],[2*d/G,-2*d*s*s/G],[2*d/G,2*d*s*s/G],[2*d/5,0]]
+ $('maps').innerHTML=['四边扇形','保留 AC','保留 BD','交集 · 非法接法'].map((v,i)=>'<article><b>'+v+'</b><svg viewBox="0 0 234 229" role="img" aria-label="'+v+'">'+draw(i,feet[i])+'</svg><div>距离 <strong>'+[0,b,b,f][i].toFixed(6)+'</strong> mm</div></article>').join('')
+ const set=(id,v,ok)=>{$(id).className='grade '+(ok?'good':'bad');$(id).textContent=(v/2).toFixed(6)+' mm　'+(ok?'达标':'超差')}
+ const k=Math.round(100*d)
+ set('actual',b,k*k<=100*G);set('wrong',f,k*k<=500)
+ $('aa').textContent='最大可能距离 '+b.toFixed(6)+' mm。'
+ $('ww').textContent='交集距离 '+f.toFixed(6)+' mm。'
+ $('factor').textContent='逐点最低面把误差放大到 '+Math.sqrt(G/5).toFixed(3)+' 倍。宽高比越大，这一误差倍率越大。'
+}
+$('dh').oninput=update;$('s').onchange=update
+$('reset').onclick=()=>{$('dh').value=.24;$('s').value=1;update()}
+$('cases').innerHTML=scenarios.map(([label,value,status])=>'<tr><td>'+label+'</td><td>'+value+'</td><td class="'+(status?'good':'bad')+'">'+(status?'达标':'超差')+'</td></tr>').join('')
+update()
+</script></html>

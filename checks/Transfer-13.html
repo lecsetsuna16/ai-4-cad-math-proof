@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>四个点相同，编辑后答案还相同吗？</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f4f5f2;color:#142f3a;font:16px/1.65 system-ui,"Microsoft YaHei",sans-serif}main{max-width:1090px;margin:auto;padding:23px 18px}
+h1{font-size:clamp(26px,4vw,41px);line-height:1.3;margin:10px 0}h2{font-size:19px;margin:5px 0 9px}.tag{color:#1c6f69;font-weight:700;font-size:14px;letter-spacing:1px}.hint{font-size:14px;color:#455d66}p{margin:7px 0 11px}section,article{border:1px solid #d1d9d6;background:white;border-radius:15px;padding:16px}
+.row{display:flex;flex-wrap:wrap;align-items:center;gap:11px}label{font-weight:600}
+button{background:#f8faf9;border:1px solid #b2c0bd;padding:6px 12px;border-radius:9px;color:inherit;font:inherit;cursor:pointer}button:hover{background:#e5f1f0}
+input{width:min(360px,85vw);accent-color:#236a70}output,strong{font-variant-numeric:tabular-nums}output{min-width:86px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:12px 0}.ok{color:#096660}.fail{color:#a83d1b}.shade{background:#f4f8f7;padding:11px 13px;border-radius:10px;margin-top:10px}svg{width:100%;height:auto;display:block}#global,#diff{font-size:19px;font-weight:700}.stat{font-size:22px;display:inline-block;margin-left:6px}small{color:#49616a}
+@media(max-width:690px){.grid{grid-template-columns:1fr}section,article{padding:12px}.stat{font-size:18px}}
+</style><main>
+<div class="tag">13　/　表示转换与任务精度</div>
+<h1>四个顶点没动，丢掉一条边会怎样？</h1>
+<p>比较两个都符合相同四点记录的设计。先观察原斜面，再拖动命令将基准逐渐放平。每次查询都问同一个空间点离材料有多远。</p>
+<section>
+<div class="row"><label for="u">放平命令 u</label><input type="range" id="u" min="0" max="1" step="0.000001" value="0"><output id="num"></output></div>
+<div class="row"><button id="reset">原始斜面</button><button id="early">放平 10%</button><button id="late">放平 12%</button><button id="end">完全放平</button></div>
+<p class="hint">编辑公式为顶面高度减去 2ux。x、y 和底面保持原位。单位均为 mm。</p>
+</section>
+<div class="grid"><article><h2>甲　连接两个高残差角</h2><svg id="high" viewBox="0 0 440 313" role="img" aria-label="正对角线上的折脊"></svg><div>查询点到甲的距离 <strong class="stat ok">0 mm</strong></div></article>
+<article><h2>乙　连接两个低残差角</h2><svg id="low" viewBox="0 0 440 313" role="img" aria-label="另一条对角线上的折谷"></svg><div>查询点到乙的距离 <strong class="stat fail" id="value"></strong></div></article></div>
+<section>
+<h2>先看这两件具体设计</h2>
+<p>查询点 Q 为 (0, 0, 10.16)。两件都使用精确顶点和平三角面。图上方为编辑后的角点高度与俯视连接，下方为 y=0 的竖截面。红色虚线只标 Q 的高度，真正的最近点可以在截面外。</p>
+<div id="diff"></div>
+<p id="pair"></p></section>
+<section style="margin-top:12px"><h2>再看整批可能的设计和所有查询</h2>
+<p>这里还允许四个角点高度各有 ±0.002 mm 误差，每片内高度的二阶导数算子范数不超过 0.02 mm⁻¹。目标是保证任意位置的距离误差不超过 ±0.05 mm。</p>
+<svg viewBox="0 0 880 93" id="bar" role="img" aria-label="当前命令在全域达标与不达标分界处的位置"></svg>
+<div id="global"></div>
+<p id="why"></p>
+<p class="hint">整族临界值在 0.11251082 与 0.11251083 之间。过了分界，漏检可能发生在其他位置或其他曲面。图中的两件和 Q 只提供一个具体例子。</p>
+<div class="shade">要保住全部命令，每区保留一位对角线方向即可。没有这位时，可在编辑前对该区的 Q 测一次距离，传感器误差须控制在 ±0.01 mm 内。读数 ≤0.032 mm 指向甲类，≥0.0475 mm 指向乙类。读数处于空档则需要核查输入假设。</div>
+</section>
+<p class="hint">离线合成几何。图形按比例绘制剖面坐标，不代表实测结果。临界值只适用于此记录、编辑族和公差。</p>
+</main>
+<script>
+const cert=[{"u":"5625541/50000000","t":"-54380401/1250000000","minus":{"w":["5709136455000000000/66334256318912753773","-272531789000000000/66334256318912753773"],"z":"33665743681087246227/663342563189127537730"},"plus":{"w":["149203489200000000/1696044583266910069","6367729100000000/1696044583266910069"],"z":"803955416733089931/16960445832669100690"}},{"u":"11251083/100000000","t":"-435043207/10000000000","minus":{"w":["5709136421000000000/66334256125347178461","-272531791000000000/66334256125347178461"],"z":"33665743874652821539/663342561253471784610"},"plus":{"w":["11936279076000000000/135683566303773850669","509418330000000000/135683566303773850669"],"z":"64316433696226149331/1356835663037738506690"}}]
+const el=k=>document.getElementById(k)
+const n=x=>String(x).split('/').map(Number).reduce((v,d)=>v/d)
+const l=n(cert[0].u),r=n(cert[1].u)
+const lab=(x,y,t,c='#37505b',size=15,anchor='middle')=>'<text x="'+x+'" y="'+y+'" text-anchor="'+anchor+'" font-size="'+size+'" fill="'+c+'">'+t+'</text>'
+const path=(xy,c,w=2,dash='')=>'<polyline points="'+xy.map(p=>p.join(',')).join(' ')+'" stroke="'+c+'" fill="none" stroke-width="'+w+'" stroke-dasharray="'+dash+'"/>'
+const dot=(x,y,c,r=4)=>'<circle cx="'+x+'" cy="'+y+'" r="'+r+'" fill="'+c+'"/>'
+function scene(g,A){
+ const col=A?'#076d68':'#ad401b',y1=30,y2=129,x1=170,x2=269
+ let s='<rect x="170" y="30" width="99" height="99" stroke="#47616a" fill="#f2f7f5"/>'
+ s+=path(A?[[x1,y2],[x2,y1]]:[[x1,y1],[x2,y2]],col,3)
+ for(const x of [-1,1])for(const y of [-1,1]){
+  const X=x<0?x1:x2,Y=y<0?y2:y1,z=10+g*x+(x===y?.16:0)
+  s+=dot(X,Y,'#172f3a')+lab(X+x*47,Y+5,z.toFixed(4))
+ }
+ s+=lab(220,17,'+y','#455d66',13)+lab(331,86,'+x','#455d66',13)
+ s+=path([[135,79.5],[295,79.5]],'#829f9c',1.2,'5 5')
+ const X=x=>220+182*x,Y=z=>221-59*(z-10.08)/(g+.16)
+ s+=lab(220,153,'y = 0　剖面（纵向按画面缩放）','#46636c',13)
+ s+=path([[38,283],[402,283]],'#93a5ab',1)+path([[38,Y(10.16)],[402,Y(10.16)]],'#b33946',1.4,'4 4')
+ const h=x=>10+g*x+(A?.16-.08*Math.abs(x):.08*Math.abs(x))
+ s+=path([-1,0,1].map(x=>[X(x),Y(h(x))]),col,3.5)
+ s+=dot(220,Y(10.16),'#b33946',4)+lab(236,Y(10.16)-6,'Q','#9a2534',15)
+ s+=lab(38,304,'−1')+lab(220,304,'x = 0')+lab(402,304,'1')
+ return s
+}
+function update(){
+ const u=+el('u').value,g=2*(1-u),d=.16/Math.hypot(1,g+.08,.08)
+ el('num').value=u.toFixed(6)
+ el('high').innerHTML=scene(g,true);el('low').innerHTML=scene(g,false)
+ el('value').textContent=d.toFixed(6)+' mm'
+ const bad=d>.1
+ el('diff').textContent='共用一个答案，至少会有一件错 '+(d/2).toFixed(6)+' mm。'
+ el('pair').textContent=bad?'超过 0.05 mm。这两件就能证明信息不足。':'只看这一对和 Q，暂时还分不出是否需要保留对角线。'
+ el('diff').className=bad?'fail':'ok'
+ const t=26+828*l,p=26+828*u
+ el('bar').innerHTML=path([[26,40],[t,40]],'#13716c',15)+path([[t,40],[854,40]],'#b95b3e',15)+path([[p,12],[p,54]],'#0c2a3c',3)+dot(p,40,'#0c2a3c',7)+lab(26,76,'0')+lab(t,76,'0.11251')+lab(854,76,'1')+lab(550,26,'只留顶点无法保证所有查询','#a6391b',17)
+ el('global').textContent=u<=l?'只留点集仍能保证本次命令下的全部距离查询。':u>=r?'只留点集已不能保证本次命令下的全部距离查询。':'位于有理数证书之间，需要加密计算。'
+ el('global').className=u<=l?'ok':'fail'
+ el('why').textContent=u<=l?'这一段的充分性来自上下极端实体的全域距离界。':'若补回连接关系，用平面三角形近似源曲面，整个编辑范围的误差不超过 0.022 mm。'
+}
+for(const [k,x] of [['reset',0],['early',.1],['late',.12],['end',1]])el(k).onclick=()=>{el('u').value=x;update()}
+el('u').oninput=update;update()
+</script></html>
