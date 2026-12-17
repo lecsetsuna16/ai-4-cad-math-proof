@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>同一批 Bézier 曲面，记忆预算怎样改变补测</title>
+<style>
+*{box-sizing:border-box} body{background:#f5f5ef;color:#162f36;font:16px/1.6 system-ui,"Microsoft YaHei",sans-serif;margin:0 auto;max-width:1100px;padding:24px}
+h1{font-size:clamp(22px,3.2vw,32px);line-height:1.35;margin:.2em 0}h2{font-size:18px;margin:0 0 6px}p{margin:7px 0}
+small,.sub{color:#476166;font-size:14px}.panel{background:white;border:1px solid #d6ded9;border-radius:13px;padding:16px 19px;margin:15px 0}
+.controls,.metrics,.pair{display:grid;gap:12px}.controls,.metrics{grid-template-columns:repeat(3,minmax(0,1fr))}.pair{grid-template-columns:repeat(2,minmax(0,1fr))}
+select,button{font:inherit;padding:7px;background:#fff;color:inherit;border:1px solid #abbdbd;border-radius:7px}select{display:block;width:100%;margin-top:4px}button{cursor:pointer;padding:7px 13px}
+button:hover,button:focus-visible{background:#def4ef}input{accent-color:#065f56;vertical-align:middle}
+.test{display:flex;flex-wrap:wrap;gap:10px 18px;align-items:center;margin-top:14px}.test label{padding:5px 0}
+.metrics>div{border-left:4px solid #00776f;padding-left:13px}.metrics b{display:block;font-size:29px;line-height:1.45;font-variant-numeric:tabular-nums}.metrics>div:last-child{border-color:#b75318}
+#action{font-size:18px;margin-top:15px;font-weight:600}#action.bad{color:#a9430d}#action.ok{color:#00655b}
+figure{margin:0;background:#f4f8f7;border-radius:10px;padding:10px}figcaption{font-weight:650;font-size:16px}
+svg{width:100%;display:block} .legend{display:flex;flex-wrap:wrap;gap:10px 18px;font-size:14px;margin:8px 0 16px}
+.key:before{content:"";display:inline-block;vertical-align:middle;width:22px;border-top:5px solid;margin-right:5px}
+.k1:before{border-color:#087970}.k2:before{border-color:#c4540b}.k3:before{border-color:#c8d2d3}
+#reason{padding:12px;border-left:3px solid #c4540b;background:#fff6ee;margin:14px 0 0}
+@media(max-width:740px){.controls,.pair{grid-template-columns:1fr}.metrics b{font-size:23px}.metrics{font-size:13px;gap:4px}.metrics>div{padding-left:6px}body{padding:12px}.panel{padding:13px 11px}}
+</style>
+<body>
+<main>
+<small>第八轮数学算例　/　固定公差 ±0.05 mm　/　纯几何族</small>
+<h1>补测的价值随可用状态数变化</h1>
+<p>每个点代表一张非平面 Bézier 曲面。上下游各有两排边界状态和若干中间状态。编辑把上游各点送到下游相同位置，下游保持不动。</p>
+<section class="panel">
+<div class="controls">
+<label>曲面族规模<select id="size"><option value="2">20 个真实状态</option><option value="3" selected>32 个真实状态</option><option value="4">44 个真实状态</option><option value="5">56 个真实状态</option></select></label>
+<label>初始记录<select id="record"><option value="coarse">四角网格</option><option value="fine" selected>四角加中心网格</option><option value="control">精确 Bézier 控制网</option></select></label>
+<label>可用程序状态<select id="memory"><option value="0">16 个</option><option value="1">17 个</option><option value="2">18 个</option></select></label>
+</div>
+<div class="test">
+<label><input id="a" type="checkbox"> A 测中心，成本 2</label>
+<label><input id="b" type="checkbox"> B 测四分之一处，成本 4</label>
+<label><input id="e" type="checkbox"> E 测端点，成本 8</label>
+<button id="best">采用最便宜的方案</button><button id="reset">清除补测</button>
+</div>
+</section>
+<section class="panel" aria-live="polite">
+<div class="metrics">
+<div>当前补测成本<b id="paid"></b></div>
+<div>静态最少状态<b id="static"></b></div>
+<div>编辑程序最少状态<b id="dynamic"></b></div>
+</div>
+<div id="action"></div><p id="advice"></p>
+</section>
+<section class="panel">
+<h2>一份达到最优状态数的构造</h2>
+<div class="legend"><span class="key k1">程序选用的配对</span><span class="key k2">初始混同或后继要求的配对</span><span class="key k3">可用但未选</span></div>
+<div class="pair">
+<figure><figcaption id="capU"></figcaption><div id="top"></div></figure>
+<figure><figcaption id="capD"></figcaption><div id="bottom"></div></figure>
+</div>
+<p class="sub">圆点和方点代表两个分支。每条彩色边占一个程序状态。同一点可同时在两个状态中出现。图中的纵向位置按设计编号排列，线长不代表毫米距离。</p>
+<p id="reason"></p>
+</section>
+<p class="sub">板宽 40 mm，长 20 mm。A、B、E 都要接触原件，位置依次为 (20,10)、(20,5)、(20,20) mm。价格为算例单位。静态读出可以直接查看完整命令序列。动态程序只能依靠内部状态逐步更新。此页未加入额外的历史依赖样本。</p>
+</main>
+<script>
+const el=id=>document.getElementById(id)
+const checks=['a','b','e'], fees=[2,4,8],ids=n=>Array.from({length:n},(_,i)=>i)
+const price=m=>fees.reduce((s,c,i)=>s+((m>>i&1)?c:0),0)
+function calc(k,rep,m){
+  const L=6*k-2, full=(1<<k)-1
+  let D=full,U=full
+  if(rep==='fine'||(m&1)){D&=1;U&=full^1}
+  if(m&2){D&=full^1;U&=1}
+  if((m&4)||rep==='control')D=U=0
+  const must=D|U, stat=L+Number(D===full)+Number(U===full)
+  const pivot=ids(k).find(i=>!(must>>i&1))??ids(k).find(i=>!(U>>i&1))??0
+  return {L,D,U,must,stat,pivot,dyn:L+Number(must===full)+Number(U===full)}
+}
+function draw(k,pivot,force){
+  const width=448,dx=382/(2*k-2),pos=x=>33+x*dx,py=j=>43+50*j
+  let edges='',points='',labels='',count=0
+  function edge(a,b,c,d,on,req=false){
+    const col=req?'#c4540b':on?'#087970':'#c8d2d3'
+    if(on)count++
+    edges+='<line x1="'+pos(a)+'" y1="'+py(b)+'" x2="'+pos(c)+'" y2="'+py(d)+'" stroke="'+col+'" stroke-width="'+(on?6:2)+'"/>'
+  }
+  for(let x=0;x<2*k-1;x++){
+    for(const j of x%2?[0,3]:[0,1,2,3]){
+      const a=pos(x),b=py(j)
+      points+=((x+j)%2?'<rect x="'+(a-6)+'" y="'+(b-6)+'" width="12" height="12" rx="1"':'<circle cx="'+a+'" cy="'+b+'" r="7"')+' fill="#163747" stroke="white" stroke-width="1.5"/>'
+    }
+    if(x<2*k-2)for(const j of [0,3])edge(x,j,x+1,j,(x<2*pivot)?x%2===0:x%2===1)
+    if(x%2===0){
+      const i=x/2,lock=Boolean(force>>i&1)
+      labels+='<text x="'+pos(x)+'" y="21" fill="#476166" font-size="15" text-anchor="middle">列 '+(i+1)+'</text>'
+      for(const j of [0,1,2])edge(x,j,x,j+1,j===1?(i!==pivot||lock):i===pivot,j===1&&lock)
+    }
+  }
+  return {count,svg:'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 '+width+' 218" role="img" aria-label="各列配对图">'+labels+edges+points+'</svg>'}
+}
+function render(opt=false){
+  const k=+el('size').value,rep=el('record').value,h=6*k-2
+  ids(3).forEach(i=>el('memory').options[i].textContent=h+i+' 个')
+  const M=h+Number(el('memory').value)
+  const best=ids(8).filter(m=>calc(k,rep,m).dyn<=M).sort((a,b)=>price(a)-price(b))[0]
+  if(opt)checks.forEach((id,i)=>el(id).checked=Boolean(best>>i&1))
+  const m=checks.reduce((v,id,i)=>v+(el(id).checked?1<<i:0),0)
+  const {D,U,must,stat,pivot,dyn}=calc(k,rep,m)
+  const top=draw(k,pivot,U),bottom=draw(k,pivot,must)
+  if(top.count+bottom.count!==dyn)throw Error('count mismatch')
+  el('paid').textContent=price(m);el('static').textContent=stat;el('dynamic').textContent=dyn
+  el('action').textContent=dyn>M?'当前方案还缺 '+(dyn-M)+' 个程序状态。':'当前方案可行，余下 '+(M-dyn)+' 个状态。'
+  el('action').className=dyn>M?'bad':'ok'
+  const which=checks.filter((_,i)=>best>>i&1).join(' + ').toUpperCase()||'无需补测'
+  el('advice').textContent='从所选初始记录出发，预算 '+M+' 个状态时最便宜的方案为 '+which+'，成本 '+price(best)+'。'
+  el('top').innerHTML=top.svg;el('bottom').innerHTML=bottom.svg
+  el('capU').textContent='上游 · '+top.count+' 个程序状态'
+  el('capD').textContent='下游 · '+bottom.count+' 个程序状态'
+  const full=(1<<k)-1
+  el('reason').textContent=must!==full?'第 '+(pivot+1)+' 列在两个阶段都允许拆开中间配对。两个阶段可以沿用同一种最省状态的配法。':
+    U===full?'上游每一列的中间配对都不能拆开。这些配对经编辑后全部要保留，因此两层各多花一个状态。':
+    D===full?'下游每一列都保留中间配对，只在下游多花一个状态。':
+    '两层单独都能省到最低，但可拆开的列彼此错开。上游的橙色边必须传到下游，下游所有中间配对因此都要保留。'
+}
+for(const id of ['size','record','memory',...checks])el(id).addEventListener('change',()=>render())
+el('best').addEventListener('click',()=>render(true))
+el('reset').addEventListener('click',()=>{checks.forEach(id=>el(id).checked=false);render()})
+render()
+</script>
+</body></html>

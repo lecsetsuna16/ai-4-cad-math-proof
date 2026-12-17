@@ -1,0 +1,4 @@
+{"totalAlphabets":65535,"recurrentAlphabets":64615,"checked":16541440,"feasible":2007663,"infeasible":14533777,"mismatches":0,"outsideAssumption":235520,"mismatchesOutside":64}
+{"name":"shared successors","recurrent":true,"direct":5,"match":5}
+{"name":"weighted matching","recurrent":true,"direct":5,"match":5}
+{"name":"one-way reset (hypothesis fails)","recurrent":false,"direct":2,"match":3}

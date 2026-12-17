@@ -1,0 +1,57 @@
+# Independent audit guide
+
+This is a collection of AI-assisted working papers. The manuscripts are in Chinese. Equations, Lean modules, named statements, and test programs are linked below. Please record the commit SHA before starting. A passing build verifies statements as encoded. It cannot establish that a formal hypothesis follows from a geometric construction, that a model is suitable for an application, or that a result is novel.
+
+## Suggested order of review
+
+For each claim, write down the quantifiers before checking the proof. Identify the allowed measurements, error set, edits, outputs, and persistent memory. A state budget counts distinct persistent values. Fixed programs and readout tables are free in these models. There is no source distribution or inference about LLM token cost.
+
+| Claim | Machine-checkable entry points | What still needs scrutiny |
+|---|---|---|
+| R1–2. Worst-case recovery from measurements | [Recovery](proofs/Recovery.lean) | R1 is a reconstructed exposition. Verify the hand-derived matrices and prior sets. Separate unknown model class from conversion of the same source. |
+| R3–4. Stateful recovery | [Exact budget](proofs/EditMemory.lean#L307), [reversible case](proofs/EditMemory.lean#L809), [independent argument](proofs/ReviewB.lean#L135) | Check joint reachability and reversibility. Read the R4 priority correction before attributing theorem B. |
+| R4. Pair accounting | [Pair budget](proofs/Constrained.lean#L219), [matching budget](proofs/Constrained.lean#L671) | Test both directions. Check the one-initial-value-per-branch assumption, reachability, within-branch separation, and the extra recurrence required for matching. |
+| R5–6. Restricted hardness | [Set Cover](proofs/OneEdit.lean), [layers](proofs/GeometryBoundary.lean#L140), [abstract decision](proofs/TwoReadings.lean#L341), [grid interface](proofs/TwoReadings.lean#L387) | Reconstruct all edges including missing ones, guard costs, and the finite input encoding. The full reduction, NP membership, scaling and algorithmic claims are not end-to-end Lean theorems. |
+| R7. Editing rules | [Fibers](proofs/Fibers.lean#L222), [sorting](proofs/TwoPieces.lean#L128), [matching exchange](proofs/Reserve.lean) | Check how multiplicity of preimages affects matching. Recheck the two-piece classification, parameter dependence and separator argument by hand. |
+| R8. Observation costs | [Tests](proofs/InitialTests.lean), [two-layer certificate](proofs/TwoLayers.lean#L143), [patch](proofs/SamplePatch.lean), [menu order](proofs/MenuOrder.lean) | Verify that the surfaces actually realize all assumptions of the abstract certificate. Check the closed noise endpoints, admissible test menus and the count of minimal conflicts. |
+| R9. Feasibility and accuracy | [Readout table](proofs/EditVerdict.lean#L30), [patch projection](proofs/StopPatch.lean#L38), [window bounds](proofs/WindowTable.lean), [critical theorem](proofs/CriticalTable.lean#L18) | The command arrives after initialization, runs once and is unavailable at final readout. Only promised inputs must be handled. Audit the reduction from arbitrary programs to interval covers, the upper construction and equality cases. |
+
+### Two explicit challenges
+
+- **R8 §5.3.** The original center-height expression dropped the horizontal offset. Substitution gives $10025+80x+40d$ micrometres. Compare `StopPatch.previous_center`, the R8 control-net computation and the R9 noisy-record regression. The threshold at 2 micrometres belongs to this constructed family.
+- **R9 §6.4.** Sorting arbitrary interval covers by right endpoint does not establish the `beginning` or `touch` premises of `CriticalTable.sharp`. Consider $[2,3],[6,7],[0,10]$. The [proposed repair](papers/GUIDE.zh.md) first keeps only distinct maximal hulls, then orders them and pads by repeating the first hull if necessary. At equality strict endpoint spacing rules out padding. Check preservation of the shared readout inequalities and the passage back to the original records. This bridge is a hand argument. Closed hulls alone do not settle the strict decision endpoints.
+
+## Rebuild and reproduce
+
+Use a fresh checkout. The [toolchain](lean-toolchain) is Lean 4.24.0 with Mathlib commit `f897ebcf72cd16f89ab4577d0c826cd14afaafc7`. The numerical checks use only Node built-ins and an external Z3 CLI for R9. The reference runs used Node 24.24.0 and Z3 4.13.4 on Windows. To select Z3, set the `Z3` environment variable to an executable path or put `z3` on PATH. Use a short checkout path on Windows.
+
+```sh
+lean --version
+node --version
+z3 -version
+lake exe cache get
+lake env node tools/check-lean.mjs
+node tools/check-examples.mjs
+```
+
+- [Lean runner](tools/check-lean.mjs) builds the project modules in dependency order, with warnings as errors. Each invocation uses a fresh directory under `.lake/`. It checks the explicit `#print axioms` reports, allowing only `propext`, `Classical.choice` and `Quot.sound`, and compares the named dependencies and source hashes with [axioms.jsonl](evidence/axioms.jsonl). Expected total: 18 modules, 308 named declarations. Do not pass `--record` during review. That maintainer switch replaces the baseline.
+- For an independent compilation path, use `lake build CadAudit`. After the build, an individual module can also be checked with `lake env lean -DwarningAsError=true proofs/CriticalTable.lean`. The standard build and the audit runner have separate project output directories.
+- The [declaration index](DECLARATIONS.md) locates every audited name. Inspect statement types, definitions, imports and assumptions in source. Historical [per-round logs](evidence/legacy/) overlap. Their different counts reflect different dependency closures.
+- [Example runner](tools/check-examples.mjs) recomputes six suites, parses the JSON lines and compares records, ignoring the Z3 platform/version string only. Each file below can also be run with `node checks/<file>.mjs`. R9 checks satisfiability of finite encodings. The published costs are computed from the formulas, not independently optimized over arbitrary programs.
+
+| Round | Program | Expected output | Scope |
+|---|---|---|---|
+| 04 | [CheckPairs](checks/CheckPairs.mjs) | [results](evidence/PairChecks.jsonl) | Small finite pair systems including failures outside recurrence |
+| 05 | [CheckBoundary](checks/CheckBoundary.mjs) | [results](evidence/Checks-05.jsonl) | Set Cover gadgets and one scalar |
+| 06 | [CheckTwoReadings](checks/CheckTwoReadings.mjs) | [results](evidence/Checks-06.jsonl) | Finite grid realizations, direct enumeration for orders 2–3 only |
+| 07 | [CheckFibers](checks/CheckFibers.mjs) | [results](evidence/Checks-07.jsonl) | Sorting and clipping, abstract cases, small hybrid systems |
+| 08 | [CheckInitialTests](checks/CheckInitialTests.mjs) | [results](evidence/Checks-08.jsonl) | Small programs, initial ambiguities, noisy test menus |
+| 09 | [CheckEdit](checks/CheckEdit.mjs) | [results](evidence/Checks-09.jsonl) | 280 Z3 checks, 13,122 control-net evaluations, R8 regression |
+
+### Reporting an issue
+
+Record the commit, module or manuscript section, precise hypothesis, verdict and evidence. An especially useful report supplies a small counterexample or a missing lemma and says which later results rely on it. Separate prior-art overlap from a false statement, a gap in a hand proof, a mismatch between a model and its implementation, or a reproduction failure. Include tool versions for executable checks.
+
+### Editorial scope
+
+Round 1 was reconstructed from the original derivation. Rounds 2–9 retain their historical setting. Links, runner instructions and review notices have been adapted for this repository. The per-round PowerShell scripts used local toolchain layouts and were replaced by the portable runners above. The R9 program locates Z3 through an argument, environment variable or PATH. Lean sources are unchanged. Citations link to the relevant external work rather than redistributing third-party papers.

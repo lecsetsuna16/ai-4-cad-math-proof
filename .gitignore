@@ -1,0 +1,8 @@
+.lake/
+*.olean
+*.ilean
+*.olean.*
+*.trace
+*.tmp
+*.log
+.DS_Store

@@ -1,0 +1,12 @@
+{"version":"Z3 version 4.13.4 - 64 bit"}
+{"solver":"rational linear feasibility","profiles":66,"checks":280,"sat":105,"unsat":175,"criticalTablesChecked":66,"unpredicted":0}
+{"geometry":"Bezier control nets","checks":13122}
+{"M":3,"mesh":["inf",null],"control":["inf",null],"history":["inf",null]}
+{"M":4,"mesh":[8,"H+T"],"control":[2,"H"],"history":[0,"none"]}
+{"M":5,"mesh":[5,"H+B"],"control":[2,"H"],"history":[0,"none"]}
+{"M":6,"mesh":[3,"H+A"],"control":[2,"H"],"history":[0,"none"]}
+{"M":7,"mesh":[3,"H+A"],"control":[2,"H"],"history":[0,"none"]}
+{"round8radius":0,"unresolved":[3,3,0,0,0,0,0,0],"sameBranch":[0,0,0,0,0,0,0,0],"budget17":[true,true,true,true,true,true,true,true],"cost":0}
+{"round8radius":1.999,"unresolved":[3,3,0,0,0,0,0,0],"sameBranch":[0,0,0,0,0,0,0,0],"budget17":[true,true,true,true,true,true,true,true],"cost":0}
+{"round8radius":2,"unresolved":[21,21,0,0,0,0,0,0],"sameBranch":[9,9,0,0,0,0,0,0],"budget17":[false,false,true,true,true,true,true,true],"cost":4}
+{"status":"PASS"}

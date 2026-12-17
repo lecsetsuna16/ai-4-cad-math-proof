@@ -1,0 +1,82 @@
+Lean (version 4.24.0, x86_64-w64-windows-gnu, commit 797c613eb9b6d4ec95db23e3e00af9ac6657f24b, Release)
+Mathlib v4.24.0 f897ebcf72cd16f89ab4577d0c826cd14afaafc7
+Recovery.lean SHA256 1496478EF67AFEE0D76DBBEBA1A9B60BF4F0C37761DD6336A0A68C5950BF9A99
+'Recovery.scalar_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recovery.conversion_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recovery.postprocess' does not depend on any axioms
+'Recovery.overlap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recovery.optimal_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recovery.cover_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recovery.budget_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recovery.Plate.bump_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recovery.Plate.weights' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recovery.Plate.rational_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recovery.Plate.mesh_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recovery.Plate.mesh_mid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recovery.Plate.true_minimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recovery.Plate.same_export' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recovery.Plate.conversion_bias' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recovery.Plate.probe_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recovery.Plate.test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recovery.Plate.upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recovery.Plate.witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recovery.Plate.sharp_table' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recovery.Plate.cost_at_10um' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recovery.Plate.source_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recovery.Plate.rational_only' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recovery.Plate.decoder_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recovery.Plate.mid_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recovery.Plate.in_law' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recovery.Plate.hull_law' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recovery.Plate.blend_data' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recovery.Plate.affine_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recovery.Plate.hull_sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recovery.Plate.affine_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recovery.Zones.detects_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recovery.Zones.disjoint_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS Recovery.lean | Lean exit 0 | 33 theorems | 33 axiom reports
+SamplePatch.lean SHA256 7E8ADD3786156F8E3D62A8C7D5092746CD970259CD4EA284EFE6EC48813136A8
+'SamplePatch.bezier' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SamplePatch.corners' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SamplePatch.shape' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SamplePatch.arch' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SamplePatch.longitudinal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SamplePatch.vertical_edge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SamplePatch.rail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SamplePatch.ends' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SamplePatch.probes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SamplePatch.common_readout' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS SamplePatch.lean | Lean exit 0 | 10 theorems | 10 axiom reports
+EditVerdict.lean SHA256 3452F0643A0C1693AF1D8E5618D8BE218E2B92AF64326319E30D39B6EB1AAB8D
+'EditVerdict.table_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EditVerdict.impossible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EditVerdict.common_answer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EditVerdict.lock' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EditVerdict.all_solutions' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EditVerdict.no_margin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EditVerdict.boundary' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS EditVerdict.lean | Lean exit 0 | 7 theorems | 7 axiom reports
+WindowTable.lean SHA256 D546D59AB4914396F92244E2F1DB9525CF85F3C99F80868E73423A9006902110
+'WindowTable.gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WindowTable.shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WindowTable.prefix_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WindowTable.no_late_crossing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WindowTable.first_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WindowTable.rigidity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WindowTable.separated_grid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WindowTable.strict_span' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WindowTable.final_width' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS WindowTable.lean | Lean exit 0 | 9 theorems | 9 axiom reports
+StopPatch.lean SHA256 0A8A855DDB1467B7179FFBEF72B6F337192475AE6948A1BEB00A73FA5E007803
+'StopPatch.bezier' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StopPatch.corner' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StopPatch.stop' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StopPatch.read' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StopPatch.projection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StopPatch.free_motion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StopPatch.previous_center' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StopPatch.indistinguishable' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS StopPatch.lean | Lean exit 0 | 8 theorems | 8 axiom reports
+CriticalTable.lean SHA256 F0A93FA4091884C6C60B297787F31D4C97244F73B8328A33EE57F5E40E494749
+'CriticalTable.sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS CriticalTable.lean | Lean exit 0 | 1 theorems | 1 axiom reports

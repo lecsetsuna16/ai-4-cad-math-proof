@@ -1,0 +1,6 @@
+{"completeGraph":2,"states":20,"maxDegree":2,"offsetInHundredths":356,"bottomEdges":6,"upstreamEdges":8,"base":11,"tau":1,"viaLayer":12,"viaDirect":{"best":12,"closed":2025}}
+{"m":2,"cases":2,"downstreamMasks":128,"closedSubsets":2349,"errors":0}
+{"completeGraph":3,"states":42,"maxDegree":3,"offsetInHundredths":596,"bottomEdges":10,"upstreamEdges":21,"base":24,"tau":2,"viaLayer":26,"viaDirect":{"best":26,"closed":22143375}}
+{"m":3,"cases":8,"downstreamMasks":8192,"closedSubsets":28363446,"errors":0}
+{"completeGraph":4,"states":73,"maxDegree":3,"offsetInHundredths":884,"bottomEdges":14,"upstreamEdges":42,"base":42,"tau":3,"viaLayer":45}
+{"m":4,"cases":64,"downstreamMasks":1048576,"closedSubsets":null,"errors":0}

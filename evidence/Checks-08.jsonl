@@ -1,0 +1,8 @@
+{"test":"scalar programs","machines":64,"initialPairSets":1024,"tables":3301216,"hitChecks":65536}
+{"test":"subset A1","k":2,"subsets":1048576,"closed":59049}
+{"test":"all initial locks","k":2,"states":20,"locks":16,"conflicts":[4,1,0],"staticGapCount":5,"programSearchNodes":1689}
+{"test":"all initial locks","k":3,"states":32,"locks":64,"conflicts":[8,1,0],"staticGapCount":19,"programSearchNodes":17220}
+{"test":"all initial locks","k":4,"states":44,"locks":256,"conflicts":[16,1,0],"staticGapCount":65,"programSearchNodes":150555}
+{"test":"all menus","k":3,"history":false,"states":32,"base":16,"matrix":{"coarse":[{"cost":6,"tests":["A+B"]},{"cost":2,"tests":["A"]},{"cost":0,"tests":["none"]}],"fine":[{"cost":4,"tests":["B"]},{"cost":0,"tests":["none"]},{"cost":0,"tests":["none"]}],"control":[{"cost":0,"tests":["none"]},{"cost":0,"tests":["none"]},{"cost":0,"tests":["none"]}],"source":[{"cost":0,"tests":["none"]},{"cost":0,"tests":["none"]},{"cost":0,"tests":["none"]}]}}
+{"test":"all menus","k":2,"history":true,"states":23,"base":13,"matrix":{"coarse":[{"cost":9,"tests":["V"]},{"cost":6,"tests":["A+H"]},{"cost":4,"tests":["H"]}],"fine":[{"cost":8,"tests":["B+H"]},{"cost":4,"tests":["H"]},{"cost":4,"tests":["H"]}],"control":[{"cost":4,"tests":["H"]},{"cost":4,"tests":["H"]},{"cost":4,"tests":["H"]}],"source":[{"cost":0,"tests":["none"]},{"cost":0,"tests":["none"]},{"cost":0,"tests":["none"]}]}}
+{"assertions":"PASS"}
