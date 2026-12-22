@@ -14,6 +14,6 @@ Changes include extraction of positive-weight NURBS surfaces, unit and parameter
 
 ## Reproduction boundary
 
-The serialized integer-message counts in R20 and R21 were calibrated against [Qwen2.5-Coder-7B-Instruct](https://huggingface.co/Qwen/Qwen2.5-Coder-7B-Instruct/blob/c03e6d358207e414f1eca0bb1891e29f1db0e242/tokenizer.json). Tokenizer files are not redistributed. R22 uses explicit mathematical tariffs and bit depths instead.
+The serialized integer-message counts in R20 and R21 were calibrated against [Qwen2.5-Coder-7B-Instruct](https://huggingface.co/Qwen/Qwen2.5-Coder-7B-Instruct/blob/c03e6d358207e414f1eca0bb1891e29f1db0e242/tokenizer.json). Tokenizer files are not redistributed. R22 uses explicit mathematical tariffs and bit depths. R23 counts queries on two N15 encodings, excluding the given true weights and the original 289 exact positions. Its stored histories are constructive mathematical examples from the same public geometry. No additional source models were acquired.
 
 Use the [audit guide](../AUDIT.md) for offline replay. Raw STEP extraction, generation of arbitrary new source replies, and optional source-side re-encoding in the historical scripts require a separate preprocessing environment. The default checks start from the stored records and need no network. Files named Witness, Obstacles, Evidence, Extra, Ledger, Invoice, Truth, Sealed or similar may contain outcomes or counterexamples. Keep them out of any proposed online policy.

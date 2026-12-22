@@ -17,6 +17,7 @@ roots = [
   "Bent15",
   "BlendKnot",
   "Bore15",
+  "Bridge22",
   "Budget15",
   "CellCost",
   "Constrained",
@@ -67,5 +68,6 @@ roots = [
   "TwoPieces",
   "TwoReadings",
   "VisibleCode",
+  "Width23",
   "WindowTable"
 ]

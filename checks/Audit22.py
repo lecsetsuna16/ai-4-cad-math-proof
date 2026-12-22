@@ -1,5 +1,6 @@
-"""Independent checks of the stronger N15 obstructions. Only standard library.
-No search, no floating arithmetic, no calls to the R22 witness/coverage generators."""
+"""Exact checks of the stronger N15 obstructions. Uses earlier geometry helpers.
+No search or calls to R22 witness/coverage generators. See NetReplay22 for a
+second implementation of point evaluation, with no imports from this project."""
 from Check21 import read,axis,report,Audit
 from Audit20 import U,check_geo,half,at,dec
 from fractions import Fraction as F
@@ -29,7 +30,7 @@ def legit(j,X,W):
  for i,z in enumerate(W):
   assert xyzcode(j,X[i])==j['G'][5][i]
   e,r=j['W'][2][i];d=F(2)**(e-j['b']);M=d*((1<<j['b'])+r)
-  assert M-d/(2 if r else 4)<z<M+d/2
+  assert M-d/(2 if r else 4)<z<M+d/2 and z<=1
   groups.setdefault(M,[]).append(z)
  assert any(max(x)-min(x)>v/(1<<30)for v,x in groups.items())
 def homogeneous(j,table,X,W):

@@ -38,8 +38,11 @@ def floor_alg(a,b,d,e,scale,shift):
  return l
 @lru_cache(None)
 def code(x,i,k):
- # x = E(s) in nm, so s=x/(C+c*x). All NONCONSTANT endpoint values
- # are irrational at the rational x used in the table.
+ # x = E(s) in nm, so s=x/(C+c*x).
+ # For x > 0 rational, the nonconstant endpoints are irrational:
+ # flat encoding r*2**k+d equals floor(2**k*(y+1/2)) away from ties.
+ assert isinstance(x,(int,F)) and x>=0
+ if x==0:return actual(F(0),i,k)
  if i==4:
   # underlying weight 1-s in its decoded [63/64,1] slot. k=0 is free.
   return (floor_alg((c-64)*x,1,c*x,1,1<<k,F(0)),)
@@ -49,10 +52,13 @@ def inverse(x):
  # rational enclosure to independently validate each algebraic itinerary
  n=10**50;l=isqrt(int(C2*n*n))
  return x/(F(l+1,n)+c*x),x/(F(l,n)+c*x)
+def flat(y,k):
+ n=1<<k;r=round(y)
+ return n*r+min(n-1,(n*(y-r+F(1,2)))//1)
 def actual(s,i,k):
  if i==4:return (min((1<<k)-1,((1<<k)*(1-64*s))//1),)
  v,t=field(i)
- return tuple(((1<<k)*(z*s/(1-t*s)+F(1,2)))//1 for z in v)
+ return tuple(flat(z*s/(1-t*s),k) for z in v)
 def price(i,k):
  # k=-1 means absent. The original coarse return at 0 is sunk.
  if k<0:return 0

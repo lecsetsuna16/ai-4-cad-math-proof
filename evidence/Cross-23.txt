@@ -1,0 +1,2 @@
+PASS R22 original and additional upper leaves 420 244
+PASS R23 upper leaves and lower witness rows 195 45

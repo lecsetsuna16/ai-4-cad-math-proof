@@ -1,0 +1,9 @@
+Triad 3.03 seconds [{'tau_nm': 5000, 'amplitude': Fraction(1057, 1), 'upper_nm': '4999.999999882603', 'median': 3, 'triangle_l1': 0.3452566
+Build 5.16 seconds {'tau_nm': 50000, 'id': '51f76f67ea31e07501f921a117780bd9e387efca8cf5a09969c57b02277428ae', 'gamma_nm': Fraction(50, 1),
+Audit 4.34 seconds PASS 50000 50 nm, lower 3 control ratio <= 0.9792784596471732 leaves 34
+Upper 46.55 seconds {'tau_nm': 50000, 'plan': 'edge13', 'points': 13, 'ideal_nm': 29.82476289, 'rounded_nm': 91.4371979, 'gain': 37.79728967
+NormAudit 15.47 seconds PASS exact inverse and both diameters edge13
+Results 0.12 seconds PASS 56 bounds, 16 closed
+Walk 49.52 seconds {'tau_nm': 50000, 'plan': 'trim13', 'gamma': Fraction(50, 1), 'signed_ratio': '-999/100000000000', 'agree': 13, 'spot':
+Receiver 51.83 seconds 51f76 zero ideal {'error_le_nm': '628377141691/100000000', 'contract': 'no-promise', 'status': 'pass', 'cells': 2, 'uppe
+PASS all 9 regenerated files, 9 receiver decisions

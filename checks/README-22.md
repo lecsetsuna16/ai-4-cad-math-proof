@@ -21,6 +21,15 @@ python -E -X utf8 -B AuditCost22.py
 
 第一项单独核验码格和权重、曲面分片与周期列、连续覆盖以及替代原件。第二项读取核与费用文件，复算分离阈值、排除更便宜的计划，另生成 [恰开 14 个极点的最优费](Fewest-22.csv)。单独运行生成类脚本会写同名 R22 结果，建议在解压副本内运行。
 
+## 复核补充
+
+在本目录运行 `python -E -X utf8 -B Review22.py`。全部写入均隔离在临时目录，见[复核记录](../evidence/Review-22.txt)。
+
+- [分箱与路径](LineReplay22.py)用有理区间复核解析面上的 87 组端点和 90 行固定、自适应价格。回归测试包含 164.5 nm 恰落半格的合法输入。
+- [点值重放](NetReplay22.py)直接读取公开数据，从结点向量重建基函数与每张齐次网，不导入原求值器。它重放 1,598 个原坏件和五问历史，另直接比较两对 wide 的 578 个理想三维向量。
+- [新增构造](Strengthen22.py)生成[四组证书](Strengthened.json)，另对 1,064 个坏件运行同一套独立重放。它按控制点和单轴分开给出可证裕量，不优化最大裕量。
+- [后续补证](../papers/Review-23.md)把两题的两种控制字段结果都推到 0.25 nm。见[第 23 轮复算](README-23.md)，其中 Cross23.py 从结点重建并核对两轮的全域证书。
+
 ## 一个只接收报告的判定示例
 
 本例只支持正文第 7 节的有理面族。原有第 0 点报告已内置。输入依次为合同、裕量 nm、有序历史 JSON。每次补点或加位给出 [位置序号,层数,[原码 XYZ],[子格编号 XYZ]]。归一权重写 [4,层数,子格编号]。追加动作需要同时保留之前的回执。以下各条命令是分别运行的例子。
@@ -51,4 +60,6 @@ python -E -X utf8 -B Decide22.py review 1/10 '[[1,4,[0,335,4989],[8,15,3]]]'
 
 ## Lean
 
-在仓库根目录运行 `lake env node tools/check-lean.mjs`，使用锁定的 Lean 4.24.0 和 Mathlib 核验[证明源码](../proofs/)。本轮新增证明见 [Cut22](../proofs/Cut22.lean)，依赖 [Ray21](../proofs/Ray21.lean)。[核验记录](../evidence/Verification-22.txt)列有源码哈希和公理清单。六条新定理涉及判别条件与计数，未形式化具体样条、码字、全域极值或全部 Python 计算。
+在仓库根目录运行 `lake env node tools/check-lean.mjs`，使用锁定的 Lean 4.24.0 和 Mathlib 核验[证明源码](../proofs/)。本轮原始证明见 [Cut22](../proofs/Cut22.lean)，依赖 [Ray21](../proofs/Ray21.lean)。[核验记录](../evidence/Verification-22.txt)列有源码哈希和公理清单。六条新定理涉及判别条件与计数，未形式化具体样条、码字、全域极值或全部 Python 计算。
+
+复核增加 [Bridge22](../proofs/Bridge22.lean) 的五条引理，涵盖复核区间严格上侧、双侧条件以及良基确定性查询树上沿中心路径的区分、分组、切界。见[公理清单](../evidence/axioms.jsonl)。

@@ -4,7 +4,7 @@ This is a collection of AI-assisted working papers. The manuscripts are in Chine
 
 ## Suggested order of review
 
-For each claim, write down the quantifiers before checking the proof. Identify the allowed measurements, error set, edits, outputs, and persistent memory. A state budget counts distinct persistent values. Fixed programs and readout tables are free in these models. R1–14 assume no source distribution. In R20–21 the token tables measure a specified message encoding. R22 uses hypothetical tariffs or field depths. These metrics do not predict model quality or engineering time.
+For each claim, write down the quantifiers before checking the proof. Identify the allowed measurements, error set, edits, outputs, and persistent memory. A state budget counts distinct persistent values. Fixed programs and readout tables are free in these models. R1–14 assume no source distribution. In R20–21 the token tables measure a specified message encoding. R22 uses hypothetical tariffs or field depths. R23 counts new measurements conditional on the given exact records. These metrics do not predict model quality or engineering time.
 
 | Claim | Machine-checkable entry points | What still needs scrutiny |
 |---|---|---|
@@ -23,7 +23,8 @@ For each claim, write down the quantifiers before checking the proof. Identify t
 | R15–16. Paid measurements | [R15](papers/Research-15.md), [R16](papers/Research-16.md) | Keep the noise bound, allowed measurements, pre-existing evidence and joint history fixed when comparing prices. |
 | R17–19. Trim and continuous coverage | [R17](papers/Research-17.md), [R18](papers/Research-18.md), [R19](papers/Research-19.md) | Distinguish a valid witness, an exterior point removed by trim, and a sufficient upper bound. Inspect the assumptions of the two-query lower bound. |
 | R20–21. Shared unknown source | [R20](papers/Research-20.md), [R21](papers/Research-21.md) | Single-observation extrema may use different controls. Check re-encoding, the common source and the actual transcript. The exploratory 37-fallback result is separate from the frozen comparison. |
-| R22. Identifiability | [Paper](papers/Research-22.md), [Lean](proofs/Cut22.lean), [recipe](checks/README-22.md) | Verify the two different impossibility quantifiers, the restriction to exact control fields in Theorem 3, and the tiny promise margin. Distinguish a price for 400 candidates from a uniform bound for a continuous family. |
+| R22. Identifiability | [Paper](papers/Research-22.md), [Lean](proofs/Cut22.lean), [adaptive paths](proofs/Bridge22.lean), [recipe](checks/README-22.md) | Verify the two different impossibility quantifiers, the restriction to exact control fields in Theorem 3, and the tiny promise margin. Distinguish a price for 400 candidates from a uniform bound for a continuous family. |
+| R23. Minimum sample count | [Paper](papers/Research-23.md), [control fields](papers/Review-23.md), [Lean](proofs/Width23.lean), [recipe](checks/README-23.md) | Distinguish a spatial reading from a pole or a coordinate. Check that both signs replay the accepting path and one violates the threshold. The 42-coordinate bound requires a common center for all row-axis groups. The rounded 0.25 nm case has no proved upper bound. |
 
 [Prior-art comparison for R13–14 (Chinese)](papers/Prior-art-13-14.zh.md) distinguishes standard tools from the specific geometric claims.
 
@@ -34,7 +35,7 @@ For each claim, write down the quantifiers before checking the proof. Identify t
 
 ## Rebuild and reproduce
 
-Use a fresh checkout. The [toolchain](lean-toolchain) is Lean 4.24.0 with Mathlib commit `f897ebcf72cd16f89ab4577d0c826cd14afaafc7`. For R1–19 the numerical checks use Node built-ins and an external Z3 CLI for R9 and R11. R20–22 certificate replay requires Python 3.11+ with assertions enabled. The reference runs used Node 24.24.0 and Z3 4.13.4 on Windows. To select Z3, set the `Z3` environment variable to an executable path or put `z3` on PATH. Use a short checkout path on Windows.
+Use a fresh checkout. The [toolchain](lean-toolchain) is Lean 4.24.0 with Mathlib commit `f897ebcf72cd16f89ab4577d0c826cd14afaafc7`. For R1–19 the numerical checks use Node built-ins and an external Z3 CLI for R9 and R11. R20–23 certificate replay requires Python 3.11+ with assertions enabled. The reference runs used Node 24.24.0 and Z3 4.13.4 on Windows. To select Z3, set the `Z3` environment variable to an executable path or put `z3` on PATH. Use a short checkout path on Windows.
 
 ```sh
 lean --version
@@ -81,16 +82,20 @@ node tools/index.mjs
 
 ### Reproducing the new rounds
 
-The [recent runner](tools/check-recent.py) copies checks into a fresh temporary directory. It runs representative node checks for R15–19, exact Python proof checkers for R20–21 and a rebuild of all 16 R22 tables and certificates. The default run checks claims about stored selections. Use the optional full mode to rescore all R21 addresses.
+The [recent runner](tools/check-recent.py) copies checks into a fresh temporary directory. It runs representative node checks for R15–19, exact Python proof checkers for R20–21 and a rebuild of all 16 original R22 results, the R22 review, all nine R23 results, and independent checks of control fields and coverage. The default run checks claims about stored selections. Use the optional full mode to rescore all R21 addresses.
 
 ```sh
 python -B tools/check-recent.py 15 16 17 18 19
 python -B tools/check-recent.py 20 21 --full
 python -B checks/Test22.py
+python -B checks/Review22.py
+python -B checks/Test23.py
+python -B checks/Review23.py
+python -B checks/Cross23.py
 ```
 
-- R15 has instructions in the paper. For R16–22 see the per-round README files in [checks](checks/). Run manual generation commands in a disposable copy of that folder. Several rewrite their fixtures. The portable Lean command runs at the repository root.
-- R20–22 use [publicly derived samples](checks/SOURCES.md). The default checks start from extracted geometry. They do not require the separate STEP pipeline. Re-running the search or a historical end-to-end data export may require NumPy, SciPy and the original data tools. Do not feed the evaluation witnesses to the selectors.
+- R15 has instructions in the paper. For R16–23 see the per-round README files in [checks](checks/). Run manual generation commands in a disposable copy of that folder. Several rewrite their fixtures. The portable Lean command runs at the repository root.
+- R20–23 use [publicly derived samples](checks/SOURCES.md). The default checks start from extracted geometry. They do not require the separate STEP pipeline. Re-running the search or a historical end-to-end data export may require NumPy, SciPy and the original data tools. Do not feed the evaluation witnesses to the selectors.
 - For R22, compare [rounding collisions](checks/Regression-22.json) with [exact null directions](checks/Kernel-22.json). Check the grade of the new point by deducting the half-nanometre error per coordinate. The assumptions required for a pass are stronger than those required to rule out one candidate.
 - For a small executable decision example, see [Decide22](checks/Decide22.py) and the [reply examples](checks/README-22.md). Run the same observation under the promise and review contracts. Changing the contract changes the decision.
 
@@ -100,4 +105,4 @@ Record the commit, module or manuscript section, precise hypothesis, verdict and
 
 ### Editorial scope
 
-Round 1 was reconstructed from the original derivation. Rounds 2–22 retain their historical setting. Links, runner instructions and review notices have been adapted for this repository. The per-round PowerShell scripts used local toolchain layouts and were replaced by the portable runners above. The R9 program locates Z3 through an argument, environment variable or PATH. R11 accepts Z3_PATH, Z3 or PATH in that order. Lean sources are unchanged. R22 Test22 copies the Python dependencies without the two unused Lean files. Project-wide Lean verification runs separately. Citations link to the relevant external work rather than redistributing third-party papers.
+Round 1 was reconstructed from the original derivation. Rounds 2–23 retain their historical setting. Links, runner instructions and review notices have been adapted for this repository. The per-round PowerShell scripts used local toolchain layouts and were replaced by the portable runners above. The R9 program locates Z3 through an argument, environment variable or PATH. R11 accepts Z3_PATH, Z3 or PATH in that order. The original Lean sources are preserved. Bridge22 adds five statements and Width23 adds six. The R22 review fixes endpoint quantization and checks all 90 stored prices. The new R23 supplement documents the larger margin for control queries. R22 Test22 copies the Python dependencies without the two unused Lean files. Project-wide Lean verification runs separately. Citations link to the relevant external work rather than redistributing third-party papers.

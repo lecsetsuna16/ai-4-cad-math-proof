@@ -1,0 +1,20 @@
+PASS 7209 scalar cases, 9 weight endpoints and 164.5 nm tie
+tie s= 43467669504/18395193857989 initial nm= [0, 14, 164] Z= 329/2 canonical (164, 1) canonical flat 329 old flat 330
+PASS 87 stored endpoint triples; 90 fixed prices, adaptive minimax prices and plans; 12 infeasible.
+5000 wide 1 anchor gap <= 0.300000000001 nm, witness min excess XYZ [0.707103461253, None, None]
+5000 row 399 anchor gap <= 1.40001e-07 nm, witness min excess XYZ [0.00187153277, 0.000302286123, 6.72863e-07]
+5000 thin 399 anchor gap <= 1.40001e-07 nm, witness min excess XYZ [1.02805e-07, 1.00346e-07, 1.02053e-07]
+50000 wide 1 anchor gap <= 0.300000000001 nm, witness min excess XYZ [0.788426909832, None, None]
+50000 row 399 anchor gap <= 1.40001e-07 nm, witness min excess XYZ [1.65848e-06, 5.02508e-07, 2.94097e-07]
+50000 thin 399 anchor gap <= 1.40001e-07 nm, witness min excess XYZ [1.0001e-07, 1.03143e-07, 1.00461e-07]
+PASS witnesses, five old answers per alternative, BCC, weight codes, D, grid nulls and wide XYZ.
+5000 poles14 gamma nm 1/1000 ceil 4999.998869665806 floor 5000001119304141/1000000000000 cover leaves 50 steps nm [1057, 1374]
+5000 axes42 gamma nm 3/5000000 ceil 4999.999999316595 floor 5000000000618207/1000000000000 cover leaves 69 steps nm [1057, 1374, 1585, 1796]
+50000 poles14 gamma nm 1/1000000 ceil 49999.999998956419 floor 25000000000543987/500000000000 cover leaves 62 steps nm [7254, 9430]
+50000 axes42 gamma nm 1/4000000 ceil 49999.999999738988 floor 25000000000125907/500000000000 cover leaves 63 steps nm [7254, 9430]
+5000 poles14 133 anchor gap <= 0.001250000001 nm, witness min excess XYZ [0.001119304141, None, None]
+5000 axes42 399 anchor gap <= 7.50001e-07 nm, witness min excess XYZ [0.00187092277, 0.000301676123, 6.18207e-07]
+50000 poles14 133 anchor gap <= 1.250001e-06 nm, witness min excess XYZ [1.087974e-06, None, None]
+50000 axes42 399 anchor gap <= 3.12501e-07 nm, witness min excess XYZ [1.48598e-06, 3.30008e-07, 2.51814e-07]
+PASS witnesses, five old answers per alternative, BCC, weight codes, D, grid nulls.
+PASS R22 review, 1064 additional alternatives

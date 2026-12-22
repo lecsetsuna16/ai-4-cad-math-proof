@@ -85,10 +85,10 @@ def check_line():
  def bounds(x):
   return [x/(F(b,n)+F(5,8)*x)for b in [a,a+1]]
  def out(i,k,s):
-  if i==4:return (int((1<<k)*(1-64*s)),)
+  if i==4:return (min((1<<k)-1,((1<<k)*(1-64*s))//1),)
   v=F(M['menu'][i][1],65536);t=2*v*(1-v)
   errs=[0,(1-2*v)*Y*t*s/(1-(1-t)*s),(1-t)*h*t*s/(1-(1-t)*s)]
-  return tuple((round(y),int((1<<k)*(y-round(y)+F(1,2))))for y in errs)
+  return tuple((round(y),min((1<<k)-1,((1<<k)*(y-round(y)+F(1,2)))//1))for y in errs)
  def level(x,i,k):
   a,b=[out(i,k,z)for z in bounds(x)]
   assert a==b

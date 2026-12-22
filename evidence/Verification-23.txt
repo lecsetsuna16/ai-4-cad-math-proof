@@ -1,0 +1,10 @@
+Lean (version 4.24.0, x86_64-w64-windows-gnu, commit 797c613eb9b6d4ec95db23e3e00af9ac6657f24b, Release)
+Mathlib v4.24.0 f897ebcf72cd16f89ab4577d0c826cd14afaafc7
+Width23.lean SHA256 1A200A16B5BC0F320F7163AD1A200108722088703B6EEC5343E36589C8049648
+'Width23.short_kernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Width23.accepting_path' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Width23.dominance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Width23.sign_escape' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Width23.cube_path' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Width23.diameter_stop' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS Width23.lean | Lean exit 0 | 6 theorems | 6 axiom reports

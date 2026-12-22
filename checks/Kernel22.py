@@ -55,7 +55,7 @@ def witnesses(C,name,gamma,gap,app):
   assert norm2(vec)>(C.M+gamma)**2
   limits.append(dict(row=i,omitted=t,axis=r,step_nm=v,lower_nm=root(norm2(vec),12)))
  low=min(limits,key=lambda a:F(a['lower_nm']))
- # Every claimed alternative is rechecked from its physical poles in Audit22.
+ # Audit22 checks exact increments; NetReplay22 rebuilds all physical nets.
  # Here also evaluate the hardest one directly, without the increment formula.
  Y=coords(Z,N[low['omitted']],low['row'],low['axis'],low['step_nm'])
  C.ok(Y);assert root(norm2(C.witness(Y)),12)==low['lower_nm']

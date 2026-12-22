@@ -1,6 +1,6 @@
 # Lean declarations by round
 
-520 names across 57 modules. Links point to the theorem statements. The last column gives the direct local imports at module level. See the [axiom ledger](evidence/axioms.jsonl) for the full per-name dependencies on axioms. R1 has no dedicated Lean module.
+531 names across 59 modules. Links point to the theorem statements. The last column gives the direct local imports at module level. See the [axiom ledger](evidence/axioms.jsonl) for the full per-name dependencies on axioms. R1 has no dedicated Lean module.
 
 | Round | Module | Named theorems | Local imports |
 |---|---|---:|---|
@@ -61,6 +61,8 @@
 | [20](papers/Research-20.md) | [Solid20](#solid20) | 7 | — |
 | [21](papers/Research-21.md) | [Ray21](#ray21) | 6 | — |
 | [22](papers/Research-22.md) | [Cut22](#cut22) | 6 | [Ray21](proofs/Ray21.lean) |
+| [22](papers/Research-22.md) | [Bridge22](#bridge22) | 5 | [Cut22](proofs/Cut22.lean) |
+| [23](papers/Research-23.md) | [Width23](#width23) | 6 | — |
 
 ## Recovery
 
@@ -866,3 +868,24 @@
 - [`Cut22.two_per_group`](proofs/Cut22.lean#L53)
 - [`Cut22.promised`](proofs/Cut22.lean#L89)
 - [`Cut22.review_zone`](proofs/Cut22.lean#L92)
+
+## Bridge22
+
+[Source](proofs/Bridge22.lean) · [R22 manuscript](papers/Research-22.md)
+
+- [`R22Bridge.review_upper`](proofs/Bridge22.lean#L8)
+- [`R22Bridge.review_both`](proofs/Bridge22.lean#L12)
+- [`R22Bridge.separate`](proofs/Bridge22.lean#L34)
+- [`R22Bridge.path_groups`](proofs/Bridge22.lean#L45)
+- [`R22Bridge.path_cut`](proofs/Bridge22.lean#L63)
+
+## Width23
+
+[Source](proofs/Width23.lean) · [R23 manuscript](papers/Research-23.md)
+
+- [`Width23.short_kernel`](proofs/Width23.lean#L61)
+- [`Width23.accepting_path`](proofs/Width23.lean#L79)
+- [`Width23.dominance`](proofs/Width23.lean#L92)
+- [`Width23.sign_escape`](proofs/Width23.lean#L107)
+- [`Width23.cube_path`](proofs/Width23.lean#L123)
+- [`Width23.diameter_stop`](proofs/Width23.lean#L145)
