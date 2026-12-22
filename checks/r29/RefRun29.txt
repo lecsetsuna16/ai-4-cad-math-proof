@@ -1,0 +1,15 @@
+C1 rank 3
+C1 permutations (rank only) {'3': 24}
+C1 multiply all numerators and denominator by 1+v: basis ValueError no sparse basis
+C1 cancel common factor: 3
+C2 rank 2
+C2 permutations (rank only) {'2': 24}
+C2 multiply all numerators and denominator by 1+v: basis ValueError no sparse basis
+C2 cancel common factor: 2
+identity bits 15 all first-coordinate indices 32767 nearest half bin 5 /2 at 17606 distance 5851/1073741824 5.449168384075165e-06 same answers everywhere
+identity bits 18 all first-coordinate indices 262143 nearest half bin 5 /2 at 140848 distance 5851/1073741824 5.449168384075165e-06 same answers everywhere
+same index fractions (1/2,1/2): (2, 2) vs (1, 2) at rounded U 5726623061/17179869184
+warped f: [1.4999999665745045, 1.5000000332411711]
+second field, U, exact inverse, prematurely rounded path, answers: 9/16 18/25 9663676415/17179869184 4 3
+961 exact support identities. Independent boxes in the old coordinates double the (1,1) bound.
+Two bijective full codes; worst-case unit query depths for target x: 1 and 2.

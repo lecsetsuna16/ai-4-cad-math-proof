@@ -1,0 +1,33 @@
+Python 3.12.16
+PASS first-run snapshots
+Run Wire28.py
+PASS 0.365s receiver C2 fail 18 pack [[2234, 2234, [1, 0, 0]], [2233, 2235, [0, 0, 0]], [18153, 18161, [5, 0, 0]], [18154, 18161, [5, 0, 0]]]
+Run Discover28.py
+PASS 0.134s C2 2 [[Fraction(1, 1), Fraction(1, 1), Fraction(1, 1), Fraction(1, 1)], [1, -1, 1, -1], (1, 1, -1, -1), (1, -1, -1, 1)] [[Fraction(1, 1), Fraction(0,
+Run Select28.py
+PASS 4.569s C2 {'accuracy': 7645, 'capacity': 180} 1535 (18, 27, Fraction(1, 9000), Fraction(501, 50000), 9.113775696892561e-08, 9579.432299993698, [Fraction(1, 2
+Run Bench28.py
+PASS 5.913s C2 205 3689 {('pass', 18, 4): 77, ('review', 18, 4): 49, ('review', 17, 3): 1, ('fail', 18, 4): 77, ('review', 18, 3): 1}
+Run R28_cases_key.py
+PASS 0.147s public file SHA256 1e323b0bba4938f4f686656bdca4063c7d622d55a12bf3b69abf5e59ed7d62b4
+Run R27_shear15.py Truth-27.json
+PASS 0.995s holdout 70 calls 17 18 1248
+Run R27_check15.py
+PASS 2.545s OK total 386050 guard 3.063152319002638e-08 radius bound 9.834158716158789e-08 exact: 25583877995053116604297/260153193918006558720000000000
+Run Lower28.py
+PASS 0.089s PASS lower bounds {'strict': {'n': 23398, 'leaves': 70194, 'lower': 17}, 'promise': {'n': 11699, 'leaves': 23398, 'lower': 15}, 'pair': [[Fraction(11,
+Run Audit28.py
+PASS 7.264s PASS 585 packets {('B', 'pass'): 66, ('B', 'fail'): 71, ('B', 'review'): 38, ('C1', 'pass'): 78, ('C1', 'review'): 50, ('C1', 'fail'): 77, ('C2', 'pas
+Run Joint28.py
+PASS 0.237s C2 ['fail'] [5.000000006033158, 5.005000125912748]
+Run Compare28.py
+PASS 9.921s C2 [('ordinary', 'volume', 4, 0.4774887, 0), ('ordinary', 'target', 4, 0.2498345, 0), ('active', 'volume', 4, 0.509477, 0), ('active', 'target', 4, 0.
+Run Wire28.py --test
+PASS 2.815s receiver C2 fail 18 pack [[2234, 2234, [1, 0, 0]], [2233, 2235, [0, 0, 0]], [18153, 18161, [5, 0, 0]], [18154, 18161, [5, 0, 0]]]
+Run Promise28.py
+PASS 4.091s hard promise C2 8.424964447753042e-08 118 1888 Counter({('pass', 16): 59, ('fail', 16): 59})
+Run Stress28.py
+PASS 0.122s (18157, 18154) [[4, 0, 0], [5, 0, 0]] minimax normalized Z drift for any constant surrogate >= 4.4602013865024177e-07
+Run Verify28.py
+PASS 18.908s C2 [65530, 736264] 25.5918900220864 9579.432299993698 [1.1354553e-08, 1.3681231929896977e-08, 5.1139656593664544e-08, 9.057765714663626e-08]
+PASS full replay, certificates and negative controls

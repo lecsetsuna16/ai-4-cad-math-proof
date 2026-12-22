@@ -1,0 +1,17 @@
+PASS frozen inputs and script hashes 3.12.16
+PASS Judge30.py Input30.json Solution30.json 5.05 s open reasons Counter()
+PASS Pair30.py Input30.json 10 12 0.682 s }
+PASS Pair30.py Input30.json 35 10 0.647 s }
+PASS Pair30.py Input30.json 35 70 0.64 s }
+PASS Gates30.py 0.209 s {'cuts': [Fraction(1, 66), Fraction(456, 2093)], 'p': 3, 'addr': [2, 7], 'physical': [Fraction(23, 8
+PASS Limits30.py 0.067 s PASS 7 rounding depths; 1 nm promise classification at physical p=10 but not p=12 for the nearest-ad
+PASS Compare30.py 0.699 s marginal vs joint Counter({('both', 'both'): 42, ('both', 'reject'): 24, ('pass', 'pass'): 18})
+PASS Independent30.py 9.343 s PASS independent 84 shells, 122 comparisons. Each net node/edge coefficient checked by exact unisolv
+PASS Replay30.py 0.94 s PASS raw replay 24 threshold sites [[], [], [[1, 2, 7]]] 34bit (Fraction(2245096541, 8589934592), Fr
+PASS Plan30.py 3.381 s PASS 12 paths [[1, 1, 1], [0, 0, 1]] (Fraction(1, 4), Fraction(1, 2)) [(Fraction(1, 2), Fraction(3,
+PASS Attack30.py 1.617 s PASS 84 unsupported or invalid cases, tangency double roots and point-only adjacency
+PASS Budget30.py 1.516 s 70 3/8 whole fixed [96, 640] 85 85 640
+PASS Build30.py --frozen 14.411 s generated 84 registered shells
+PASS R30_trim_probe.py 0.139 s PASS
+PASS R29_field_recheck.py R29 8.065 s C2 2+u^2+3uv+v^3 proved 2 18 equal True
+PASS all independent R30 checks

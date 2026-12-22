@@ -1,0 +1,5 @@
+﻿tau_nm,case,queries,peak_p,budget_p,rounds,address_bits_fixed,address_bits_peak,variable_by_schedule_bits,reply_bits,label
+5000,anchor,2091,56,106,57,443292,234192,124744,175644,pass
+5000,opposite,2091,56,106,57,443292,234192,124744,175644,fail
+50000,anchor,2103,58,112,59,471072,243948,135900,176652,pass
+50000,opposite,2098,58,112,59,469952,243368,135738,176232,fail

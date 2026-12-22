@@ -1,0 +1,15 @@
+PASS 3 archives, first-run code and data
+3.12.16 full
+PASS Cold29.py Study29.json Answers29.json --all --quiet 80.591 s
+PASS Pair29.py Study29.json 27 2 4.311 s {"result": "equal", "same_chart": true, "vertex_map": [[["0", "0", "-1/100", "0"], ["0", "0", "-1/100", "0"]], [["-1/200", "1/200", "-1/200", "-1/200"], ["-1
+PASS Make29.py --hold 0.348 s generated 45
+PASS Identity29.py 1.53 s raw field cross products passed; chart/rank identical within each orbit {2: 6732, 1: 7653, 0: 4296}
+PASS Menu29.py 3.486 s {"G": "1/10000000", "Q": 17179869184, "p": 18, "index": [147456], "u": "9/16", "u_early": "9663676415/17179869184", "exact": [4, 4, 4, 3, 3], "early": [3, 3,
+PASS Replay29.py 4.422 s PASS raw-response replay Counter({'calls': 1620, 'pass': 30, 'review': 30, 'fail': 30}) cold plan equals old in 30 cases, 9 representative paths
+PASS Carry29.py 0.375 s raw lifts 30 all transported vertex lists, directions checked 200
+PASS Guard29.py 0.263 s 38 32 9.345925232793626e-08 ((2237, 2238), [0.5000000000582077, 0.49999999994179234], 'pass', 'pass')
+PASS R28_equivalence_check.py First-28.zip 1.315 s C2 cancel common factor: 2
+PASS R29_menu_check.py 0.629 s Two bijective full codes; worst-case unit query depths for target x: 1 and 2.
+PASS old/Verify28.py 19.399 s C2 [65530, 736264] 25.5918900220864 9579.432299993698 [1.1354553e-08, 1.3681231929896977e-08, 5.1139656593664544e-08, 9.057765714663626e-08]
+PASS Early29.py 21.159 s C2 True 1.2563381e-08 1.3681231929896977e-08 9.088172737833938e-08
+PASS exact raw-field identities, transport and independent replays

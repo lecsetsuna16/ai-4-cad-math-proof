@@ -1,0 +1,54 @@
+{
+ "same_16bit_codes": [
+  "33/10",
+  "8250001/2500000",
+  "18781639305449/5000000000000"
+ ],
+ "bounds": [
+  {
+   "family": "axis",
+   "uv_bits": 16,
+   "b": 26,
+   "eps": "1/131072",
+   "eps_display": 7.62939453125e-06,
+   "diameter_squared": "604225561/31665934879948800",
+   "diameter_display": 0.00013813489109950483,
+   "sufficient_by_this_bound": false,
+   "test_count": 45
+  },
+  {
+   "family": "oblique",
+   "uv_bits": 16,
+   "b": 26,
+   "eps": "1/2569142272",
+   "eps_display": 3.8923496409621957e-10,
+   "diameter_squared": "15026101561/12166026879794359880908800",
+   "diameter_display": 3.5143804481498576e-08,
+   "sufficient_by_this_bound": true,
+   "test_count": 45
+  },
+  {
+   "family": "pow2",
+   "uv_bits": 16,
+   "b": 26,
+   "eps": "161/8589934592",
+   "eps_display": 1.8742866814136505e-08,
+   "diameter_squared": "273529/2026619832316723200",
+   "diameter_display": 3.6738002951995964e-07,
+   "sufficient_by_this_bound": false,
+   "test_count": 45
+  },
+  {
+   "family": "pow6",
+   "uv_bits": 16,
+   "b": 26,
+   "eps": "441725428499240379137/158456325028528675187087900672",
+   "eps_display": 2.7876793710804008e-09,
+   "diameter_squared": "4256158998009081200181930155776155330606601/689622993389649986261256162217639132628432604982620979200",
+   "diameter_display": 7.85602858761216e-08,
+   "sufficient_by_this_bound": true,
+   "test_count": 45
+  }
+ ],
+ "algebraic_theoretical_eps_le": "1/847773696"
+}

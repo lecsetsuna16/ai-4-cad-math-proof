@@ -1,0 +1,24 @@
+Local p=16 search (seconds, development histories)
+{'M': 5000, 'source': 'anchor', 'depth': 16, 'gamma': Fraction(1, 4), 'contract': 'review', 'queries': 238, 'all_address_bits': 7616, 'all_reply_bits': 19992, 'rounds': 7, 'ceiling_asked': 247, 'static_after_pilot': 1866, 'radius_nm': 0.0938013921583954, 'label': 'pass'} seconds 25.698
+{'M': 5000, 'source': 'opposite', 'depth': 16, 'gamma': Fraction(1, 4), 'contract': 'review', 'queries': 241, 'all_address_bits': 7712, 'all_reply_bits': 20244, 'rounds': 7, 'ceiling_asked': 247, 'static_after_pilot': 1866, 'radius_nm': 0.0930253913899656, 'label': 'fail'} seconds 25.049
+{'M': 50000, 'source': 'anchor', 'depth': 16, 'gamma': Fraction(1, 4), 'contract': 'review', 'queries': 238, 'all_address_bits': 7616, 'all_reply_bits': 19992, 'rounds': 7, 'ceiling_asked': 243, 'static_after_pilot': 1840, 'radius_nm': 0.1065790326305056, 'label': 'pass'} seconds 26.253
+{'M': 50000, 'source': 'opposite', 'depth': 16, 'gamma': Fraction(1, 4), 'contract': 'review', 'queries': 237, 'all_address_bits': 7584, 'all_reply_bits': 19908, 'rounds': 7, 'ceiling_asked': 243, 'static_after_pilot': 1844, 'radius_nm': 0.10646190083357, 'label': 'fail'} seconds 31.094
+Seconds prelude/selection+source+cert [[3.6197, 22.0787], [2.9649, 22.084], [3.7298, 22.5232], [3.4843, 27.6097]]
+
+All-history protocol run at p=174 (seconds)
+{'M': 5000, 'source': 'anchor', 'depth': 174, 'gamma': Fraction(1, 10000000), 'contract': 'review', 'queries': 7171, 'all_address_bits': 2495508, 'all_reply_bits': 602364, 'rounds': 175, 'ceiling_asked': 7322, 'static_after_pilot': None, 'radius_nm': 1.8e-15, 'label': 'pass'} seconds 15.258
+{'M': 5000, 'source': 'opposite', 'depth': 174, 'gamma': Fraction(1, 10000000), 'contract': 'review', 'queries': 7171, 'all_address_bits': 2495508, 'all_reply_bits': 602364, 'rounds': 175, 'ceiling_asked': 7322, 'static_after_pilot': None, 'radius_nm': 1.8e-15, 'label': 'fail'} seconds 25.363
+{'M': 50000, 'source': 'anchor', 'depth': 174, 'gamma': Fraction(1, 10000000), 'contract': 'review', 'queries': 7069, 'all_address_bits': 2460012, 'all_reply_bits': 593796, 'rounds': 175, 'ceiling_asked': 7322, 'static_after_pilot': None, 'radius_nm': 1.8e-15, 'label': 'pass'} seconds 15.41
+{'M': 50000, 'source': 'opposite', 'depth': 174, 'gamma': Fraction(1, 10000000), 'contract': 'review', 'queries': 7060, 'all_address_bits': 2456880, 'all_reply_bits': 593040, 'rounds': 175, 'ceiling_asked': 7322, 'static_after_pilot': None, 'radius_nm': 1.8e-15, 'label': 'fail'} seconds 24.653
+Seconds prelude/selection+source+cert [[3.6858, 11.5719], [3.1871, 22.1754], [3.7467, 11.6636], [2.9756, 21.6774]]
+
+Transcript verification without floating selector
+PASS local 5000 anchor 238 pass
+PASS local 5000 opposite 241 fail
+PASS local 50000 anchor 238 pass
+PASS local 50000 opposite 237 fail
+PASS 174 5000 anchor 7171 pass
+PASS 174 5000 opposite 7171 fail
+PASS 174 50000 anchor 7069 pass
+PASS 174 50000 opposite 7060 fail
+PASS 8 trajectories, 3 whole conditional forests

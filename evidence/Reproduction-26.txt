@@ -1,0 +1,55 @@
+Python 3.12.16
+promise 3499999 11 22 3331428 9.409662261432669e-07
+review 6999999 12 24 9540000 9.929661127403063e-07
+mesh 1300 9.95527884299031e-07
+PASS Design 0.07 s regenerated 1
+promise admissible ordered blocks [1048576, 524288, 262144, 129152]
+review admissible ordered blocks [2097152, 1048576, 524288, 258304]
+old chart 32-bit locator critical squared error 9.81790708407523e-07
+PASS exact ratios, folded rows, inverse consistency checks
+PASS Bounds 0.194 s regenerated 0
+PASS p13 full proof and old non-transfer, physical minima 26,25, mesh two profiles and scalar identity
+PASS Obstacles 0.68 s regenerated 1
+promise [19, 8] 452 raw positive template bits 274816
+review [19, 22] 300 raw positive template bits 501600
+PASS Compile 0.194 s regenerated 1
+minimum retained receipts [('promise', 22, 2), ('review', 24, 4)]
+fixed recipe 256 bits, raw templates {'promise': 274816, 'review': 501600} source_code bits before recipe 58288
+PASS Prices 0.089 s regenerated 3
+Excluded unpromised source, forced use would give pass 4
+review 0 108 [1, 1, 1] [24, 23, 4] 2531
+review 30 108 [1, 1, 1] [24, 23, 4] 2531
+review 32 108 [1, 1, 1] [24, 23, 4] 2531
+promise 0 84 [1, 1, 1] [22, 22, 2] 1809
+promise 30 84 [1, 1, 1] [22, 22, 2] 1809
+promise 32 84 [1, 1, 1] [22, 22, 2] 1809
+mesh 0 108 [24, 23, 2] [25, 24, 4] 2633
+mesh 32 108 [24, 23, 2] [25, 24, 4] 2633
+promise two_searches 84 23 47 3852
+promise complement 84 24 26 2171
+promise fine 84 2 47 3698
+review two_searches 108 23 47 4940
+review complement 108 24 26 2787
+review fine 108 2 49 4860
+PASS Run 2.916 s regenerated 5
+PASS full polynomial identity promise 152 physical poles, checks 168
+PASS full polynomial identity review 418 physical poles, checks 504
+PASS replay 792 cases; 18286 actual responses
+[(('mesh', 0, 'fail'), 43), (('mesh', 0, 'pass'), 42), (('mesh', 0, 'review'), 23), (('mesh', 32, 'fail'), 43), (('mesh', 32, 'pass'), 42), (('mesh', 32, 'review'), 23), (('promise', 0, 'fail'), 42), (('promise', 0, 'pass'), 42), (('promise', 30, 'fail'), 42), (('promise', 30, 'pass'), 42), (('promise', 32, 'fail'), 42), (('promise', 32, 'pass'), 42), (('review', 0, 'fail'), 43), (('review', 0, 'pass'), 42), (('review', 0, 'review'), 23), (('review', 30, 'fail'), 43), (('review', 30, 'pass'), 42), (('review', 30, 'review'), 23), (('review', 32, 'fail'), 43), (('review', 32, 'pass'), 42), (('review', 32, 'review'), 23)]
+PASS Cert 1.376 s regenerated 0
+PASS both wire encodings 792 jobs, fixed recipe 32 bytes
+promise 4d433236010b1e030400000100000001009896800000002000000000000007fe
+review 4d433236020c1e03040000010000000100989680000000200000001a000007fe
+mesh 4d433236030c2003040000010000000100989680000000200000001500000514
+PASS Protocol 0.336 s regenerated 0
+PASS exact row bounds covering 67092481 interior UV addresses; positive integer slack 16407328194560
+PASS p14 separator 13255 106 (2, 3) (3, 3) (X,Z)
+PASS p14 middle-strip check, critical diameter bound 9.650238529194747e-08
+E scaled by 10^18, rounded down: 4999999899997760663 5000000216333321622
+PASS Addendum 0.493 s regenerated 0
+{'contract': 'review', 'p': 12, 'interior_positions': 15720960, 'internal_U_bits': 'exact', 'tests': 232, 'max_seen': 47, 'queries_upper': 48, 'addresses_required_ge': 6999999, 'bound_kind': 'diameter_squared_nm2', 'bound_exact': '1/123574291660800', 'bound_decimal': 8.092298054557396e-15}
+{'contract': 'review', 'p': 12, 'interior_positions': 15720960, 'internal_U_bits': 30, 'tests': 232, 'max_seen': 47, 'queries_upper': 48, 'addresses_required_ge': 6999999, 'bound_kind': 'diameter_squared_nm2', 'bound_exact': '5345746295569/543485482300929561801523200', 'bound_decimal': 9.836042488084426e-15}
+{'contract': 'promise', 'p': 11, 'interior_positions': 3928320, 'internal_U_bits': 'exact', 'tests': 197, 'max_seen': 43, 'queries_upper': 44, 'addresses_required_ge': 3499999, 'bound_kind': 'one_sided_squared_excess_nm2', 'bound_exact': '700000000000001/785663900000000000000', 'bound_decimal': 8.909662261432668e-07}
+{'contract': 'promise', 'p': 11, 'interior_positions': 3928320, 'internal_U_bits': 30, 'tests': 197, 'max_seen': 43, 'queries_upper': 44, 'addresses_required_ge': 3499999, 'bound_kind': 'one_sided_squared_excess_nm2', 'bound_exact': '48416715301513737411/51489269350400000000000000', 'bound_decimal': 9.403263225978872e-07}
+PASS Candidate 1.328 s regenerated 1
+PASS full, Lean checked separately

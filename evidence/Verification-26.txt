@@ -1,0 +1,12 @@
+Lean (version 4.24.0, x86_64-w64-windows-gnu, commit 797c613eb9b6d4ec95db23e3e00af9ac6657f24b, Release)
+Mathlib v4.24.0 f897ebcf72cd16f89ab4577d0c826cd14afaafc7
+Signs26.lean SHA256 9FF9CB195921CC39F5077AF11DFD3CDC65C3337FF1803872A97F57699F6B0FFA
+'Signs26.review_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Signs26.promised_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Signs26.cross' does not depend on any axioms
+'Signs26.binary_side' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Signs26.boundary_cell' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Signs26.lattice_side' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Signs26.next_capacity' depends on axioms: [propext, Quot.sound]
+'Signs26.phase' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS Signs26.lean | Lean exit 0 | 8 theorems | 8 axiom reports

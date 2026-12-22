@@ -1,0 +1,66 @@
+Python 3.12.16 full
+5000 two rows suffice, E >= 5000.041912813 nm
+50000 two rows suffice, E >= 50001.86473384 nm
+PASS Pair25.py 10.65 s
+p13: no half boundary between values, all 67092481 interior addresses
+p14: sentinels 47185919 62914560 straddling-diameter <= 9.650238529194747e-08
+rational p16 global 3.5143804481498576e-08
+pow6 p16 global 7.85602858761216e-08
+silver p16 global 4.945021706547196e-08
+axis all-grid p16 and mixed upper constants OK
+elevation, positive weights, piecewise reparameterization and mixing checks OK
+histories and closed/open endpoints {'pass': 103, 'fail': 102, 'review': 11}
+PASS Audit25.py 2.78 s
+FAIL certified 5000 nm 40 retained, E >= 5000.235689488 nm
+FAIL certified 50000 nm 41 retained, E >= 50001.971172958 nm
+PASS Reject25.py 9.69 s
+5000 nm | strict margin, pool lower bound, 17+2 interpolation, one fresh point OK | pass leaves [293, 289, 228, 242]
+50000 nm | strict margin, pool lower bound, 17+2 interpolation, one fresh point OK | pass leaves [415, 407, 384, 386]
+PASS Cross25.py 55.96 s
+5000 241 [[1, 30544, [1309, 3274, -1007]], [1, 34995, [-839, 3498, -1065]]] 28832 5000.041912813 [1, 28826, [1498, 4771, 6], Fraction(5000020674957, 1000000000)]
+50000 237 [[65535, 30532, [18123, 23225, 14947]], [65535, 34984, [8598, 32075, 17558]]] 37696 50001.86473384 [65535, 37674, [-13435, 48164, 57], Fraction(25001058551339, 500000000)]
+PASS Pool25.py 17.72 s Pair-25.json Pool-25.json
+5000 [3.1502387089186388, 3.1502387089186388] 17528490 1717960 0.0008123367197866117 248984584469035510
+1/4 promise 105 4424
+1/4 review 106 4466
+1/10000000 promise 126 5306
+1/10000000 review 127 5348
+50000 [3.1502387089186388, 3.1502387089186388] 17528490 21415729 0.0006148098925658109 1227864916316878566
+1/4 promise 111 4676
+1/4 review 112 4718
+1/10000000 promise 132 5558
+1/10000000 review 133 5600
+PASS Uniform25.py 3.17 s Constants-25.json Uniform-25.csv
+5000 2091 [48, 54, 56] pass [4999.244644595115, 4999.911074721123]
+5000 2091 [48, 54, 56] fail [5000.187850412029, 5000.351492483592]
+50000 2103 [54, 58, 56] pass [49999.504849885314, 49999.94542450152]
+50000 2098 [54, 58, 56] fail [50001.91628816341, 50002.39985719092]
+PASS ReplayN25.py 28.76 s
+{'tau_nm': 5000, 'case': 'anchor', 'queries': 2091, 'peak_p': 56, 'budget_p': 106, 'rounds': 57, 'address_bits_fixed': 443292, 'address_bits_peak': 234192, 'variable_by_schedule_bits': 124744, 'reply_bits': 175644, 'label': 'pass'} [48, 54, 56] 8.983
+{'tau_nm': 5000, 'case': 'opposite', 'queries': 2091, 'peak_p': 56, 'budget_p': 106, 'rounds': 57, 'address_bits_fixed': 443292, 'address_bits_peak': 234192, 'variable_by_schedule_bits': 124744, 'reply_bits': 175644, 'label': 'fail'} [48, 54, 56] 7.909
+{'tau_nm': 50000, 'case': 'anchor', 'queries': 2103, 'peak_p': 58, 'budget_p': 112, 'rounds': 59, 'address_bits_fixed': 471072, 'address_bits_peak': 243948, 'variable_by_schedule_bits': 135900, 'reply_bits': 176652, 'label': 'pass'} [54, 58, 56] 8.553
+{'tau_nm': 50000, 'case': 'opposite', 'queries': 2098, 'peak_p': 58, 'budget_p': 112, 'rounds': 59, 'address_bits_fixed': 469952, 'address_bits_peak': 243368, 'variable_by_schedule_bits': 135738, 'reply_bits': 176232, 'label': 'fail'} [54, 58, 56] 7.295
+PASS RunN25.py 32.98 s Realised-25.csv TraceN-25.json.gz
+PASS rational 16 26 36 histories
+PASS silver 16 26 36 histories
+PASS pow2 14 24 36 histories
+PASS pow6 16 26 36 histories
+PASS mesh_mix 32 32 36 histories
+PASS patch_mix 32 32 36 histories
+PASS Select25.py 2.92 s Synthetic-25.csv Truth-25.json Questions-25.json
+axis collision, 65537 equal X codes, every v 33/10 8250001/2500000 18781639305449/5000000000000
+axis address radius 7.62939453125e-06 E diameter <= 0.00013813489109950483 sufficient? False
+oblique address radius 3.8923496409621957e-10 E diameter <= 3.5143804481498576e-08 sufficient? True
+pow2 address radius 1.8742866814136505e-08 E diameter <= 3.6738002951995964e-07 sufficient? False
+pow6 address radius 2.7876793710804008e-09 E diameter <= 7.85602858761216e-08 sufficient? True
+PASS R25_grid.py 0.63 s R25_grid.json
+local 5000 0 238 93 pass [4999.221707233347, 4999.948838183012]
+local 5000 1 241 84 fail [5000.152808840242, 5000.370533647598]
+local 50000 0 238 90 pass [49999.46669207002, 49999.98469410184]
+local 50000 1 237 95 fail [50001.87590680202, 50002.43613841547]
+174 5000 0 7171 98 pass [4999.315118095906, 4999.840601375946]
+174 5000 1 7171 98 fail [5000.258310569953, 5000.281032306886]
+174 50000 0 7069 98 pass [49999.57233374366, 49999.877940643106]
+174 50000 1 7060 98 fail [50001.98439214457, 50002.331753209684]
+PASS R25_packets.py 102.79 s R25_packet_174.json R25_packet_local.json
+PASS full R25. R24 base checks and Lean are separate.

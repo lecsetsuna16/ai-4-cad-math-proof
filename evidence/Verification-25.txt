@@ -1,0 +1,12 @@
+Lean (version 4.24.0, x86_64-w64-windows-gnu, commit 797c613eb9b6d4ec95db23e3e00af9ac6657f24b, Release)
+Mathlib v4.24.0 f897ebcf72cd16f89ab4577d0c826cd14afaafc7
+Addresses25.lean SHA256 F4BA8778A6F46F2FCB5DC6BEECF8B893915FF1C82AAFF63F2D3C265046741809
+'Addresses25.between_codes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Addresses25.slice_kill' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Addresses25.two_strips' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Addresses25.singleton_obstruction' does not depend on any axioms
+'Addresses25.square_lift' depends on axioms: [propext, Quot.sound]
+'Addresses25.chord' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Addresses25.pair_axis' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Addresses25.square_14' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS Addresses25.lean | Lean exit 0 | 8 theorems | 8 axiom reports

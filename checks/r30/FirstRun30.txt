@@ -1,0 +1,22 @@
+06EBEDD5254DB7BB7575C8A6EBBE65CACEA7C39A271459AB5DFD74710FA71D5C
+generated 84 registered shells
+Exact30.py
+Input30.json
+Judge30.py
+Shell30.py
+cold 84 Counter({'both': 42, 'reject': 24, 'pass': 18})
+open reasons Counter()
+90707D3D7B0CD67B06FA3AE5ED7CD2817DC34CFBCF44613CED153316741E2614
+5 3/8 compiled default [219, 1263] 191 61 129
+5 3/8 compiled fixed [96, 640] 85 19 4
+28 1/2 half default [129, 1014] 112 60 748
+28 1/2 half fixed [96, 640] 84 40 46
+31 3/8 half default [129, 1013] 112 60 748
+31 3/8 half fixed [96, 640] 87 14 46
+35 1/2 whole default [96, 876] 85 85 876
+35 1/2 whole fixed [96, 640] 86 86 640
+52 1/2 compiled default [219, 1263] 194 61 129
+52 1/2 compiled fixed [96, 640] 84 32 4
+70 3/8 whole default [96, 876] 87 87 876
+70 3/8 whole fixed [96, 640] 85 85 640
+PASS 84 unsupported or invalid cases, tangency double roots and point-only adjacency

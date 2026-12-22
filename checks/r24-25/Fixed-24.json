@@ -1,0 +1,26 @@
+[
+ {
+  "M": 5000,
+  "max_x": 2,
+  "max_y": 14,
+  "leaves": [
+   14,
+   14
+  ],
+  "alpha_millionth": 6842,
+  "min_fixed_at_1e7": 68420,
+  "branching_upper": 6
+ },
+ {
+  "M": 50000,
+  "max_x": 2,
+  "max_y": 36,
+  "leaves": [
+   16,
+   17
+  ],
+  "alpha_millionth": 2127,
+  "min_fixed_at_1e7": 21270,
+  "branching_upper": 10
+ }
+]

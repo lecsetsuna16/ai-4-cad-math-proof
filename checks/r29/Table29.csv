@@ -1,0 +1,136 @@
+item,family,change,arm,equivalent,bytes,own_result,comparison,rank_or_stage,queries_or_reason
+0,0,smaller,raw,0,684,proved,different,2,18
+0,0,smaller,cancel,0,684,proved,different,2,18
+0,0,smaller,intrinsic,0,684,proved,different,2,18
+1,2,split,raw,1,6686,proved,equal,2,18
+1,2,split,cancel,1,6686,proved,equal,2,18
+1,2,split,intrinsic,1,6686,proved,equal,2,18
+2,1,all,raw,1,33464,open,unproved,geometry,ValueError nonidentity registration
+2,1,all,cancel,1,33464,open,unproved,geometry,ValueError nonidentity registration
+2,1,all,intrinsic,1,33464,proved,equal,3,18
+3,0,elevated,raw,1,1089,proved,equal,2,18
+3,0,elevated,cancel,1,1089,proved,equal,2,18
+3,0,elevated,intrinsic,1,1089,proved,equal,2,18
+4,0,early,raw,0,663,open,unproved,geometry,ValueError unsupported protocol
+4,0,early,cancel,0,663,open,unproved,geometry,ValueError unsupported protocol
+4,0,early,intrinsic,0,663,open,unproved,geometry,ValueError unsupported protocol
+5,2,warp,raw,1,1865,open,unproved,geometry,ValueError nonidentity registration
+5,2,warp,cancel,1,1865,open,unproved,geometry,ValueError nonidentity registration
+5,2,warp,intrinsic,1,1865,proved,equal,2,18
+6,2,columns,raw,1,1357,proved,equal,2,18
+6,2,columns,cancel,1,1357,proved,equal,2,18
+6,2,columns,intrinsic,1,1357,proved,equal,2,18
+7,0,split,raw,1,3542,proved,equal,2,18
+7,0,split,cancel,1,3542,proved,equal,2,18
+7,0,split,intrinsic,1,3542,proved,equal,2,18
+8,1,smaller,raw,0,1577,proved,different,3,18
+8,1,smaller,cancel,0,1577,proved,different,3,18
+8,1,smaller,intrinsic,0,1577,proved,different,3,18
+9,0,factor,raw,1,1083,open,unproved,direction,ValueError no sparse basis
+9,0,factor,cancel,1,1083,proved,equal,2,18
+9,0,factor,intrinsic,1,1083,proved,equal,2,18
+10,2,elevated,raw,1,1793,proved,equal,2,18
+10,2,elevated,cancel,1,1793,proved,equal,2,18
+10,2,elevated,intrinsic,1,1793,proved,equal,2,18
+11,1,zero,raw,0,2077,open,unproved,geometry,ValueError raw sign or zero unresolved
+11,1,zero,cancel,0,2077,open,unproved,geometry,ValueError raw sign or zero unresolved
+11,1,zero,intrinsic,0,2077,open,unproved,geometry,ValueError raw sign or zero unresolved
+12,0,zero,raw,0,948,open,unproved,geometry,ValueError raw sign or zero unresolved
+12,0,zero,cancel,0,948,open,unproved,geometry,ValueError raw sign or zero unresolved
+12,0,zero,intrinsic,0,948,open,unproved,geometry,ValueError raw sign or zero unresolved
+13,0,mixed,raw,1,2720,open,unproved,geometry,ValueError nonidentity registration
+13,0,mixed,cancel,1,2720,open,unproved,geometry,ValueError nonidentity registration
+13,0,mixed,intrinsic,1,2720,proved,equal,2,18
+14,0,wrongtrim,raw,0,684,open,unproved,geometry,ValueError trim transport
+14,0,wrongtrim,cancel,0,684,open,unproved,geometry,ValueError trim transport
+14,0,wrongtrim,intrinsic,0,684,open,unproved,geometry,ValueError trim transport
+15,2,mixed,raw,1,4175,open,unproved,geometry,ValueError nonidentity registration
+15,2,mixed,cancel,1,4175,open,unproved,geometry,ValueError nonidentity registration
+15,2,mixed,intrinsic,1,4175,proved,equal,2,18
+16,1,broken,raw,0,8979,open,unproved,geometry,ValueError pieces do not extend to one field
+16,1,broken,cancel,0,8979,open,unproved,geometry,ValueError pieces do not extend to one field
+16,1,broken,intrinsic,0,8979,open,unproved,geometry,ValueError pieces do not extend to one field
+17,2,negative,raw,1,2449,open,unproved,geometry,ValueError unnormalized sign
+17,2,negative,cancel,1,2449,proved,equal,2,18
+17,2,negative,intrinsic,1,2449,proved,equal,2,18
+18,1,elevated,raw,1,2167,proved,equal,3,18
+18,1,elevated,cancel,1,2167,proved,equal,3,18
+18,1,elevated,intrinsic,1,2167,proved,equal,3,18
+19,2,zero,raw,0,1731,open,unproved,geometry,ValueError raw sign or zero unresolved
+19,2,zero,cancel,0,1731,open,unproved,geometry,ValueError raw sign or zero unresolved
+19,2,zero,intrinsic,0,1731,open,unproved,geometry,ValueError raw sign or zero unresolved
+20,1,factor,raw,1,2694,open,unproved,direction,ValueError no sparse basis
+20,1,factor,cancel,1,2694,proved,equal,3,18
+20,1,factor,intrinsic,1,2694,proved,equal,3,18
+21,0,broken,raw,0,3726,open,unproved,geometry,ValueError pieces do not extend to one field
+21,0,broken,cancel,0,3726,open,unproved,geometry,ValueError pieces do not extend to one field
+21,0,broken,intrinsic,0,3726,open,unproved,geometry,ValueError pieces do not extend to one field
+22,2,broken,raw,0,6779,open,unproved,geometry,ValueError pieces do not extend to one field
+22,2,broken,cancel,0,6779,open,unproved,geometry,ValueError pieces do not extend to one field
+22,2,broken,intrinsic,0,6779,open,unproved,geometry,ValueError pieces do not extend to one field
+23,1,mixed,raw,1,5193,open,unproved,geometry,ValueError nonidentity registration
+23,1,mixed,cancel,1,5193,open,unproved,geometry,ValueError nonidentity registration
+23,1,mixed,intrinsic,1,5193,proved,equal,3,18
+24,0,columns,raw,1,684,proved,equal,2,18
+24,0,columns,cancel,1,684,proved,equal,2,18
+24,0,columns,intrinsic,1,684,proved,equal,2,18
+25,1,dense,raw,1,2204,open,unproved,direction,ValueError no sparse basis
+25,1,dense,cancel,1,2204,open,unproved,direction,ValueError no sparse basis
+25,1,dense,intrinsic,1,2204,proved,equal,3,18
+26,2,factor,raw,1,2257,open,unproved,direction,ValueError no sparse basis
+26,2,factor,cancel,1,2257,proved,equal,2,18
+26,2,factor,intrinsic,1,2257,proved,equal,2,18
+27,1,columns,raw,1,1577,proved,equal,3,18
+27,1,columns,cancel,1,1577,proved,equal,3,18
+27,1,columns,intrinsic,1,1577,proved,equal,3,18
+28,0,all,raw,1,17585,open,unproved,geometry,ValueError nonidentity registration
+28,0,all,cancel,1,17585,open,unproved,geometry,ValueError nonidentity registration
+28,0,all,intrinsic,1,17585,proved,equal,2,18
+29,2,all,raw,1,26085,open,unproved,geometry,ValueError nonidentity registration
+29,2,all,cancel,1,26085,open,unproved,geometry,ValueError nonidentity registration
+29,2,all,intrinsic,1,26085,proved,equal,2,18
+30,1,negative,raw,1,2709,open,unproved,geometry,ValueError unnormalized sign
+30,1,negative,cancel,1,2709,proved,equal,3,18
+30,1,negative,intrinsic,1,2709,proved,equal,3,18
+31,0,dense,raw,1,1093,open,unproved,direction,AssertionError 
+31,0,dense,cancel,1,1093,open,unproved,direction,AssertionError 
+31,0,dense,intrinsic,1,1093,proved,equal,2,18
+32,0,warp,raw,1,1031,open,unproved,geometry,ValueError nonidentity registration
+32,0,warp,cancel,1,1031,open,unproved,geometry,ValueError nonidentity registration
+32,0,warp,intrinsic,1,1031,proved,equal,2,18
+33,1,split,raw,1,9171,proved,equal,3,18
+33,1,split,cancel,1,9171,proved,equal,3,18
+33,1,split,intrinsic,1,9171,proved,equal,3,18
+34,1,early,raw,0,1556,open,unproved,geometry,ValueError unsupported protocol
+34,1,early,cancel,0,1556,open,unproved,geometry,ValueError unsupported protocol
+34,1,early,intrinsic,0,1556,open,unproved,geometry,ValueError unsupported protocol
+35,0,negative,raw,1,1118,open,unproved,geometry,ValueError unnormalized sign
+35,0,negative,cancel,1,1118,proved,equal,2,18
+35,0,negative,intrinsic,1,1118,proved,equal,2,18
+36,2,dense,raw,1,1823,open,unproved,direction,ValueError no sparse basis
+36,2,dense,cancel,1,1823,open,unproved,direction,ValueError no sparse basis
+36,2,dense,intrinsic,1,1823,proved,equal,2,18
+37,2,smaller,raw,0,1357,proved,different,2,18
+37,2,smaller,cancel,0,1357,proved,different,2,18
+37,2,smaller,intrinsic,0,1357,proved,different,2,18
+38,1,warp,raw,1,2323,open,unproved,geometry,ValueError nonidentity registration
+38,1,warp,cancel,1,2323,open,unproved,geometry,ValueError nonidentity registration
+38,1,warp,intrinsic,1,2323,proved,equal,3,18
+39,0,lift,raw,1,1285,open,unproved,direction,ValueError no sparse basis
+39,0,lift,cancel,1,1285,open,unproved,direction,ValueError no sparse basis
+39,0,lift,intrinsic,1,1285,proved,equal,2,18
+40,2,early,raw,0,1336,open,unproved,geometry,ValueError unsupported protocol
+40,2,early,cancel,0,1336,open,unproved,geometry,ValueError unsupported protocol
+40,2,early,intrinsic,0,1336,open,unproved,geometry,ValueError unsupported protocol
+41,1,wrongtrim,raw,0,1577,open,unproved,geometry,ValueError trim transport
+41,1,wrongtrim,cancel,0,1577,open,unproved,geometry,ValueError trim transport
+41,1,wrongtrim,intrinsic,0,1577,open,unproved,geometry,ValueError trim transport
+42,2,wrongtrim,raw,0,1357,open,unproved,geometry,ValueError trim transport
+42,2,wrongtrim,cancel,0,1357,open,unproved,geometry,ValueError trim transport
+42,2,wrongtrim,intrinsic,0,1357,open,unproved,geometry,ValueError trim transport
+43,2,lift,raw,1,2425,open,unproved,direction,ValueError ambient dimension
+43,2,lift,cancel,1,2425,open,unproved,direction,ValueError ambient dimension
+43,2,lift,intrinsic,1,2425,proved,equal,2,18
+44,1,lift,raw,1,2815,open,unproved,direction,ValueError ambient dimension
+44,1,lift,cancel,1,2815,open,unproved,direction,ValueError ambient dimension
+44,1,lift,intrinsic,1,2815,proved,equal,3,18

@@ -1,0 +1,48 @@
+<!doctype html><html lang="zh-Hans"><meta charset="utf-8"><title>一张开壳的三种分面</title><meta name="viewport" content="width=device-width,initial-scale=1"><style>
+*{box-sizing:border-box}body{margin:0;background:#f3f5f4;color:#192e39;font:16px/1.6 system-ui,"Microsoft YaHei",sans-serif}main{max-width:1000px;margin:auto;padding:24px}h1{font-size:clamp(24px,4vw,37px);line-height:1.3;margin:.4em 0}p{margin:.6em 0}small{color:#45636c}section{padding:16px;border:1px solid #d3dddb;border-radius:12px;background:white;margin:15px 0}.row{display:flex;align-items:center;gap:10px;flex-wrap:wrap}label{font-size:15px}select,button{background:#f1f6f6;color:inherit;border:1px solid #b3c7c9;padding:6px 12px;font:inherit;border-radius:7px}select,button,input{cursor:pointer}svg{display:block;width:100%;height:auto}.tag{font-size:17px;fill:#153c46;text-anchor:middle}input{width:min(300px,60vw);accent-color:#06776f}b{font-size:21px}#result{color:#096c69}hr{border:none;border-top:1px solid #d9e4e3}.muted{font-size:14px;color:#426069}#decision{padding-left:10px;border-left:4px solid #137c73}</style>
+<main><small>几何信息恢复　／　第 30 轮　／　离线合成例</small>
+<h1>换分面、移圆孔、改权重关系</h1>
+<p>改变分面只会移动蓝色虚线。圆孔会裁掉真正的峰值。权重关系决定两侧能否同时过线。</p>
+<section>
+<div class="row"><label>分面 <select id="shape"><option value="2">2 面</option><option value="3">3 面</option><option value="5" selected>5 面</option></select></label>
+<label>圆心 <select id="hole"><option value="0">居中</option><option value="1" selected>左移 12.5 mm</option></select></label>
+<label>权重 <select id="joint"><option value="0">同向</option><option value="1">反向，和为 2.4</option></select></label></div>
+<svg viewBox="0 0 900 480" aria-label="沿世界 Z 轴俯视的注册域。深绿和浅绿色分别为两个支撑面，白色表示剪除。">
+<path d="M50 40H450V440H50Z" stroke="#244655" stroke-width="2" fill="#cbe6e1"/>
+<path d="M450 40H750V140H850V440H450Z" stroke="#244655" stroke-width="2" fill="#deeced"/>
+<path d="M75 410.3125h43.75v-21.875H96.875v-21.875H75Z" fill="white" stroke="#244655" stroke-width="2"/>
+<circle id="disk" cx="200" cy="240" r="100" fill="white" stroke="#244655" stroke-width="2"/>
+<path d="M450 40V440" stroke="#203749" stroke-width="5"/>
+<g fill="none" stroke="#186bd0" stroke-width="2.5" stroke-dasharray="8 4"><path id="diam"/><path id="bottom" d="M50 352.853H450 M56.061 352.853V440"/></g>
+<g class="tag"><text x="248" y="83">左支撑面</text><text x="620" y="83">右支撑面</text><text x="650" y="210">右峰</text><text x="478" y="408" text-anchor="start">真实接缝</text><text x="258" y="399">新地址的物理落点</text><text x="450" y="470">沿 Z 俯视　宽 200 mm，高 100 mm</text></g>
+<path d="M154.545 363.746 L183 383" stroke="#bf571b" fill="none" stroke-width="1.5"/>
+<g fill="#c2571a" stroke="white" stroke-width="2"><circle cx="650" cy="240" r="7"/><circle cx="154.545" cy="363.746" r="7"/><circle id="peak" r="7"/></g>
+</svg>
+<div class="muted" id="cuts"></div></section>
+<section><div class="row"><label for="w">左权重</label><input id="w" type="range" min="800" max="1600" value="950"><output id="n"></output><button id="threshold">同向临界值</button></div>
+<div id="values"></div><div id="result"></div><hr><div id="decision"></div></section>
+<p class="muted">上面是指定权重的一件，下面是只知联合范围时能签什么。橙点只表示物理位置，切换分面不会改写真几何。左峰在圆周上，居中时显示四个并列峰中的一个。图按已注册 XY 绘制，位移单位为 µm，精确结果见配套有理数证书。</p></main>
+<script>
+const el=id=>document.getElementById(id)
+let critical=false
+function paint(){
+ const h=Number(el('hole').value),k=Number(el('shape').value),opp=Number(el('joint').value),x=h?200:250
+ const w=critical?(h?49/57:1):Number(el('w').value)/1000,r=opp?2.4-w:w
+ const q=h?15/64:49/256,L=24*w*q/(1+(w-1)*q),R=20*r/(3+r)
+ el('n').textContent=(critical?(h?'49/57':'1'):w.toFixed(3))+'　右权重 '+r.toFixed(5)
+ el('disk').setAttribute('cx',x)
+ el('diam').setAttribute('d',k>=3?'M50 240H'+(x-100)+' M'+(x+100)+' 240H450':'')
+ el('bottom').style.display=k==5?'':'none'
+ el('peak').setAttribute('cx',x+(h?100:100/Math.SQRT2))
+ el('peak').setAttribute('cy',240-(h?0:100/Math.SQRT2))
+ el('cuts').textContent=k==2?'当前没有人工分缝。':'水平切分在孔两侧保留 '+(h?'12.5 mm 和 37.5 mm':'25 mm 和 25 mm')+' 的两段人工缝。'
+ el('values').textContent='左峰 '+L.toFixed(6)+' µm　　　　右峰 '+R.toFixed(6)+' µm'
+ const pass=!opp&&(critical||w<=(h?49/57:1))
+ el('result').innerHTML='<b>'+ (pass?'这件通过':'这件超差')+'</b>　最大位移 '+(critical?5:Math.max(L,R)).toFixed(6)+' µm'
+ el('result').style.color=pass?'#096c69':'#ac4418'
+ el('decision').textContent=opp?'只知反向联动也足够拒收。两侧峰值较大的一个至少为 '+(h?'6.046198':'5.510549')+' µm。':'只知同向联动仍有两种可能。'+(h?'精确新地址在权重 49/57 时读 2，稍大就读 3。':'可在 (1/2, 3/4) 读数。权重 1 时读 4，稍大就读 5。')
+}
+for(const id of ['shape','hole','joint','w'])el(id).oninput=()=>{if(id!=='shape')critical=false;paint()}
+el('threshold').onclick=()=>{critical=true;el('joint').value='0';el('w').value=el('hole').value==='1'?860:1000;paint()}
+paint()
+</script></html>

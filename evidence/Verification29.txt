@@ -1,0 +1,14 @@
+Lean (version 4.24.0, x86_64-w64-windows-gnu, commit 797c613eb9b6d4ec95db23e3e00af9ac6657f24b, Release)
+Mathlib v4.24.0 f897ebcf72cd16f89ab4577d0c826cd14afaafc7
+Equiv29.lean SHA256 822C34DB281421131F4862316D8101C0BE32595D41647019B8E0CC222CB71A7C
+'Equiv29.lift_stop' does not depend on any axioms
+'Equiv29.simulate' does not depend on any axioms
+'Equiv29.same_budget' does not depend on any axioms
+'Equiv29.coarse_action' does not depend on any axioms
+'Equiv29.collision' does not depend on any axioms
+'Equiv29.same_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Equiv29.shared_residual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Equiv29.reuse_guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Equiv29.normalize_noise' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Equiv29.resolution' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS Equiv29.lean | Lean exit 0 | 10 theorems | 10 axiom reports

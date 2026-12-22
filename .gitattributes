@@ -4,3 +4,18 @@
 *.md text eol=lf
 *.jsonl text eol=lf
 *.txt text eol=lf
+*.zip binary
+*.gz binary
+# Frozen R28-R30 inputs are checked byte for byte against the original snapshots.
+checks/r28/Discovery-28.json -text whitespace=cr-at-eol
+checks/r28/First-28.txt -text whitespace=cr-at-eol
+checks/r28/Plans-28.json -text whitespace=cr-at-eol
+checks/r28/R28_public.json -text whitespace=cr-at-eol
+checks/r28/Sources-28.json -text whitespace=cr-at-eol
+checks/r28/Truth-27.json -text whitespace=cr-at-eol
+checks/r29/Before29.txt -text whitespace=cr-at-eol
+checks/r29/Study29.json -text whitespace=cr-at-eol
+checks/r30/Before30.txt -text whitespace=cr-at-eol
+# Byte-identical check output and Lean source with original line endings and whitespace.
+checks/r29/Table29.csv whitespace=-blank-at-eol
+proofs/Equiv29.lean whitespace=-blank-at-eol

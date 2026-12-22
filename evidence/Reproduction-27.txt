@@ -1,0 +1,55 @@
+Python 3.12.16
+B ordered count 43815 131445 promise 21907 43814
+A ordered count 800001
+216 products: det, task norm, raw norm 0.04174356939697266 19.254960720268244 15.930597445464915
+small-distortion theoretical example p=26, task diameter 4.842877388000488e-08
+PASS Theory27 0.106 s files 0
+derivatives [(0.7015384615384616, 3.0), (3.72, 5.501538461538462)]
+plan 13 512 7168 51380224 52 ((Fraction(1, 2), Fraction(17, 100), Fraction(8, 25)), (Fraction(7, 2), Fraction(17, 25), Fraction(9, 10))) 8.797692440248931e-08
+identity collision [(Fraction(7, 2), Fraction(3570714014271, 1000000000000)), (Fraction(7, 2), Fraction(3570714414271, 1000000000000))]
+PASS 167 min/max queries 50 52 max certificate 4 decisions {'pass': 66, 'fail': 66, 'review': 35}
+PASS R27_mixed 1.437 s files 1
+PASS exact strip intersections 167 subset counts (only among saved rows, for same label) {('pass', 2): 65, ('fail', 2): 65, ('pass', 1): 1, ('review', 1): 4, ('fail', 1): 1, ('review', 4): 31}
+PASS all identity projections. Cartesian product equality also holds after trim.
+PASS R27_polygon_check 1.766 s files 0
+PASS 15 34 31 width 4.656612873077393e-10 min det 0.042012 K 19.130534133104828 diameter 9.60124054829484e-08 upper 79
+cases 105 observed 77 79 packet<= 6
+PASS R27_single 0.975 s files 1
+PASS independent joint 3D interval check {'pass': 43, 'fail': 43, 'review': 19}
+PASS R27_single_check 0.607 s files 0
+13 10000 0 of 12440 None
+13 100000 0 of 12440 None
+14 10000 0 of 12800 None
+14 100000 116 of 12800 [21, 41, 32, 4, 101, ['1/2', '9/2'], 9.960095117442392e-08, 19705.44191870359]
+15 10000 332 of 12920 [19, 11, 32, 3, 105, ['1/2', '9/2'], 9.828754845663386e-08, 5840.410505022322]
+15 100000 2027 of 12920 [19, 11, 32, 3, 105, ['1/2', '9/2'], 9.828754845663386e-08, 5840.410505022322]
+16 10000 1637 of 12960 [19, 5, 16, 3, 105, ['1/2', '9/2'], 9.459435684671346e-08, 2014.8262145027281]
+16 100000 3713 of 12960 [19, 5, 16, 3, 105, ['1/2', '9/2'], 9.459435684671346e-08, 2014.8262145027281]
+17 10000 2515 of 12960 [18, 3, 16, 0, 101, ['1/2', '9/2'], 9.87812013463783e-08, 1243.2849577682377]
+17 100000 5429 of 12960 [18, 3, 16, 0, 101, ['1/2', '9/2'], 9.87812013463783e-08, 1243.2849577682377]
+18 10000 3757 of 12960 [18, 3, 8, 0, 105, ['1/2', '9/2'], 9.42426212270788e-08, 1003.053453233507]
+18 100000 7342 of 12960 [18, 3, 8, 0, 105, ['1/2', '9/2'], 9.42426212270788e-08, 1003.053453233507]
+PASS Atlas27 6.881 s files 2
+A A 167 Counter({'pass': 66, 'fail': 66, 'review': 35}) [('points', 25, 28, 4609), ('batches', 25, 27, 4446), ('kept', 2, 4, 660), ('explicit', 950, 1064, 175142), ('sync', 300, 336, 55308)]
+B 14-100000 105 Counter({'pass': 43, 'fail': 43, 'review': 19}) [('points', 20, 21, 2131), ('batches', 19, 20, 2026), ('kept', 3, 4, 416), ('explicit', 800, 840, 85240), ('sync', 240, 252, 25572)]
+B 15-10000 105 Counter({'pass': 43, 'fail': 43, 'review': 19}) [('points', 18, 19, 1984), ('batches', 17, 18, 1879), ('kept', 3, 4, 416), ('explicit', 756, 798, 83328), ('sync', 216, 228, 23808)]
+B 17-10000 105 Counter({'pass': 43, 'fail': 43, 'review': 19}) [('points', 17, 18, 1888), ('batches', 16, 17, 1783), ('kept', 3, 4, 416), ('explicit', 782, 828, 86848), ('sync', 204, 216, 22656)]
+holdout 15-10000 70 Counter({'pass': 27, 'fail': 23, 'review': 20}) [('points', 18, 19, 1301), ('batches', 17, 18, 1231), ('kept', 3, 4, 249), ('explicit', 756, 798, 54642), ('sync', 216, 228, 15612)]
+PASS Bench27 4.298 s files 4
+PASS template 14-100000 radius 9.960095117442392e-08 L 55.970237658602485 inverse 19705.44191870359
+PASS template 15-10000 radius 9.828754845663386e-08 L 51.74382983905647 inverse 5840.410505022322
+PASS template 15-100000 radius 9.828754845663386e-08 L 51.74382983905647 inverse 5840.410505022322
+PASS template 16-10000 radius 9.459435684671346e-08 L 22.39239038837823 inverse 2014.8262145027281
+PASS template 16-100000 radius 9.459435684671346e-08 L 22.39239038837823 inverse 2014.8262145027281
+PASS template 17-10000 radius 9.87812013463783e-08 L 18.13113387347094 inverse 1243.2849577682377
+PASS template 17-100000 radius 9.87812013463783e-08 L 18.13113387347094 inverse 1243.2849577682377
+PASS template 18-10000 radius 9.42426212270788e-08 L 9.065626093094632 inverse 1003.053453233507
+PASS template 18-100000 radius 9.42426212270788e-08 L 9.065626093094632 inverse 1003.053453233507
+PASS 552 histories 11913 complete paid replies; same sign via closed-subset LP [(('A', 'A', 1), 5), (('A', 'A', 2), 131), (('A', 'A', 4), 31), (('B', '14-100000', 1), 4), (('B', '14-100000', 2), 82), (('B', '14-100000', 4), 19), (('B', '15-10000', 1), 4), (('B', '15-10000', 2), 82), (('B', '15-10000', 4), 19), (('B', '17-10000', 1), 4), (('B', '17-10000', 2), 82), (('B', '17-10000', 4), 19), (('holdout', '15-10000', 1), 16), (('holdout', '15-10000', 2), 34), (('holdout', '15-10000', 3), 6), (('holdout', '15-10000', 4), 14)]
+PASS Audit27 4.581 s files 1
+PASS transcripts, 2 packets, 3 nonunique source pairs
+[['A', 'A', 'explicit', 167, 28, 1064, 1976, 912, 256, 656, 1, 175142, 150376], ['A', 'A', 'sync', 167, 28, 336, 624, 288, 256, 32, 1, 55308, 47312], ['B', '14-100000', 'explicit', 105, 21, 840, 3318, 2478, 256, 2222, 1, 85240, 257602], ['B', '14-100000', 'sync', 105, 21, 252, 948, 696, 256, 440, 1, 25572, 72200], ['B', '15-10000', 'explicit', 105, 19, 798, 3318, 2520, 256, 2264, 1, 83328, 259514], ['B', '15-10000', 'sync', 105, 19, 228, 948, 720, 256, 464, 1, 23808, 73964], ['B', '17-10000', 'explicit', 105, 18, 828, 3318, 2490, 256, 2234, 1, 86848, 255994], ['B', '17-10000', 'sync', 105, 18, 216, 948, 732, 256, 476, 1, 22656, 75116]]
+PASS Wire27 1.424 s files 3
+PASS chart inverse and active addresses, 289+19 common points, hidden trim conflict
+PASS Extra27 0.128 s files 1
+PASS all requested checks. Lean is separate.

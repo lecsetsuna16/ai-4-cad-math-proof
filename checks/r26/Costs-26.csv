@@ -1,0 +1,10 @@
+mode,method,p,points,rounds,address,sync,explicit
+review,old48,14,48,24,1344,576,1920
+review,old26,14,26,25,728,312,1040
+review,candidate,12,48,24,1152,576,1728
+review,active,12,24,23,576,288,864
+promise,old48,14,48,24,1344,576,1920
+promise,old26,14,26,25,728,312,1040
+promise,candidate,11,44,22,968,528,1496
+promise,active,11,22,22,484,264,748
+mesh,active,12,25,24,600,300,900

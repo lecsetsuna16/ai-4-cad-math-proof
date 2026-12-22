@@ -1,0 +1,15 @@
+Lean (version 4.24.0, x86_64-w64-windows-gnu, commit 797c613eb9b6d4ec95db23e3e00af9ac6657f24b, Release)
+Mathlib v4.24.0 f897ebcf72cd16f89ab4577d0c826cd14afaafc7
+Coupled27.lean SHA256 4796C63F7C3F43ACB8C07539579D3A98ED90ED4222E2D58B8AA7213B78E849F8
+'Coupled27.subfamily' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Coupled27.no_switch' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Coupled27.simultaneous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Coupled27.sheet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Coupled27.cut_hi' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Coupled27.cut_lo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Coupled27.force_bad' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Coupled27.force_good' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Coupled27.inside' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Coupled27.dual_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Coupled27.null_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS Coupled27.lean | Lean exit 0 | 11 theorems | 11 axiom reports

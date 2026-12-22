@@ -1,6 +1,6 @@
 # Lean declarations by round
 
-531 names across 59 modules. Links point to the theorem statements. The last column gives the direct local imports at module level. See the [axiom ledger](evidence/axioms.jsonl) for the full per-name dependencies on axioms. R1 has no dedicated Lean module.
+599 names across 66 modules. Links point to the theorem statements. The last column gives the direct local imports at module level. See the [axiom ledger](evidence/axioms.jsonl) for the full per-name dependencies on axioms. R1 has no dedicated Lean module.
 
 | Round | Module | Named theorems | Local imports |
 |---|---|---:|---|
@@ -63,6 +63,13 @@
 | [22](papers/Research-22.md) | [Cut22](#cut22) | 6 | [Ray21](proofs/Ray21.lean) |
 | [22](papers/Research-22.md) | [Bridge22](#bridge22) | 5 | [Cut22](proofs/Cut22.lean) |
 | [23](papers/Research-23.md) | [Width23](#width23) | 6 | — |
+| [24](papers/Research-24.md) | [Brackets24](#brackets24) | 8 | — |
+| [25](papers/Research-25.md) | [Addresses25](#addresses25) | 8 | — |
+| [26](papers/Research-26.md) | [Signs26](#signs26) | 8 | — |
+| [27](papers/Research-27.md) | [Coupled27](#coupled27) | 11 | — |
+| [28](papers/Research-28.md) | [Bands28](#bands28) | 13 | — |
+| [29](papers/Research-29.md) | [Equiv29](#equiv29) | 10 | — |
+| [30](papers/Research-30.md) | [Glued30](#glued30) | 10 | — |
 
 ## Recovery
 
@@ -889,3 +896,106 @@
 - [`Width23.sign_escape`](proofs/Width23.lean#L107)
 - [`Width23.cube_path`](proofs/Width23.lean#L123)
 - [`Width23.diameter_stop`](proofs/Width23.lean#L145)
+
+## Brackets24
+
+[Source](proofs/Brackets24.lean) · [R24 manuscript](papers/Research-24.md)
+
+- [`Brackets24.same_side`](proofs/Brackets24.lean#L13)
+- [`Brackets24.interval_split`](proofs/Brackets24.lean#L21)
+- [`Brackets24.local_cut`](proofs/Brackets24.lean#L35)
+- [`Brackets24.gap_from_nominal`](proofs/Brackets24.lean#L47)
+- [`Brackets24.spare_phase`](proofs/Brackets24.lean#L58)
+- [`Brackets24.lift_bad`](proofs/Brackets24.lean#L93)
+- [`Brackets24.rectangle`](proofs/Brackets24.lean#L102)
+- [`Brackets24.tradeoff`](proofs/Brackets24.lean#L112)
+
+## Addresses25
+
+[Source](proofs/Addresses25.lean) · [R25 manuscript](papers/Research-25.md)
+
+- [`Addresses25.between_codes`](proofs/Addresses25.lean#L11)
+- [`Addresses25.slice_kill`](proofs/Addresses25.lean#L25)
+- [`Addresses25.two_strips`](proofs/Addresses25.lean#L30)
+- [`Addresses25.singleton_obstruction`](proofs/Addresses25.lean#L44)
+- [`Addresses25.square_lift`](proofs/Addresses25.lean#L53)
+- [`Addresses25.chord`](proofs/Addresses25.lean#L56)
+- [`Addresses25.pair_axis`](proofs/Addresses25.lean#L63)
+- [`Addresses25.square_14`](proofs/Addresses25.lean#L74)
+
+## Signs26
+
+[Source](proofs/Signs26.lean) · [R26 manuscript](papers/Research-26.md)
+
+- [`Signs26.review_cut`](proofs/Signs26.lean#L11)
+- [`Signs26.promised_cut`](proofs/Signs26.lean#L26)
+- [`Signs26.cross`](proofs/Signs26.lean#L38)
+- [`Signs26.binary_side`](proofs/Signs26.lean#L47)
+- [`Signs26.boundary_cell`](proofs/Signs26.lean#L53)
+- [`Signs26.lattice_side`](proofs/Signs26.lean#L60)
+- [`Signs26.next_capacity`](proofs/Signs26.lean#L69)
+- [`Signs26.phase`](proofs/Signs26.lean#L73)
+
+## Coupled27
+
+[Source](proofs/Coupled27.lean) · [R27 manuscript](papers/Research-27.md)
+
+- [`Coupled27.sheet`](proofs/Coupled27.lean#L9)
+- [`Coupled27.cut_hi`](proofs/Coupled27.lean#L14)
+- [`Coupled27.cut_lo`](proofs/Coupled27.lean#L21)
+- [`Coupled27.force_bad`](proofs/Coupled27.lean#L29)
+- [`Coupled27.force_good`](proofs/Coupled27.lean#L35)
+- [`Coupled27.inside`](proofs/Coupled27.lean#L42)
+- [`Coupled27.dual_step`](proofs/Coupled27.lean#L56)
+- [`Coupled27.null_shift`](proofs/Coupled27.lean#L63)
+- [`Coupled27.subfamily`](proofs/Coupled27.lean#L72)
+- [`Coupled27.no_switch`](proofs/Coupled27.lean#L83)
+- [`Coupled27.simultaneous`](proofs/Coupled27.lean#L96)
+
+## Bands28
+
+[Source](proofs/Bands28.lean) · [R28 manuscript](papers/Research-28.md)
+
+- [`Bands28.invisible_iff`](proofs/Bands28.lean#L9)
+- [`Bands28.shared_mask`](proofs/Bands28.lean#L21)
+- [`Bands28.normalized`](proofs/Bands28.lean#L27)
+- [`Bands28.shared_gap`](proofs/Bands28.lean#L41)
+- [`Bands28.certified_fail`](proofs/Bands28.lean#L46)
+- [`Bands28.certified_pass`](proofs/Bands28.lean#L52)
+- [`Bands28.certified_review`](proofs/Bands28.lean#L58)
+- [`Bands28.joint_budget`](proofs/Bands28.lean#L74)
+- [`Bands28.support`](proofs/Bands28.lean#L84)
+- [`Bands28.between`](proofs/Bands28.lean#L93)
+- [`Bands28.pole`](proofs/Bands28.lean#L106)
+- [`Bands28.promise_hi`](proofs/Bands28.lean#L117)
+- [`Bands28.promise_lo`](proofs/Bands28.lean#L129)
+
+## Equiv29
+
+[Source](proofs/Equiv29.lean) · [R29 manuscript](papers/Research-29.md)
+
+- [`Equiv29.lift_stop`](proofs/Equiv29.lean#L19)
+- [`Equiv29.simulate`](proofs/Equiv29.lean#L27)
+- [`Equiv29.same_budget`](proofs/Equiv29.lean#L50)
+- [`Equiv29.coarse_action`](proofs/Equiv29.lean#L56)
+- [`Equiv29.collision`](proofs/Equiv29.lean#L66)
+- [`Equiv29.same_support`](proofs/Equiv29.lean#L73)
+- [`Equiv29.shared_residual`](proofs/Equiv29.lean#L87)
+- [`Equiv29.reuse_guard`](proofs/Equiv29.lean#L92)
+- [`Equiv29.normalize_noise`](proofs/Equiv29.lean#L98)
+- [`Equiv29.resolution`](proofs/Equiv29.lean#L104)
+
+## Glued30
+
+[Source](proofs/Glued30.lean) · [R30 manuscript](papers/Research-30.md)
+
+- [`Glued30.carry`](proofs/Glued30.lean#L14)
+- [`Glued30.compress_sites`](proofs/Glued30.lean#L26)
+- [`Glued30.threshold_test`](proofs/Glued30.lean#L35)
+- [`Glued30.positive_weight`](proofs/Glued30.lean#L50)
+- [`Glued30.clear_cut`](proofs/Glued30.lean#L54)
+- [`Glued30.monotone_bump`](proofs/Glued30.lean#L59)
+- [`Glued30.joint_bad`](proofs/Glued30.lean#L65)
+- [`Glued30.disk_center`](proofs/Glued30.lean#L71)
+- [`Glued30.disk_shift`](proofs/Glued30.lean#L74)
+- [`Glued30.prefix_right`](proofs/Glued30.lean#L81)

@@ -1,0 +1,5 @@
+﻿M,source,depth,gamma,contract,queries,all_address_bits,all_reply_bits,rounds,ceiling_asked,static_after_pilot,radius_nm,label
+5000,anchor,174,1/10000000,review,7171,2495508,602364,175,7322,,1.8e-15,pass
+5000,opposite,174,1/10000000,review,7171,2495508,602364,175,7322,,1.8e-15,fail
+50000,anchor,174,1/10000000,review,7069,2460012,593796,175,7322,,1.8e-15,pass
+50000,opposite,174,1/10000000,review,7060,2456880,593040,175,7322,,1.8e-15,fail

@@ -1,0 +1,20 @@
+centered hole, w 1 max (micrometers) 147/32 4.59375
+centered hole, w 1035/931 max (micrometers) 5 5.0
+centered hole, w 5/4 max (micrometers) 5880/1073 5.479962721342032
+4 scenarios with identical 3x3 qualification and displacement data
+shift hole, w=1: witness (Fraction(21, 32), Fraction(33, 64)) 708939/131072 5.408775329589844
+seam 0 1/4 and 3/4 1
+seam 0 1/8 and 5/8 1
+centered, high w, interior witness (Fraction(1, 2), Fraction(49, 64)) 5.15217010339389
+one-query finite test (Fraction(7, 32), Fraction(33, 64)) [4, 5, 'OUT', 'OUT']
+at w*, halfway value 1/2 requires non-dyadic B 931/49576
+at w*, halfway value 3/2 requires non-dyadic B 931/16456
+at w*, halfway value 5/2 requires non-dyadic B 931/9832
+at w*, halfway value 7/2 requires non-dyadic B 6517/48952
+at w*, halfway value 9/2 requires non-dyadic B 931/5416
+two-face diagnostic: same marginal range, same seam, different joint minimum of max 80/19 40/7
+PASS
+C1 1+v proved 3 18 equal True
+C1 2+u^2+3uv+v^3 proved 3 18 equal True
+C2 1+v proved 2 18 equal True
+C2 2+u^2+3uv+v^3 proved 2 18 equal True
