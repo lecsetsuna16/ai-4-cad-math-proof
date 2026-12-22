@@ -1,0 +1,35 @@
+One measured run for each benchmark, Node.js 24.24.0. Times vary.
+Sweep measures each set of public sensor-selection problems inside the program.
+All plans and cost bounds are recomputed. Common rational direction lifts are cached.
+{"eta":"0.010","mode":"equal","base":2,"legal":176,"skipped":113,"improved":176,"unchanged":0,"pending":0,"count":{"1/1/perpendicular":176}} elapsed_ms 2001.4
+{"eta":"0.010","mode":"weighted","base":3,"legal":176,"skipped":113,"improved":176,"unchanged":0,"pending":0,"count":{"1/1/perpendicular":176}} elapsed_ms 1562.6
+{"eta":"0.016","mode":"equal","base":2,"legal":176,"skipped":113,"improved":176,"unchanged":0,"pending":0,"count":{"1/1/perpendicular":176}} elapsed_ms 1675.9
+{"eta":"0.016","mode":"weighted","base":3,"legal":176,"skipped":113,"improved":176,"unchanged":0,"pending":0,"count":{"2/2/perpendicular":36,"1/1/perpendicular":140}} elapsed_ms 1621.9
+{"eta":"0.043","mode":"equal","base":2,"legal":176,"skipped":113,"improved":176,"unchanged":0,"pending":0,"count":{"1/1/perpendicular":176}} elapsed_ms 2008.8
+{"eta":"0.043","mode":"weighted","base":3,"legal":176,"skipped":113,"improved":176,"unchanged":0,"pending":0,"count":{"2/2/perpendicular":176}} elapsed_ms 2082.6
+{"eta":"0.050","mode":"equal","base":2,"legal":176,"skipped":113,"improved":148,"unchanged":28,"pending":0,"count":{"2/2/tilted":28,"1/1/perpendicular":148}} elapsed_ms 2194.3
+{"eta":"0.050","mode":"weighted","base":3,"legal":176,"skipped":113,"improved":176,"unchanged":0,"pending":0,"count":{"2/2/tilted":28,"2/2/perpendicular":148}} elapsed_ms 2253.4
+{"eta":"0.080","mode":"equal","base":2,"legal":176,"skipped":113,"improved":0,"unchanged":176,"pending":0,"count":{"2/2/tilted":172,"2/2/arc":4}} elapsed_ms 2021.7
+{"eta":"0.080","mode":"weighted","base":3,"legal":176,"skipped":113,"improved":176,"unchanged":0,"pending":0,"count":{"2/2/arc":176}} elapsed_ms 1995.4
+{"eta":"0.120","mode":"equal","base":2,"legal":176,"skipped":113,"improved":0,"unchanged":176,"pending":0,"count":{"2/2/orthogonal":176}} elapsed_ms 2057.2
+{"eta":"0.120","mode":"weighted","base":3,"legal":176,"skipped":113,"improved":0,"unchanged":8,"pending":168,"count":{"2/3/steer":168,"3/3/steer":8}} elapsed_ms 1961.3
+
+Finite floating comparison. Timing excludes case preparation and file I/O.
+wide equal uniformUV milliseconds 21
+wide equal trimAngles milliseconds 2
+wide equal policy milliseconds 2
+wide weighted uniformUV milliseconds 43
+wide weighted trimAngles milliseconds 3
+wide weighted policy milliseconds 2
+hold equal uniformUV milliseconds 13
+hold equal trimAngles milliseconds 1
+hold equal policy milliseconds 1
+hold weighted uniformUV milliseconds 27
+hold weighted trimAngles milliseconds 5
+hold weighted policy milliseconds 5
+narrow equal uniformUV milliseconds 11
+narrow equal trimAngles milliseconds 3
+narrow equal policy milliseconds 4
+narrow weighted uniformUV milliseconds 11
+narrow weighted trimAngles milliseconds 3
+narrow weighted policy milliseconds 4

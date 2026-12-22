@@ -1,0 +1,208 @@
+[
+  {
+    "id": "A",
+    "trace": [
+      {
+        "ask": {
+          "history": "",
+          "initialMin": 141,
+          "bounds": [
+            141,
+            141
+          ],
+          "spent": 0,
+          "decision": "query",
+          "remaining": 141,
+          "step": 1,
+          "kind": "D",
+          "cost": 70,
+          "point_mm": [
+            "11184604659/6250000000",
+            0,
+            0
+          ],
+          "xApprox": 1.78953674544,
+          "gate_mm": "974235153/100000000",
+          "gateApprox": 9.74235153,
+          "rule": "Return 1 iff the pre-edit observed Euclidean length in mm is >= gate_mm. 0 stops."
+        },
+        "read_mm": "9.75",
+        "bit": "1"
+      },
+      {
+        "ask": {
+          "history": "1",
+          "initialMin": 141,
+          "bounds": [
+            141,
+            141
+          ],
+          "spent": 70,
+          "decision": "query",
+          "remaining": 71,
+          "step": 2,
+          "kind": "D",
+          "cost": 70,
+          "point_mm": [
+            "155816530551/50000000000",
+            0,
+            0
+          ],
+          "xApprox": 3.11633061102,
+          "gate_mm": "456491993/50000000",
+          "gateApprox": 9.12983986,
+          "rule": "Return 1 iff the pre-edit observed Euclidean length in mm is >= gate_mm. 0 stops."
+        },
+        "read_mm": "9.131",
+        "bit": "1"
+      },
+      {
+        "ask": {
+          "history": "11",
+          "initialMin": 141,
+          "bounds": [
+            141,
+            141
+          ],
+          "spent": 140,
+          "decision": "query",
+          "remaining": 1,
+          "step": 3,
+          "kind": "R",
+          "cost": 1,
+          "w": "10570401/12500000",
+          "cosineApprox": 0.84563208,
+          "origin_mm": [
+            0,
+            0,
+            0
+          ],
+          "direction": [
+            "10570401/10000000",
+            "sqrt(44516622699199/156250000000000)",
+            0
+          ],
+          "gate_mm": "18560919/1562500",
+          "gateApprox": 11.87898816,
+          "rule": "Return 1 iff the pre-edit observed Euclidean length in mm is >= gate_mm. 0 stops."
+        },
+        "read_mm": "11.89",
+        "bit": "1"
+      }
+    ],
+    "result": {
+      "history": "111",
+      "initialMin": 141,
+      "bounds": [
+        141,
+        141
+      ],
+      "spent": 141,
+      "decision": "accept",
+      "remaining": 0
+    }
+  },
+  {
+    "id": "A",
+    "trace": [
+      {
+        "ask": {
+          "history": "",
+          "initialMin": 141,
+          "bounds": [
+            141,
+            141
+          ],
+          "spent": 0,
+          "decision": "query",
+          "remaining": 141,
+          "step": 1,
+          "kind": "D",
+          "cost": 70,
+          "point_mm": [
+            "11184604659/6250000000",
+            0,
+            0
+          ],
+          "xApprox": 1.78953674544,
+          "gate_mm": "974235153/100000000",
+          "gateApprox": 9.74235153,
+          "rule": "Return 1 iff the pre-edit observed Euclidean length in mm is >= gate_mm. 0 stops."
+        },
+        "read_mm": "9.75",
+        "bit": "1"
+      },
+      {
+        "ask": {
+          "history": "1",
+          "initialMin": 141,
+          "bounds": [
+            141,
+            141
+          ],
+          "spent": 70,
+          "decision": "query",
+          "remaining": 71,
+          "step": 2,
+          "kind": "D",
+          "cost": 70,
+          "point_mm": [
+            "155816530551/50000000000",
+            0,
+            0
+          ],
+          "xApprox": 3.11633061102,
+          "gate_mm": "456491993/50000000",
+          "gateApprox": 9.12983986,
+          "rule": "Return 1 iff the pre-edit observed Euclidean length in mm is >= gate_mm. 0 stops."
+        },
+        "read_mm": "9.131",
+        "bit": "1"
+      },
+      {
+        "ask": {
+          "history": "11",
+          "initialMin": 141,
+          "bounds": [
+            141,
+            141
+          ],
+          "spent": 140,
+          "decision": "query",
+          "remaining": 1,
+          "step": 3,
+          "kind": "R",
+          "cost": 1,
+          "w": "10570401/12500000",
+          "cosineApprox": 0.84563208,
+          "origin_mm": [
+            0,
+            0,
+            0
+          ],
+          "direction": [
+            "10570401/10000000",
+            "sqrt(44516622699199/156250000000000)",
+            0
+          ],
+          "gate_mm": "18560919/1562500",
+          "gateApprox": 11.87898816,
+          "rule": "Return 1 iff the pre-edit observed Euclidean length in mm is >= gate_mm. 0 stops."
+        },
+        "read_mm": "11.84",
+        "bit": "0"
+      }
+    ],
+    "result": {
+      "history": "110",
+      "initialMin": 141,
+      "bounds": [
+        141,
+        141
+      ],
+      "spent": 141,
+      "decision": "reject",
+      "remaining": 0
+    }
+  }
+]

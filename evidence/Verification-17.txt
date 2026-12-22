@@ -1,0 +1,17 @@
+Lean (version 4.24.0, x86_64-w64-windows-gnu, commit 797c613eb9b6d4ec95db23e3e00af9ac6657f24b, Release)
+Mathlib v4.24.0 f897ebcf72cd16f89ab4577d0c826cd14afaafc7
+Trim17.lean SHA256 B8A32F96D025382E5BC1B90D223A24C447AEBF6F9E8B3011424521AA5CD28381
+'Trim17.gain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Trim17.radial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Trim17.angular' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Trim17.full_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Trim17.lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Trim17.slot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Trim17.impossible_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS Trim17.lean | Lean exit 0 | 7 theorems | 7 axiom reports
+Active17.lean SHA256 61603AA358909457E59DF556083460222BCD01143B6D000E90051FBDF9FE454A
+'Active17.overlap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Active17.slide_arc' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Active17.common_first' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Active17.projected' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS Active17.lean | Lean exit 0 | 4 theorems | 4 axiom reports

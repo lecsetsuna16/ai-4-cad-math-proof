@@ -1,0 +1,11 @@
+﻿tau_um,menu,address_or_pole,first_axis,depth,payload_prefix_bits,new_triples,weight_opens,price
+5,nested-old,"(3835, 21416)",X,38,114,0,0,114
+5,nested-other,"(65369, 44120)",X,1,3,1,0,12
+5,weight,29,w,23,23,0,1,28
+5,all-1nm,-,-,,,,,inf
+5,xyz-only,-,-,,,,,inf
+50,nested-old,"(167, 32768)",Y,38,114,0,0,114
+50,nested-other,"(38524, 38524)",Y,1,3,1,0,12
+50,weight,124,w,21,21,0,1,26
+50,all-1nm,-,-,,,,,inf
+50,xyz-only,-,-,,,,,inf

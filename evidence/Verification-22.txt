@@ -1,0 +1,18 @@
+Lean (version 4.24.0, x86_64-w64-windows-gnu, commit 797c613eb9b6d4ec95db23e3e00af9ac6657f24b, Release)
+Mathlib v4.24.0 f897ebcf72cd16f89ab4577d0c826cd14afaafc7
+Ray21.lean SHA256 0E6ECE5A9C830CCACE1D397C051FFC4138176F28A8741072D8A5DCAF851B0F9F
+'Ray21.segment_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ray21.same_bucket' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ray21.clear_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ray21.common_escape' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ray21.ray_criterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ray21.finite_separation' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS Ray21.lean | Lean exit 0 | 6 theorems | 6 axiom reports
+Cut22.lean SHA256 5734F5DB5377E1CBA3DB6E3E4E112D19A3D06DF3BE611FBCDCF3E4849B4946B1
+'Cut22.sharp_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cut22.no_right_jump' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cut22.indistinguishable' depends on axioms: [Quot.sound]
+'Cut22.two_per_group' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cut22.promised' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cut22.review_zone' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS Cut22.lean | Lean exit 0 | 6 theorems | 6 axiom reports

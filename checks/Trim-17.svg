@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1140" height="584" viewBox="0 0 1140 584" role="img" aria-labelledby="title desc">
+<title id="title">R17　修剪后的可见面与三步测量</title>
+<desc id="desc">左图是外半径0.8、内半径0.25的参数域。两个固定测点、第三个随读数移动的测点都落在半径0.5附近，危险点在半径0.25上。右图侧翼修剪使极大值可在右侧上角或下角切换。</desc>
+<defs>
+<pattern id="void" width="9" height="9" patternUnits="userSpaceOnUse"><path d="M-1 1L1 -1M0 9L9 0M8 10L10 8" stroke="#dedbd5" stroke-width="1.25"/></pattern>
+<style>text{font-family:"Microsoft YaHei","Noto Sans CJK SC",sans-serif;fill:#16364b} .axis{font-size:14px;fill:#506373} .body{font-size:17px} .title{font-size:23px;font-weight:600} .guide{stroke:#577987;stroke-dasharray:4 5;fill:none;stroke-width:1.2} .tag{fill:#fff;text-anchor:middle;font:600 14px Arial} .wall{fill:#d7eee9;stroke:#167263;stroke-width:2} .bad{fill:#b44429;stroke:#fff;stroke-width:1.6}</style>
+<g id="base">
+<rect x="-208" y="-208" width="416" height="416" fill="url(#void)" stroke="#c9c7c1"/>
+<circle class="wall" r="166.4"/>
+<path d="M-208 -52H208 M-208 52H208 M52 -208V208 M-52 -208V208" stroke="#86afa7" stroke-dasharray="3 4" fill="none"/>
+<path d="M-208 0H208 M0 -208V208" stroke="#89a0a7" fill="none"/>
+<text class="axis" x="214" y="5">u</text><text class="axis" x="-4" y="-216">v</text>
+</g>
+<g id="mark"><circle r="12" fill="#135b95" stroke="#fff" stroke-width="1.5"/></g>
+</defs>
+<rect width="1140" height="584" fill="#fff"/>
+<text class="title" x="55" y="39">01　最高处与选测位置</text>
+<text class="title" x="619" y="39">02　加入侧翼修剪</text>
+<path d="M570 26V550" stroke="#d4dbe0"/>
+<g transform="translate(282 287)">
+<use href="#base"/>
+<circle r="104" stroke="#135b95" fill="none" stroke-width="1.8" stroke-dasharray="6 5"/>
+<circle r="52" fill="#fff"/><circle r="52" fill="url(#void)" stroke="#167263" stroke-width="2"/>
+<path d="M-46.51 23.26L93.02 -46.51M0 0L93.02 46.51" class="guide"/>
+<circle class="bad" cx="46.51" cy="-23.26" r="5.8"/><circle class="bad" cx="-46.51" cy="23.26" r="5.8"/>
+<g transform="translate(104 0)"><use href="#mark"/><text class="tag" y="5">1</text></g>
+<g transform="translate(73.54 -73.54)"><use href="#mark"/><text class="tag" y="5">2</text></g>
+<g transform="translate(93.02 -46.51)"><use href="#mark"/><text class="tag" y="5">3</text></g>
+<g transform="translate(93.02 46.51)"><circle r="12" fill="#fff" stroke="#135b95" stroke-width="2"/><text x="0" y="5" text-anchor="middle" font-size="14">3′</text></g>
+<text class="body" x="-145" y="-63">测量环</text>
+<text class="axis" x="-142" y="-42">r = 0.5</text>
+<text class="axis" x="-20" y="6">裁掉</text>
+</g>
+<g transform="translate(846 287)">
+<use href="#base"/>
+<path d="M-49.92 -14.56 A52 52 0 0 1 49.92 -14.56 H70.72 V14.56 H49.92 A52 52 0 0 1 -49.92 14.56 H-70.72V-14.56Z" fill="#fff"/>
+<path d="M-49.92 -14.56 A52 52 0 0 1 49.92 -14.56 H70.72 V14.56 H49.92 A52 52 0 0 1 -49.92 14.56 H-70.72V-14.56Z" fill="url(#void)" stroke="#167263" stroke-width="2"/>
+<path d="M49.92 -14.56L96 -56H135M49.92 14.56L96 56H135" stroke="#b44429" fill="none"/>
+<circle class="bad" cx="49.92" cy="-14.56" r="6"/><circle class="bad" cx="49.92" cy="14.56" r="6"/>
+<text class="body" x="24" y="-68">(0.24, 0.07)</text><text class="body" x="24" y="80">(0.24, −0.07)</text>
+<text class="axis" x="-20" y="5">裁掉</text>
+</g>
+<text class="body" x="73" y="530">实心蓝点为样例读数路径，空心点为另一分支。</text>
+<text class="body" x="639" y="530">每件都超限，决定验收的角点随控制量改变。</text>
+<text class="axis" x="73" y="562">绿底为有效 UV 域，斜线为裁掉区域。红点标出见证位置。图中长度均为参数坐标。</text>
+</svg>

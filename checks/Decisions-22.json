@@ -1,0 +1,283 @@
+[
+ {
+  "mode": "promise",
+  "gamma": "1/10",
+  "extra": [],
+  "initial_plan": {
+   "price": 12,
+   "actions": [
+    [
+     2,
+     1
+    ]
+   ]
+  },
+  "result": "ambiguous",
+  "s_interval": [
+   "43203428352/18394931673157",
+   "43467669504/18395193857989"
+  ],
+  "included": [
+   true,
+   true
+  ],
+  "touches_required_sides": [
+   true,
+   true
+  ]
+ },
+ {
+  "mode": "promise",
+  "gamma": "1/10",
+  "extra": [
+   [
+    2,
+    1,
+    [
+     0,
+     294,
+     3639
+    ],
+    [
+     1,
+     0,
+     0
+    ]
+   ]
+  ],
+  "initial_plan": {
+   "price": 12,
+   "actions": [
+    [
+     2,
+     1
+    ]
+   ]
+  },
+  "result": "pass",
+  "s_interval": [
+   "6287328/2661161975",
+   "3144096/1330581325"
+  ],
+  "included": [
+   false,
+   false
+  ],
+  "touches_required_sides": [
+   true,
+   false
+  ]
+ },
+ {
+  "mode": "promise",
+  "gamma": "1/10",
+  "extra": [
+   [
+    2,
+    1,
+    [
+     0,
+     294,
+     3639
+    ],
+    [
+     1,
+     0,
+     1
+    ]
+   ]
+  ],
+  "initial_plan": {
+   "price": 12,
+   "actions": [
+    [
+     2,
+     1
+    ]
+   ]
+  },
+  "result": "fail",
+  "s_interval": [
+   "3144096/1330581325",
+   "43467669504/18395193857989"
+  ],
+  "included": [
+   true,
+   true
+  ],
+  "touches_required_sides": [
+   false,
+   true
+  ]
+ },
+ {
+  "mode": "promise",
+  "gamma": "1/10",
+  "extra": [
+   [
+    2,
+    1,
+    [
+     0,
+     294,
+     3639
+    ],
+    [
+     1,
+     0,
+     0
+    ]
+   ],
+   [
+    2,
+    1,
+    [
+     0,
+     294,
+     3639
+    ],
+    [
+     1,
+     0,
+     1
+    ]
+   ]
+  ],
+  "initial_plan": {
+   "price": 12,
+   "actions": [
+    [
+     2,
+     1
+    ]
+   ]
+  },
+  "result": "conflict"
+ },
+ {
+  "mode": "review",
+  "gamma": "1/10",
+  "extra": [
+   [
+    2,
+    1,
+    [
+     0,
+     294,
+     3639
+    ],
+    [
+     1,
+     0,
+     0
+    ]
+   ]
+  ],
+  "initial_plan": {
+   "price": 21,
+   "actions": [
+    [
+     1,
+     4
+    ]
+   ]
+  },
+  "result": "need-more",
+  "s_interval": [
+   "6287328/2661161975",
+   "3144096/1330581325"
+  ],
+  "included": [
+   false,
+   false
+  ],
+  "touches_required_sides": [
+   true,
+   false
+  ]
+ },
+ {
+  "mode": "review",
+  "gamma": "1/10",
+  "extra": [
+   [
+    1,
+    4,
+    [
+     0,
+     335,
+     4989
+    ],
+    [
+     8,
+     15,
+     3
+    ]
+   ]
+  ],
+  "initial_plan": {
+   "price": 21,
+   "actions": [
+    [
+     1,
+     4
+    ]
+   ]
+  },
+  "result": "review",
+  "s_interval": [
+   "14312/6056945",
+   "2011464/851257165"
+  ],
+  "included": [
+   true,
+   false
+  ],
+  "touches_required_sides": [
+   false,
+   false
+  ]
+ },
+ {
+  "mode": "promise",
+  "gamma": "1/10",
+  "extra": [
+   [
+    1,
+    4,
+    [
+     0,
+     335,
+     4989
+    ],
+    [
+     8,
+     15,
+     3
+    ]
+   ]
+  ],
+  "initial_plan": {
+   "price": 12,
+   "actions": [
+    [
+     2,
+     1
+    ]
+   ]
+  },
+  "result": "promise-void",
+  "s_interval": [
+   "14312/6056945",
+   "2011464/851257165"
+  ],
+  "included": [
+   true,
+   false
+  ],
+  "touches_required_sides": [
+   false,
+   false
+  ]
+ }
+]

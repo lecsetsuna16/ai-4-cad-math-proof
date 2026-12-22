@@ -1,0 +1,22 @@
+{
+  "publicId": "A",
+  "worlds": [
+    {
+      "profile": "reference",
+      "outcomes_mm": [
+        "9.75",
+        "9.131",
+        "11.89"
+      ]
+    },
+    {
+      "profile": "cone clipped to reference",
+      "t": "0.8465",
+      "outcomes_mm": [
+        "9.75",
+        "9.131",
+        "11.84"
+      ]
+    }
+  ]
+}

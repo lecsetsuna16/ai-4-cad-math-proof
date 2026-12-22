@@ -1,0 +1,33 @@
+{
+  "unit": "mm",
+  "halfBox": 16,
+  "halfHeight": 2,
+  "nominal": "251/25",
+  "minRadius": "497/50",
+  "maxRadius": "507/50",
+  "critical": 10,
+  "margin": "1/25",
+  "lipschitz": 40,
+  "noise": "1/100",
+  "storageGrid": 100000000,
+  "prices": {
+    "D": 70,
+    "R": 1
+  },
+  "shapes": [
+    {
+      "name": "east",
+      "s": "5/4",
+      "p": "1/4",
+      "q": "17/20",
+      "sign": 1
+    },
+    {
+      "name": "west",
+      "s": "6/5",
+      "p": "1/4",
+      "q": "17/20",
+      "sign": -1
+    }
+  ]
+}

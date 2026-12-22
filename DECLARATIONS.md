@@ -1,6 +1,6 @@
 # Lean declarations by round
 
-433 names across 41 modules. Links point to the theorem statements. The last column gives the direct local imports at module level. See the [axiom ledger](evidence/axioms.jsonl) for the full per-name dependencies on axioms. R1 has no dedicated Lean module.
+520 names across 57 modules. Links point to the theorem statements. The last column gives the direct local imports at module level. See the [axiom ledger](evidence/axioms.jsonl) for the full per-name dependencies on axioms. R1 has no dedicated Lean module.
 
 | Round | Module | Named theorems | Local imports |
 |---|---|---:|---|
@@ -45,6 +45,22 @@
 | [14](papers/Research-14.md) | [FiveTerrain](#fiveterrain) | 11 | [CutShell](proofs/CutShell.lean) |
 | [14](papers/Research-14.md) | [FiveGlobal](#fiveglobal) | 5 | [FiveTerrain](proofs/FiveTerrain.lean) |
 | [14](papers/Research-14.md) | [TerrainRange](#terrainrange) | 5 | [FiveGlobal](proofs/FiveGlobal.lean) |
+| [15](papers/Research-15.md) | [Bent15](#bent15) | 8 | [FiveGlobal](proofs/FiveGlobal.lean) |
+| [15](papers/Research-15.md) | [Bore15](#bore15) | 5 | [Decision15](proofs/Decision15.lean) |
+| [15](papers/Research-15.md) | [Budget15](#budget15) | 4 | [Decision15](proofs/Decision15.lean) |
+| [15](papers/Research-15.md) | [Decision15](#decision15) | 5 | [FiveGlobal](proofs/FiveGlobal.lean) |
+| [16](papers/Research-16.md) | [Axis16](#axis16) | 4 | [Recovery](proofs/Recovery.lean) |
+| [16](papers/Research-16.md) | [Frontier16](#frontier16) | 3 | [Recovery](proofs/Recovery.lean) |
+| [16](papers/Research-16.md) | [History16](#history16) | 7 | [Recovery](proofs/Recovery.lean) |
+| [16](papers/Research-16.md) | [Lattice16](#lattice16) | 4 | [History16](proofs/History16.lean) |
+| [17](papers/Research-17.md) | [Active17](#active17) | 4 | — |
+| [17](papers/Research-17.md) | [Trim17](#trim17) | 7 | — |
+| [18](papers/Research-18.md) | [Pack18](#pack18) | 7 | — |
+| [18](papers/Research-18.md) | [Rim18](#rim18) | 4 | — |
+| [19](papers/Research-19.md) | [Safe19](#safe19) | 6 | [Pack18](proofs/Pack18.lean) |
+| [20](papers/Research-20.md) | [Solid20](#solid20) | 7 | — |
+| [21](papers/Research-21.md) | [Ray21](#ray21) | 6 | — |
+| [22](papers/Research-22.md) | [Cut22](#cut22) | 6 | [Ray21](proofs/Ray21.lean) |
 
 ## Recovery
 
@@ -683,3 +699,170 @@
 - [`TerrainRange.allQueries`](proofs/TerrainRange.lean#L30)
 - [`TerrainRange.bottleneck`](proofs/TerrainRange.lean#L42)
 - [`TerrainRange.profile`](proofs/TerrainRange.lean#L54)
+
+## Bent15
+
+[Source](proofs/Bent15.lean) · [R15 manuscript](papers/Research-15.md)
+
+- [`Bent15.nodal`](proofs/Bent15.lean#L17)
+- [`Bent15.range`](proofs/Bent15.lean#L23)
+- [`Bent15.pre_delta`](proofs/Bent15.lean#L45)
+- [`Bent15.vertical`](proofs/Bent15.lean#L60)
+- [`Bent15.common`](proofs/Bent15.lean#L79)
+- [`Bent15.fail_high`](proofs/Bent15.lean#L89)
+- [`Bent15.pass_low`](proofs/Bent15.lean#L97)
+- [`Bent15.opposite`](proofs/Bent15.lean#L142)
+
+## Bore15
+
+[Source](proofs/Bore15.lean) · [R15 manuscript](papers/Research-15.md)
+
+- [`Bore15.complete`](proofs/Bore15.lean#L10)
+- [`Bore15.radial`](proofs/Bore15.lean#L17)
+- [`Bore15.angular`](proofs/Bore15.lean#L26)
+- [`Bore15.tip`](proofs/Bore15.lean#L34)
+- [`Bore15.strict_hit`](proofs/Bore15.lean#L44)
+
+## Budget15
+
+[Source](proofs/Budget15.lean) · [R15 manuscript](papers/Research-15.md)
+
+- [`Budget15.replay`](proofs/Budget15.lean#L27)
+- [`Budget15.necessary`](proofs/Budget15.lean#L38)
+- [`Budget15.peel`](proofs/Budget15.lean#L66)
+- [`Budget15.frontier`](proofs/Budget15.lean#L87)
+
+## Decision15
+
+[Source](proofs/Decision15.lean) · [R15 manuscript](papers/Research-15.md)
+
+- [`Decision15.sound`](proofs/Decision15.lean#L21)
+- [`Decision15.equal_min`](proofs/Decision15.lean#L45)
+- [`Decision15.equal_max`](proofs/Decision15.lean#L47)
+- [`Decision15.undecided_example`](proofs/Decision15.lean#L50)
+- [`Decision15.child`](proofs/Decision15.lean#L61)
+
+## Axis16
+
+[Source](proofs/Axis16.lean) · [R16 manuscript](papers/Research-16.md)
+
+- [`Axis16.slack`](proofs/Axis16.lean#L12)
+- [`Axis16.no_straddle`](proofs/Axis16.lean#L38)
+- [`Axis16.projection`](proofs/Axis16.lean#L48)
+- [`Axis16.transfer`](proofs/Axis16.lean#L58)
+
+## Frontier16
+
+[Source](proofs/Frontier16.lean) · [R16 manuscript](papers/Research-16.md)
+
+- [`Frontier16.remove`](proofs/Frontier16.lean#L17)
+- [`Frontier16.impossible`](proofs/Frontier16.lean#L35)
+- [`Frontier16.left_closed`](proofs/Frontier16.lean#L69)
+
+## History16
+
+[Source](proofs/History16.lean) · [R16 manuscript](papers/Research-16.md)
+
+- [`History16.cone_slope`](proofs/History16.lean#L18)
+- [`History16.min_slope`](proofs/History16.lean#L23)
+- [`History16.reference`](proofs/History16.lean#L32)
+- [`History16.witness`](proofs/History16.lean#L41)
+- [`History16.compatible_tip`](proofs/History16.lean#L63)
+- [`History16.inherited`](proofs/History16.lean#L74)
+- [`History16.material_union`](proofs/History16.lean#L79)
+
+## Lattice16
+
+[Source](proofs/Lattice16.lean) · [R16 manuscript](papers/Research-16.md)
+
+- [`Lattice16.meet`](proofs/Lattice16.lean#L11)
+- [`Lattice16.between`](proofs/Lattice16.lean#L18)
+- [`Lattice16.rebuilt`](proofs/Lattice16.lean#L24)
+- [`Lattice16.cap`](proofs/Lattice16.lean#L38)
+
+## Active17
+
+[Source](proofs/Active17.lean) · [R17 manuscript](papers/Research-17.md)
+
+- [`Active17.overlap`](proofs/Active17.lean#L17)
+- [`Active17.slide_arc`](proofs/Active17.lean#L23)
+- [`Active17.common_first`](proofs/Active17.lean#L58)
+- [`Active17.projected`](proofs/Active17.lean#L82)
+
+## Trim17
+
+[Source](proofs/Trim17.lean) · [R17 manuscript](papers/Research-17.md)
+
+- [`Trim17.gain`](proofs/Trim17.lean#L17)
+- [`Trim17.radial`](proofs/Trim17.lean#L21)
+- [`Trim17.angular`](proofs/Trim17.lean#L32)
+- [`Trim17.full_bound`](proofs/Trim17.lean#L39)
+- [`Trim17.lift`](proofs/Trim17.lean#L54)
+- [`Trim17.slot`](proofs/Trim17.lean#L76)
+- [`Trim17.impossible_pair`](proofs/Trim17.lean#L83)
+
+## Pack18
+
+[Source](proofs/Pack18.lean) · [R18 manuscript](papers/Research-18.md)
+
+- [`Pack18.replay`](proofs/Pack18.lean#L27)
+- [`Pack18.forced`](proofs/Pack18.lean#L36)
+- [`Pack18.one`](proofs/Pack18.lean#L47)
+- [`Pack18.two`](proofs/Pack18.lean#L52)
+- [`Pack18.disjoint`](proofs/Pack18.lean#L68)
+- [`Pack18.center`](proofs/Pack18.lean#L84)
+- [`Pack18.upper_reply`](proofs/Pack18.lean#L90)
+
+## Rim18
+
+[Source](proofs/Rim18.lean) · [R18 manuscript](papers/Research-18.md)
+
+- [`Rim18.cancel`](proofs/Rim18.lean#L17)
+- [`Rim18.better_left`](proofs/Rim18.lean#L28)
+- [`Rim18.rim`](proofs/Rim18.lean#L57)
+- [`Rim18.decisive`](proofs/Rim18.lean#L70)
+
+## Safe19
+
+[Source](proofs/Safe19.lean) · [R19 manuscript](papers/Research-19.md)
+
+- [`Safe19.mask_majorant`](proofs/Safe19.lean#L12)
+- [`Safe19.upper_cut`](proofs/Safe19.lean#L31)
+- [`Safe19.high_survivor`](proofs/Safe19.lean#L38)
+- [`Safe19.cheap_survivor`](proofs/Safe19.lean#L51)
+- [`Safe19.path_cost`](proofs/Safe19.lean#L57)
+- [`Safe19.nonvacuous`](proofs/Safe19.lean#L85)
+
+## Solid20
+
+[Source](proofs/Solid20.lean) · [R20 manuscript](papers/Research-20.md)
+
+- [`Solid20.observation`](proofs/Solid20.lean#L11)
+- [`Solid20.homogeneous`](proofs/Solid20.lean#L17)
+- [`Solid20.plane`](proofs/Solid20.lean#L23)
+- [`Solid20.whole_cell`](proofs/Solid20.lean#L29)
+- [`Solid20.subtract_two`](proofs/Solid20.lean#L52)
+- [`Solid20.no_vacuity`](proofs/Solid20.lean#L62)
+- [`Solid20.joint_gap`](proofs/Solid20.lean#L67)
+
+## Ray21
+
+[Source](proofs/Ray21.lean) · [R21 manuscript](papers/Research-21.md)
+
+- [`Ray21.segment_le`](proofs/Ray21.lean#L11)
+- [`Ray21.same_bucket`](proofs/Ray21.lean#L21)
+- [`Ray21.clear_tail`](proofs/Ray21.lean#L25)
+- [`Ray21.common_escape`](proofs/Ray21.lean#L31)
+- [`Ray21.ray_criterion`](proofs/Ray21.lean#L57)
+- [`Ray21.finite_separation`](proofs/Ray21.lean#L69)
+
+## Cut22
+
+[Source](proofs/Cut22.lean) · [R22 manuscript](papers/Research-22.md)
+
+- [`Cut22.sharp_cut`](proofs/Cut22.lean#L13)
+- [`Cut22.no_right_jump`](proofs/Cut22.lean#L35)
+- [`Cut22.indistinguishable`](proofs/Cut22.lean#L43)
+- [`Cut22.two_per_group`](proofs/Cut22.lean#L53)
+- [`Cut22.promised`](proofs/Cut22.lean#L89)
+- [`Cut22.review_zone`](proofs/Cut22.lean#L92)

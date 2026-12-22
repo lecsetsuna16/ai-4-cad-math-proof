@@ -1,0 +1,247 @@
+{
+  "family": "R17-shell-v1",
+  "units": "mm",
+  "frame": {
+    "x": "40u",
+    "y": "30v",
+    "datumZ": 10
+  },
+  "surface": {
+    "degree": [
+      8,
+      8
+    ],
+    "elements": [
+      "-1",
+      "-1/4",
+      "0",
+      "1/4",
+      "1"
+    ],
+    "internalMultiplicity": 8,
+    "weights": "(1+4*(u^2+v^2))^2",
+    "nominalAndModes": "Net-17.json"
+  },
+  "accept": {
+    "limit": "1.10272",
+    "margin": "0.00672",
+    "controlNormLimit": "0.24"
+  },
+  "gauges": {
+    "L": {
+      "eta": "0.010"
+    },
+    "H": {
+      "eta": "0.005"
+    }
+  },
+  "prices": {
+    "equal": {
+      "L": 1,
+      "H": 1
+    },
+    "weighted": {
+      "L": 1,
+      "H": 2
+    },
+    "low": {
+      "L": 1
+    }
+  },
+  "trims": {
+    "wide": {
+      "outer": "0.8",
+      "inner": "0.25"
+    },
+    "narrow": {
+      "outer": "0.4",
+      "inner": "0.25"
+    },
+    "removed": {
+      "outer": "0.8",
+      "inner": "0.32"
+    },
+    "slot": {
+      "outer": "0.8",
+      "inner": "0.25",
+      "cut": [
+        "0.34",
+        "0.07"
+      ]
+    },
+    "hold": {
+      "outer": "0.45",
+      "inner": "0.25"
+    }
+  },
+  "cases": {
+    "wide": {
+      "trim": "wide"
+    },
+    "narrow": {
+      "trim": "narrow"
+    },
+    "removed": {
+      "trim": "removed"
+    },
+    "slot": {
+      "trim": "slot",
+      "a": [
+        "0.209",
+        "0.210"
+      ],
+      "b": [
+        "-0.11",
+        "0.11"
+      ]
+    },
+    "hold": {
+      "trim": "hold"
+    },
+    "clash": {
+      "trim": "wide",
+      "obs": [
+        [
+          "0.5",
+          0,
+          "10.525",
+          "0.01"
+        ],
+        [
+          0,
+          "0.5",
+          "10.525",
+          "0.01"
+        ]
+      ]
+    },
+    "first": {
+      "trim": "wide",
+      "obs": [
+        [
+          "0.5",
+          0,
+          "10.7849",
+          "0.01"
+        ]
+      ]
+    },
+    "second": {
+      "trim": "wide",
+      "obs": [
+        [
+          "0.5",
+          0,
+          "10.7851",
+          "0.01"
+        ]
+      ]
+    },
+    "tie": {
+      "trim": "wide",
+      "obs": [
+        [
+          "0.5",
+          0,
+          "10.7850",
+          "0.01"
+        ]
+      ]
+    },
+    "rounded": {
+      "trim": "wide",
+      "obs": [
+        [
+          "0.5",
+          0,
+          "10.785",
+          "0.0105"
+        ]
+      ]
+    },
+    "void": {
+      "trim": "wide",
+      "a": [
+        "0.157",
+        "0.16"
+      ],
+      "b": [
+        "0",
+        "0"
+      ]
+    },
+    "masked": {
+      "trim": "wide",
+      "obs": [
+        [
+          0,
+          0,
+          11,
+          "0.01"
+        ]
+      ]
+    },
+    "emptyCenter": {
+      "trim": "wide",
+      "obs": [
+        [
+          "0.5",
+          0,
+          "10.625",
+          "0.01"
+        ]
+      ]
+    },
+    "sameUnderWide": {
+      "trim": "wide",
+      "a": [
+        "0.19",
+        "0.21"
+      ],
+      "b": [
+        "-0.03",
+        "0.03"
+      ]
+    },
+    "sameUnderRemoved": {
+      "trim": "removed",
+      "a": [
+        "0.19",
+        "0.21"
+      ],
+      "b": [
+        "-0.03",
+        "0.03"
+      ]
+    },
+    "arc": {
+      "trim": "wide",
+      "obs": [
+        [
+          "0.5",
+          0,
+          "10.625",
+          "0.080"
+        ]
+      ]
+    },
+    "stress": {
+      "trim": "wide",
+      "obs": [
+        [
+          "0.5",
+          0,
+          "10.625",
+          "0.120"
+        ]
+      ]
+    },
+    "slotPartial": {
+      "trim": "slot",
+      "b": [
+        "-0.10",
+        "0.10"
+      ]
+    }
+  }
+}

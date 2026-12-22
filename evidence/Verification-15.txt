@@ -1,0 +1,97 @@
+Lean (version 4.24.0, x86_64-w64-windows-gnu, commit 797c613eb9b6d4ec95db23e3e00af9ac6657f24b, Release)
+Mathlib v4.24.0 f897ebcf72cd16f89ab4577d0c826cd14afaafc7
+Recovery.lean SHA256 1496478EF67AFEE0D76DBBEBA1A9B60BF4F0C37761DD6336A0A68C5950BF9A99
+'Recovery.scalar_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recovery.conversion_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recovery.postprocess' does not depend on any axioms
+'Recovery.overlap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recovery.optimal_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recovery.cover_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recovery.budget_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recovery.Plate.bump_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recovery.Plate.weights' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recovery.Plate.rational_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recovery.Plate.mesh_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recovery.Plate.mesh_mid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recovery.Plate.true_minimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recovery.Plate.same_export' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recovery.Plate.conversion_bias' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recovery.Plate.probe_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recovery.Plate.test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recovery.Plate.upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recovery.Plate.witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recovery.Plate.sharp_table' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recovery.Plate.cost_at_10um' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recovery.Plate.source_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recovery.Plate.rational_only' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recovery.Plate.decoder_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recovery.Plate.mid_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recovery.Plate.in_law' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recovery.Plate.hull_law' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recovery.Plate.blend_data' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recovery.Plate.affine_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recovery.Plate.hull_sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recovery.Plate.affine_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recovery.Zones.detects_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recovery.Zones.disjoint_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS Recovery.lean | Lean exit 0 | 33 theorems | 33 axiom reports
+CutShell.lean SHA256 77BC8120C74AFA5F8403E3009CE8633D63DB0FA489E11079A6CAF866436857AE
+'CutShell.actual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CutShell.near_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CutShell.coord' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CutShell.slide' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CutShell.move' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CutShell.meridian' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CutShell.one_way' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CutShell.at_fixed_command' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS CutShell.lean | Lean exit 0 | 8 theorems | 8 axiom reports
+FiveTerrain.lean SHA256 219B7BD57D6C5A2FA5503EDB59BB29C5ECA76E12AAE0F067EB37E10B193E950F
+'FiveTerrain.atBody' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveTerrain.far' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveTerrain.zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveTerrain.distSq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveTerrain.plane' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveTerrain.cut_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveTerrain.sample' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveTerrain.fan_Q' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveTerrain.trueRadius' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveTerrain.intersection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveTerrain.falseRejection' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS FiveTerrain.lean | Lean exit 0 | 11 theorems | 11 axiom reports
+FiveGlobal.lean SHA256 2DE3B8B69230071868AFC1BA427D8FEF6809F9AE76EC8271EF215FF88F8FA664
+'FiveGlobal.nested' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveGlobal.match_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveGlobal.tri' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveGlobal.envelope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveGlobal.all_space' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS FiveGlobal.lean | Lean exit 0 | 5 theorems | 5 axiom reports
+Decision15.lean SHA256 C7FA74022D747B90B47BBD12547E4DE9636640B497D00D569AAA191D85BEB18F
+'Decision15.sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Decision15.equal_min' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Decision15.equal_max' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Decision15.undecided_example' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Decision15.child' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS Decision15.lean | Lean exit 0 | 5 theorems | 5 axiom reports
+Bent15.lean SHA256 13EEF5ED953EED2953AAE611AC915AC5FAF6ACCD3E5D3E9972F003C6EE9473E0
+'Bent15.nodal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bent15.range' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bent15.pre_delta' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bent15.vertical' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bent15.common' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bent15.fail_high' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bent15.pass_low' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bent15.opposite' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS Bent15.lean | Lean exit 0 | 8 theorems | 8 axiom reports
+Bore15.lean SHA256 0151176EE56D76FB1F42A1004D84C969A0AEB654F3A4860BDC190E20DE2819BE
+'Bore15.complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bore15.radial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bore15.angular' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bore15.tip' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bore15.strict_hit' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS Bore15.lean | Lean exit 0 | 5 theorems | 5 axiom reports
+Budget15.lean SHA256 2A3D235C1F366A74912AD2584AAEF35F8BD851EDFA83AE34BD5DA580F54CE5FA
+'Budget15.replay' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Budget15.necessary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Budget15.peel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Budget15.frontier' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS Budget15.lean | Lean exit 0 | 4 theorems | 4 axiom reports

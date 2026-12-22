@@ -1,0 +1,61 @@
+5 pass upper 4999.993166120655 bad lower 5000.003754337 max axis 0.015868779722627426 weight depth 23 other conflicts 6
+50 pass upper 49999.999393665713 bad lower 50000.009582797 max axis 0.026661605606282047 weight depth 21 other conflicts 9
+5 nested H 38 common scalar 3
+50 nested H 38 common scalar 3
+5 nearest H 37 common scalar 4
+50 nearest H 37 common scalar 4
+Precision seconds 28.73
+PASS 10 pair-only costs
+PairCost seconds 0.08
+5000 wide s 83248893236788819/5000000000000000000 wmin 0.9372398511782516 amplitude nm 1057 upper 4999.749831327080 bounds minimum {'row': 'all', 'omitted': 10, 'axis': 0, 'step_nm': 1057, 'lower_nm': '5000.707103461253'} different rounded witness True
+5000 row s 166507784712248593/10000000000000000000 wmin 0.937239835556242 amplitude nm 1057 upper 4999.999999882603 bounds minimum {'row': 6, 'omitted': 6, 'axis': 2, 'step_nm': 1057, 'lower_nm': '5000.000000672863'} different rounded witness None
+5000 thin s 166507689187605883/10000000000000000000 wmin 0.9372398357054971 amplitude nm 1057 upper 4999.999999882830 bounds minimum {'row': 1, 'omitted': 16, 'axis': 1, 'step_nm': Fraction(1057, 32768), 'lower_nm': '5000.000000100346'} different rounded witness None
+50000 wide s 694295565553770983/10000000000000000000 wmin 0.8706607189284743 amplitude nm 7254 upper 49999.743947992695 bounds minimum {'row': 'all', 'omitted': 10, 'axis': 0, 'step_nm': -7254, 'lower_nm': '50000.788426909832'} different rounded witness True
+50000 row s 2777204070243277/40000000000000000 wmin 0.8706606848539502 amplitude nm 7254 upper 49999.999999892481 bounds minimum {'row': 0, 'omitted': 6, 'axis': 2, 'step_nm': 7254, 'lower_nm': '50000.000000294097'} different rounded witness None
+50000 thin s 138860209667794887/2000000000000000000 wmin 0.8706606846615896 amplitude nm 7254 upper 49999.999999890013 bounds minimum {'row': 4, 'omitted': 2, 'axis': 0, 'step_nm': Fraction(-3627, 262144), 'lower_nm': '50000.000000100010'} different rounded witness None
+Kernel seconds 34.53
+{'tau_nm': 5000, 'posthoc_address': [32707, 50648], 'good_nm': (4936, 798, 2), 'bad_nm': (4937, 798, 2), 'lower_sq_times_4': 100020163, 'ideal_supplement_u': [167, 3835, 11345, 21416, 32768, 44120, 54191], 'ideal_supplement_v': [30208, 35328]}
+{'tau_nm': 50000, 'posthoc_address': [54044, 49232], 'good_nm': (-45914, -16402, 11082), 'bad_nm': (-45916, -16402, 11082), 'lower_sq_times_4': 10000167939, 'ideal_supplement_u': [167, 3835, 11345, 21416, 32768, 44120, 54191], 'ideal_supplement_v': [30208, 35328]}
+Outside seconds 3.19
+{'family': 'row', 'tau_nm': 5000, 'bank_size': 400, 'scalar_bits_min': 42, 'vector_payload_min': 42, 'vector_plus_8_per_pole_min': 154, 'scalar_fields': 42, 'vector_fields': 14, 'knownW_k': 38, 'full_family_upper': 1596}
+{'family': 'row', 'tau_nm': 50000, 'bank_size': 400, 'scalar_bits_min': 54, 'vector_payload_min': 135, 'vector_plus_8_per_pole_min': 265, 'scalar_fields': 42, 'vector_fields': 25, 'knownW_k': 41, 'full_family_upper': 1722}
+{'family': 'thin', 'tau_nm': 5000, 'bank_size': 400, 'scalar_bits_min': 139, 'vector_payload_min': 357, 'vector_plus_8_per_pole_min': 525, 'scalar_fields': 42, 'vector_fields': 22, 'knownW_k': 38, 'full_family_upper': 1596}
+{'family': 'thin', 'tau_nm': 50000, 'bank_size': 400, 'scalar_bits_min': 168, 'vector_payload_min': 420, 'vector_plus_8_per_pole_min': 640, 'scalar_fields': 42, 'vector_fields': 32, 'knownW_k': 41, 'full_family_upper': 1722}
+Cost seconds 3.86
+u = [167, 3835, 16141, 32768, 49395, 58346, 65369] interpolation norm 310511.9424794807
+u = [167, 7190, 16141, 32768, 49395, 58346, 65369] interpolation norm 327338.6368304719
+Finite seconds 14.78
+existing reply nm (0, 14, 164) C2 17718909521312500/3969 root approx 0.0023629264612233633
+1 promise [0, 0, 0, 0, 0]
+1 review [15, 9, 9, 20, 9]
+1/2 promise [0, 0, 0, 0, 0]
+1/2 review [18, 9, 9, 20, 9]
+1/4 promise [0, 0, 0, 0, 0]
+1/4 review [21, 9, 9, 22, 9]
+1/10 promise [24, None, 12, 21, 12]
+1/10 review [27, None, 21, 23, 21]
+1/20 promise [24, None, 12, 23, 12]
+1/20 review [27, None, 21, 24, 21]
+1/100 promise [33, None, 24, 25, 24]
+1/100 review [36, None, 30, 26, 26]
+1/1000 promise [42, None, 27, 29, 27]
+1/1000 review [45, None, 39, 30, 30]
+1/10000 promise [48, None, 39, 29, 29]
+1/10000 review [54, None, 48, 33, 33]
+1/10000000 promise [81, None, 63, 43, 43]
+1/10000000 review [84, None, 78, 44, 44]
+Line seconds 1.25
+PASS 7 receiver tests
+Decide seconds 0.12
+PASS exact code, chart rank, continuous covers, alternatives 5000
+PASS exact code, chart rank, continuous covers, alternatives 50000
+PASS 1598 new alternatives, 420 cover leaves, 578 zero vector differences
+Audit seconds 14.66
+PASS 90 line prices
+PASS row 5000 42 42 154 exactly 14 42
+PASS row 50000 54 135 265 exactly 14 153
+PASS thin 5000 139 357 525 exactly 14 732
+PASS thin 50000 168 420 640 exactly 14 666
+PASS 30324 entry thresholds, 140 optima
+AuditCost seconds 5.12
+PASS reproducible tables and certificates 16

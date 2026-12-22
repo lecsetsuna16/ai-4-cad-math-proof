@@ -1,0 +1,61 @@
+﻿id,name,actual,plain96,B,Bn,Bwhere,Bcontrast_nm,Baddress,C,Cn,Cwhere,Ccontrast_nm,Caddress
+02597c02836aadce8c227a4ccd3cf1f3bd225f3d4fa78655bad82ee01c227cd9,N09,母面通过,True,static,0,[],[],[],static,0,[],[],[]
+178070188abfd052a2fa4b6417ae7aeabab8119cc5b7dbdd1da425e45a22d40a,N14,母面通过,False,opposite,4,"[0, '0', 376]","[120874, 120875]","[32768, 44120]",opposite,4,"[0, '0', 376]","[120874, 120875]","[32768, 44120]"
+20512b6b7d6adc57ec42cffcd9080fc79106115fc2d22968f8f47856f6d80b5d,N11,有效域超限,False,direct,2,[],[],[],direct,2,[],[],[]
+214f97786c6ae8341a6ffc8aa9f7d88195f743db241e7a9951921128f454c00e,N03,母面通过,False,undetermined,4,"[0, '', 64]",[],[],undetermined,4,"[0, '', 64]",[],[]
+29d8a145c01d53f4c0ec0746b514476136282b46d0ef03c8a831a0201a68e91f,N03,母面通过,False,undetermined,4,"[0, '0', 64]",[],[],undetermined,4,"[0, '0', 64]",[],[]
+2e5407e33675fa4fd25adb0ba7bdd380cf3d674c400d282d33ca21497eedc2de,N09,母面通过,False,undetermined,4,"[0, '0', 104]",[],[],undetermined,4,"[0, '0', 104]",[],[]
+33578e93566ab247b6db5564a9af064ec27ae2b8099e23104c41f6305e2fce08,N12,有效域超限,False,undetermined,4,"[0, '0', 144]",[],[],undetermined,4,"[0, '0', 144]",[],[]
+38c2ed2a1acb68c641244d34cf142a1d6b87b049ca32d0aef85d3e806ce95ebd,N06,有效域超限,False,direct,1,[],[],[],direct,1,[],[],[]
+3936865f030e509c962a4041d27c934f9c97d79dfbfa95aad63c373a39c6cdb6,N10,有效域超限,False,direct,1,[],[],[],direct,1,[],[],[]
+3c1118c136bad792794afc393b83920d41e527ad79b9507eb772ceeaf34c2025,N12,母面通过,False,undetermined,4,"[0, '000', 144]",[],[],undetermined,4,"[0, '000', 116]",[],[]
+4c09dd6ba00fc6720a8bc98a5533c5511aed461ed92d628d39bce2f64c533a45,N14,母面通过,False,undetermined,4,"[0, '00', 376]",[],[],undetermined,4,"[0, '00', 376]",[],[]
+4f882349ed97c9e15e0d144955b74146f91c3c478b8311bd39357aae8f4c7997,N15,母面通过,False,opposite,4,"[0, '0', 272]","[143747, 143748]","[32768, 49395]",opposite,4,"[0, '0', 272]","[143747, 143748]","[32768, 49395]"
+51f76f67ea31e07501f921a117780bd9e387efca8cf5a09969c57b02277428ae,N15,母面通过,False,opposite,4,"[0, '0', 252]","[126961, 126962]","[11345, 49395]",opposite,4,"[0, '0', 252]","[126961, 126962]","[11345, 49395]"
+545ba11a17cfd26dc9e08089cbed151b82e8dae612a61d818f9380a469b929f1,N05,有效域超限,False,direct,1,[],[],[],direct,1,[],[],[]
+5485b1b589aea9def98a660e22e11539635ffd55cee2ac2b80c57ce91d8b448e,N01,母面通过,False,history,2,[],[],[],history,2,[],[],[]
+57531d75555562f6f8b0a9ee586785d98fe3e3d4074a769ebc1739c720c9729a,N11,母面通过,False,undetermined,4,"[0, '0', 94]",[],[],undetermined,4,"[0, '100', 94]",[],[]
+59d6772d314a678a509ff15d47f4ccdf49849068c321612372500c6176b2cedc,N10,有效域超限,False,direct,1,[],[],[],direct,1,[],[],[]
+5efceb7d48d3c85f178d0ffca8c32053564e85d729a7f78256c7fa05ed9e4093,N13,母面通过,False,opposite,4,"[0, '00', 144]","[10237, 10238]","[32768, 49395]",opposite,4,"[0, '00', 144]","[10237, 10238]","[32768, 49395]"
+624b2ec736ba228225843d84518f2ad5f34883d6ec8a5a25695b29ff3a737d00,N03,有效域超限,False,direct,1,[],[],[],direct,1,[],[],[]
+64b696278a89d625ff548f5a7f36496ae2d79990aa99959e83635cc540521a6b,N16,有效域超限,False,direct,1,[],[],[],direct,1,[],[],[]
+66f6190e057fb69163d8156d98a3d1d6bf39d7942f81e33f70853f1acc399268,N13,母面通过,False,undetermined,4,"[0, '00', 144]",[],[],undetermined,4,"[0, '00', 144]",[],[]
+67e6d72a73e2ec6af648850c9b7ba65e7c1c81c56cd079cc30e0e48c86839fd7,N01,有效域超限,False,direct,1,[],[],[],direct,1,[],[],[]
+6c5ce6f191e955349d404d6a9f20b1903f28edbf34ea34775ed02e47f69c6331,N14,母面通过,False,opposite,4,"[0, '0', 376]","[19373, 19374]","[32768, 44120]",opposite,4,"[0, '0', 376]","[19373, 19374]","[32768, 44120]"
+6d00022c2b8b4756a20e7f599f62e618c1ffa82fd7cc1595d0a1b9ca9f0ab1e1,N05,母面通过,False,undetermined,4,"[0, '00', 64]",[],[],undetermined,4,"[0, '00', 64]",[],[]
+6d1ac431e5f8478cbd74308a1357d15fcb2eac8eae84652e765397118f55d961,N01,有效域超限,False,direct,1,[],[],[],direct,1,[],[],[]
+72660c7afd68c5677e56af32f9e313746fb4d9c683ead269a529658c57dcf437,N08,母面通过,False,undetermined,4,"[0, '0', 100]",[],[],undetermined,4,"[0, '0', 100]",[],[]
+732c124187932ca9e642b57b9b9bfd25c911efd438f9542b2355370c854f0609,N03,母面通过,False,opposite,4,"[0, '', 64]","[5329, 5330]","[21416, 32768]",opposite,4,"[0, '', 64]","[5183, 5184]","[16141, 16141]"
+79f388eab44ca64163d44b9991c5ef45f678bd7b88730981428dab97b77edad7,N05,有效域超限,False,direct,1,[],[],[],direct,1,[],[],[]
+7ee854da4845521e816ba007d8d85d8d3df1a7da5c6c96a47d10159b513dc07a,N09,母面通过,False,undetermined,4,"[0, '0', 104]",[],[],undetermined,4,"[0, '0', 104]",[],[]
+84e55d3909b6ad1bd4fb61494d2552b9b316510719d4e8e60e130c287e1e9c1a,N06,母面通过,False,undetermined,4,"[0, '0', 64]",[],[],undetermined,4,"[0, '0', 64]",[],[]
+8576e7a846e50b799a4beb777e4358e0a599f5b422664dffe78900f504baa484,N08,母面通过,False,undetermined,4,"[0, '0', 100]",[],[],undetermined,4,"[0, '0', 100]",[],[]
+85dfa920d05b806555d7205b1595f6e06614916d4c6a7bae8ca1ec8d5769d310,N10,有效域超限,False,direct,1,[],[],[],direct,1,[],[],[]
+87d9f8f4a1cded909c8d8337a13a3086830d92589fa34d9e567df7fc60d0e96c,N15,有效域超限,False,direct,1,[],[],[],direct,1,[],[],[]
+88d972111979ff519f40bcc3c03e9e5e490bf1d5dfe2bedafe3a01ef25f06255,N05,有效域超限,False,direct,1,[],[],[],direct,1,[],[],[]
+8e5cd2842af37bd82930fdcc58a2955c28a91402a9e970a324a20439cf6f49c3,N11,有效域超限,False,direct,3,[],[],[],direct,3,[],[],[]
+987ab8e1d835eac8dc4eddc21fc8674f6d41bd4a3e07d646f0e2137bcfc56679,N05,母面通过,False,undetermined,4,"[0, '00', 64]",[],[],undetermined,4,"[0, '00', 64]",[],[]
+a05b9212e73fb30da3c7fc31a4e4b6f57538d68bd004a127b8282ee88856c2d4,N07,母面通过,False,opposite,4,"[0, '', 22]","[94161, 94162]","[32768, 58346]",opposite,4,"[0, '', 22]","[94161, 94162]","[32768, 58346]"
+a9e24b5eadd509b18d51e0f0b103cf9aac4a615e61ce6283c9c4aee9d10f39c6,N16,母面通过,False,undetermined,4,"[0, '00', 104]",[],[],undetermined,4,"[0, '00', 104]",[],[]
+aaed42a804442d0d49db79564d972cf5a57eea4ab6fdbe1ad1511b69b0a9f7d4,N14,母面通过,False,opposite,4,"[0, '0', 376]","[123269, 123270]","[32768, 44120]",opposite,4,"[0, '0', 376]","[123269, 123270]","[32768, 44120]"
+acd9afd9211030bdd91dc8c616de365cd6b1488c17f8919aee04b42bfb57d452,N06,母面通过,False,undetermined,4,"[0, '0', 64]",[],[],undetermined,4,"[0, '0', 64]",[],[]
+b1d55206becb09aa9f4c0b7d007c97770b9580a415799605c47d767518cab044,N13,母面通过,False,undetermined,4,"[0, '00', 144]",[],[],undetermined,4,"[0, '00', 144]",[],[]
+b9dd6ff052bec42fef1739331abf61668acbc9387dbfd3c58f86595bb3d731bd,N01,有效域超限,False,direct,1,[],[],[],direct,1,[],[],[]
+ba0c2e42810ff26fa4fbc061be4eeb1b29fb10fc279034bf3c4cfa46a172d0a8,N12,母面通过,False,opposite,4,"[0, '0', 144]","[95505, 95506]","[32768, 58346]",opposite,4,"[0, '0', 144]","[95505, 95506]","[32768, 58346]"
+bafea870bc75b7bf4dde53b6bfa57bd238e033441576b857008389c9896984d6,N10,有效域超限,False,direct,1,[],[],[],direct,1,[],[],[]
+bcfa364aa843d9f84c69d30b7103dfa57ec7ba0639ea7b4dcdba17e03220feb7,N07,母面通过,False,undetermined,4,"[0, '000', 114]",[],[],undetermined,4,"[0, '000', 114]",[],[]
+c2401578408a04dba8b6c43063ac42f36a6babe06ce3c50622ca381ba362b5a9,N02,有效域超限,False,direct,4,[],[],[],direct,4,[],[],[]
+c4187d0e3921046722a6694a3cf2cb0a5126b7c5210ecceb39f38f11ced32eeb,N15,母面通过,False,opposite,4,"[0, '', 272]","[141834, 141835]","[32768, 54191]",opposite,4,"[0, '', 272]","[141834, 141835]","[32768, 54191]"
+c5ae147e07f6c8a0b4dff04425d4137cb92f017c0f5a1d4fdc477c605ecba015,N02,有效域超限,False,direct,4,[],[],[],direct,4,[],[],[]
+c895ad1c34295510605f72575c3114c74e84b4192a43fbb82ce43d573f7cd77e,N05,母面通过,False,opposite,4,"[0, '0', 64]","[56388, 56389]","[32768, 47977]",opposite,4,"[0, '0', 64]","[56388, 56389]","[32768, 47977]"
+cb81a6ef6d76c21f8086cb8eaf5bbe1e68e1a0a20fa9013a78048175a9a844a1,N16,有效域通过，反例仅在剪除区,False,undetermined,4,"[0, '', 104]",[],[],undetermined,4,"[0, '', 104]",[],[]
+cc76e3c3407097d342e10494320ebf1fd6b1c3cd083e1b2cba9cea54efeea8b9,N08,母面通过,False,undetermined,4,"[0, '00', 124]",[],[],undetermined,4,"[0, '00', 124]",[],[]
+d3766047f50fd64a38b9b8fee365cf8d8c62cff86a32e9849990b89905e92c59,N10,有效域超限,False,direct,1,[],[],[],direct,1,[],[],[]
+df829d1ce83dadc7568058af7bb8d05a4ec151314cdee2072b024202823dbd4c,N16,有效域超限,False,direct,1,[],[],[],direct,1,[],[],[]
+e50fe369acbe1583402c639d24611090a3e9ce5ac6fdfa98f022a7e385b43328,N01,母面通过,False,undetermined,4,"[0, '0', 24]",[],[],undetermined,4,"[0, '100', 20]",[],[]
+e5370013ac2804601f2d481cf76ec224905081058919682a067fc48a6fd92ee2,N10,母面通过,False,undetermined,4,"[0, '0', 246]",[],[],undetermined,4,"[0, '0', 246]",[],[]
+e6f6399aa6b73d6bb37892b44d6a99342583c64a8b5ec145c79fccdf4d66c65f,N07,母面通过,False,opposite,4,"[0, '0', 114]","[97644, 97645]","[32768, 7190]",opposite,4,"[0, '0', 114]","[97644, 97645]","[32768, 7190]"
+e9c83fa8c62c43317844afc4d0704df6290e49a1a78004a2acc89326d0a0ab44,N13,母面通过,False,opposite,4,"[0, '00', 144]","[6739, 6740]","[32768, 7190]",opposite,4,"[0, '00', 144]","[6739, 6740]","[32768, 7190]"
+eb504a9682a566ab997ab78ab036e94cab0f146ccf7247a47cd605127f2915ee,N16,母面通过,False,undetermined,4,"[0, '', 104]",[],[],undetermined,4,"[0, '', 104]",[],[]
+ef21f10ed4cee4bf0407b995f15ea5879cc9005a85b34054eb2af959fd6156e2,N04,母面通过,False,undetermined,4,"[0, '0', 104]",[],[],undetermined,4,"[0, '000', 104]",[],[]
+ef64484472d55fdd7f892c2cf27951e0d8c56eeb46897c3ee29d148e88743cb4,N02,母面通过,False,undetermined,4,"[0, '00', 104]",[],[],undetermined,4,"[0, '0', 104]",[],[]

@@ -1,0 +1,57 @@
+One local synthetic run under Node.js v24.24.0. Wall times in milliseconds, not industrial measurements.
+First block is independent method planning per public case, including shared initial classification.
+The grading run caches the same site and same report across methods. The last block is complete public planning including lower bound searches.
+single qr 49.1
+single scaled 36.327
+single sensitivity 35.823
+single exchange 102.954
+double qr 89.594
+double scaled 81.273
+double sensitivity 86.435
+double exchange 160.315
+test1 qr 67.386
+test1 scaled 63.344
+test1 sensitivity 64.762
+test1 exchange 126.216
+test2 qr 65.099
+test2 scaled 59.559
+test2 sensitivity 58.537
+test2 exchange 692.83
+test3 qr 58.461
+test3 scaled 57.556
+test3 sensitivity 55.311
+test3 exchange 129.26
+test4 qr 25.578
+test4 scaled 23.446
+test4 sensitivity 23.869
+test4 exchange 23.739
+test5 qr 60.932
+test5 scaled 56.13
+test5 sensitivity 59.549
+test5 exchange 134.249
+test6 qr 31.455
+test6 scaled 26.417
+test6 sensitivity 27.889
+test6 exchange 23.833
+test7 qr 60.902
+test7 scaled 59.305
+test7 sensitivity 68.439
+test7 exchange 190.041
+test8 qr 54.07
+test8 scaled 57.499
+test8 sensitivity 47.189
+test8 exchange 125.884
+grading elapsed ms 5108.214 unique posterior reports 284
+single both {"weighted":[2,2],"equal":[1,1]} 1 questions, ms 211
+double both {"weighted":[2,2],"equal":[1,1]} 1 questions, ms 370
+weak pass null 0 questions, ms 24
+group both {"weighted":[2,6],"equal":[1,3]} 3 questions, ms 2730
+sparse4 both {"weighted":[2,2],"equal":[1,1]} 1 questions, ms 511
+k25 both {"weighted":[2,4],"equal":[1,2]} 2 questions, ms 3879
+twin both {"weighted":[4,4],"equal":[2,2]} 2 questions, ms 176
+freeLink both {"weighted":[2,2],"equal":[1,1]} 1 questions, ms 196
+provedLink pass null 0 questions, ms 13
+capCollision both {"weighted":[2,2],"equal":[1,1]} 1 questions, ms 450
+contradiction contradiction null 0 questions, ms 2
+unpromised outside-promise null 0 questions, ms 4
+boundary unresolved null 0 questions, ms 35

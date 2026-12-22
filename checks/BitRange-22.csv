@@ -1,0 +1,5 @@
+﻿family,tau_nm,bank_size,scalar_bits_min,vector_payload_min,vector_plus_8_per_pole_min,scalar_fields,vector_fields,knownW_k,full_family_upper
+row,5000,400,42,42,154,42,14,38,1596
+row,50000,400,54,135,265,42,25,41,1722
+thin,5000,400,139,357,525,42,22,38,1596
+thin,50000,400,168,420,640,42,32,41,1722
