@@ -12,7 +12,10 @@ const sha = bytes => createHash('sha256').update(bytes).digest('hex')
 const modules = readdirSync('proofs').filter(f=>f.endsWith('.lean')).sort().map(f=>f.slice(0,-5))
 const raw = name => readFileSync('proofs/'+name+'.lean')
 const src = Object.fromEntries(modules.map(m=>[m,raw(m).toString()]))
-const imports = m => [...src[m].matchAll(/^import (\S+)/gm)].map(x=>x[1]).filter(i=>!i.startsWith('Mathlib.'))
+// Std ships with Lean. Only project imports belong in the local dependency graph.
+const imports = m => [...src[m].matchAll(/^import (\S+)/gm)].map(x=>x[1]).filter(i=>i!=='Std'&&!i.startsWith('Mathlib.'))
+const jobs = Number(process.env.LEAN_AUDIT_JOBS || 3)
+assert(Number.isSafeInteger(jobs) && jobs>0,'LEAN_AUDIT_JOBS must be a positive integer')
 const version = (await run('lean',['--version'])).stdout.trim()
 assert.match(version,/version 4\.24\.0[,\s]/)
 console.log(version)
@@ -50,7 +53,7 @@ try {
   while(reports.size<modules.length){
     const next=modules.filter(m=>!reports.has(m)&&imports(m).every(i=>reports.has(i)))
     assert(next.length,'Unresolved import or cycle')
-    await Promise.all(next.slice(0,3).map(verify))
+    await Promise.all(next.slice(0,jobs).map(verify))
   }
   const result=modules.map(m=>JSON.stringify(reports.get(m))).join('\n')+'\n'
   writeFileSync(resolve(out,'axioms.jsonl'),result)

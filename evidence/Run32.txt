@@ -1,0 +1,30 @@
+PASS freeze, cold-start hashes, Lean source hashes 3.12.16
+PASS Trial32.py Cases32.json First32.json 1.859 s
+PASS Generate32.py 0.1 s
+PASS Precision32.py 0.257 s
+PASS Design32.py Dev32.json Results32.json 0.507 s
+PASS Trial32.py Dev32.json Contrast32.json 0.454 s
+PASS Cover32.py 1.433 s
+PASS Tree32.py 0.156 s
+PASS Depth32.py 0.864 s
+PASS Ladder32.py 0.286 s
+PASS Sharp32.py 0.307 s
+PASS Trade32.py 0.589 s
+PASS Map32.py 0.138 s
+PASS Geometry32.py 0.176 s
+PASS Repair32.py 5.855 s
+PASS Order32.py 4.213 s
+PASS MirrorEval32.py 0.598 s
+PASS Receive32.py --make 0.12 s
+PASS Wire32.py 0.113 s
+PASS Audit32.py 4.828 s
+PASS Replay32.py 11.175 s
+PASS Interface32.py 4.643 s
+PASS Price32.py 0.105 s
+PASS Receive32.py 0 0.105 s
+PASS Receive32.py 0 3 0.105 s
+PASS Receive32.py 0 3 1 0.109 s
+PASS Receive32.py 0 4 2 0.107 s
+PASS Receive32.py 1 2 2 2 0.117 s
+PASS Receive32.py 1 2 3 2 0.111 s
+PASS full independent verification

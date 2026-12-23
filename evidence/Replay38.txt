@@ -1,0 +1,19 @@
+PASS predeclared inputs 3.12.16
+Drift38 0.488s (Fraction(1, 1000000000000000000), Fraction(0, 1), Fraction(1, 1)) 7 15
+Tight38 0.198s PASS [(2, 9, 18), (3, 16, 384), (4, 25, 9050)] [(6, 14), (9, 20)]
+Leaves38 2.231s maj7 7 {'status': 'OPEN', 'blocked': 0} [336] 0 ['q1', 'q2', 'q3', 'q4', 'q5', 'q6', 'q7'] route [336] 0
+Scope38 0.826s PASS signature, full menus, parity, collision and OR reduced leaves {'or_all': 6, 'or_minimal': 3, 'or_opt': 2, 'empty_budget_collision': ['0x3']}
+Stress38 0.359s Counter({'budgets': 272, 'full': 92, 'impossible': 88})
+Search38 0.905s V5 9 511 {'expanded': 9, 'checked': 45, 'questions': 9} 510 2303
+Demand38 0.270s pure 5 NO 3 {'max_sets': 65, 'mixed_images': 2170, 'row_checks': 4}
+Reduce38 0.193s pure 3 2
+Price38 0.517s V5 9 {'expanded': 503, 'tested': 4527, 'actions': 2225, 'reuse': 21, 'cutoff': 1701}
+Play38 0.148s {"worst": 3, "decision": "ask", "remaining": 9, "paid": 0, "next": "A", "price": 1}
+Play38 0.152s {"worst": 3, "decision": "ask", "remaining": 3, "paid": 1, "next": "B", "price": 1}
+Play38 0.138s {"worst": 3, "decision": "ask", "remaining": 2, "paid": 2, "next": "C", "price": 1}
+Play38 0.143s {"worst": 3, "decision": "reject", "remaining": 1, "paid": 3, "next": null, "price": 0}
+Play38 0.141s {"worst": 3, "decision": "pass", "remaining": 1, "paid": 3, "next": null, "price": 0}
+Play38 0.131s {"worst": 3, "decision": "conflict", "paid": 2}
+Bench38 5.273s V5 9 caps []
+Verify38 1.191s OK pure 6 [2150, 1025] 3 cuts search 0
+PASS 13 fresh mathematical files; local times excluded; 13.443s

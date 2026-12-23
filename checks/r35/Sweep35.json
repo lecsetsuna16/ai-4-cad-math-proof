@@ -1,0 +1,858 @@
+{
+ "base": {
+  "totals": {
+   "total": 46944,
+   "bound_risk": 6122,
+   "same_sides": 2067,
+   "real_gaps": 2000
+  },
+  "prefixes": 612,
+  "extensions": 7018,
+  "table": [
+   {
+    "types": [
+     1,
+     3,
+     5
+    ],
+    "counts": {
+     "total": 3375,
+     "bound_risk": 587,
+     "same_sides": 0,
+     "real_gaps": 0
+    },
+    "checks": 48,
+    "first": []
+   },
+   {
+    "types": [
+     1,
+     3,
+     7
+    ],
+    "counts": {
+     "total": 2700,
+     "bound_risk": 480,
+     "same_sides": 0,
+     "real_gaps": 0
+    },
+    "checks": 45,
+    "first": []
+   },
+   {
+    "types": [
+     1,
+     3,
+     9
+    ],
+    "counts": {
+     "total": 2700,
+     "bound_risk": 994,
+     "same_sides": 585,
+     "real_gaps": 558
+    },
+    "checks": 84,
+    "first": [
+     [
+      [
+       [
+        1,
+        1
+       ],
+       [
+        3,
+        1
+       ],
+       [
+        9,
+        2
+       ]
+      ],
+      [
+       [
+        3,
+        1,
+        2
+       ],
+       "0",
+       [
+        "(r(10475613,23279140,11994990,1),r(142966510396,0,-48500303125,-1))",
+        "(r(142966510396,0,-48500303125,1),1]"
+       ]
+      ]
+     ]
+    ]
+   },
+   {
+    "types": [
+     1,
+     3,
+     13
+    ],
+    "counts": {
+     "total": 2475,
+     "bound_risk": 432,
+     "same_sides": 0,
+     "real_gaps": 0
+    },
+    "checks": 42,
+    "first": []
+   },
+   {
+    "types": [
+     1,
+     5,
+     7
+    ],
+    "counts": {
+     "total": 2700,
+     "bound_risk": 360,
+     "same_sides": 0,
+     "real_gaps": 0
+    },
+    "checks": 49,
+    "first": []
+   },
+   {
+    "types": [
+     1,
+     5,
+     9
+    ],
+    "counts": {
+     "total": 2700,
+     "bound_risk": 1048,
+     "same_sides": 585,
+     "real_gaps": 574
+    },
+    "checks": 88,
+    "first": [
+     [
+      [
+       [
+        1,
+        1
+       ],
+       [
+        5,
+        1
+       ],
+       [
+        9,
+        2
+       ]
+      ],
+      [
+       [
+        3,
+        1,
+        2
+       ],
+       "0",
+       [
+        "(r(10475613,23279140,11994990,1),r(142966510396,0,-48500303125,-1))",
+        "(r(142966510396,0,-48500303125,1),1]"
+       ]
+      ]
+     ]
+    ]
+   },
+   {
+    "types": [
+     1,
+     5,
+     13
+    ],
+    "counts": {
+     "total": 2475,
+     "bound_risk": 326,
+     "same_sides": 0,
+     "real_gaps": 0
+    },
+    "checks": 46,
+    "first": []
+   },
+   {
+    "types": [
+     1,
+     7,
+     9
+    ],
+    "counts": {
+     "total": 2160,
+     "bound_risk": 856,
+     "same_sides": 468,
+     "real_gaps": 457
+    },
+    "checks": 85,
+    "first": [
+     [
+      [
+       [
+        1,
+        1
+       ],
+       [
+        7,
+        1
+       ],
+       [
+        9,
+        2
+       ]
+      ],
+      [
+       [
+        3,
+        1,
+        2
+       ],
+       "0",
+       [
+        "(r(10475613,23279140,11994990,1),r(142966510396,0,-48500303125,-1))",
+        "(r(142966510396,0,-48500303125,1),1]"
+       ]
+      ]
+     ]
+    ]
+   },
+   {
+    "types": [
+     1,
+     7,
+     13
+    ],
+    "counts": {
+     "total": 1980,
+     "bound_risk": 263,
+     "same_sides": 0,
+     "real_gaps": 0
+    },
+    "checks": 43,
+    "first": []
+   },
+   {
+    "types": [
+     1,
+     9,
+     13
+    ],
+    "counts": {
+     "total": 1980,
+     "bound_risk": 776,
+     "same_sides": 429,
+     "real_gaps": 411
+    },
+    "checks": 82,
+    "first": [
+     [
+      [
+       [
+        1,
+        1
+       ],
+       [
+        9,
+        2
+       ],
+       [
+        13,
+        1
+       ]
+      ],
+      [
+       [
+        3,
+        2,
+        1
+       ],
+       "0",
+       [
+        "(r(10475613,23279140,11994990,1),r(142966510396,0,-48500303125,-1))",
+        "(r(142966510396,0,-48500303125,1),1]"
+       ]
+      ]
+     ]
+    ]
+   },
+   {
+    "types": [
+     3,
+     5,
+     7
+    ],
+    "counts": {
+     "total": 2700,
+     "bound_risk": 0,
+     "same_sides": 0,
+     "real_gaps": 0
+    },
+    "checks": 0,
+    "first": []
+   },
+   {
+    "types": [
+     3,
+     5,
+     9
+    ],
+    "counts": {
+     "total": 2700,
+     "bound_risk": 0,
+     "same_sides": 0,
+     "real_gaps": 0
+    },
+    "checks": 0,
+    "first": []
+   },
+   {
+    "types": [
+     3,
+     5,
+     13
+    ],
+    "counts": {
+     "total": 2475,
+     "bound_risk": 0,
+     "same_sides": 0,
+     "real_gaps": 0
+    },
+    "checks": 0,
+    "first": []
+   },
+   {
+    "types": [
+     3,
+     7,
+     9
+    ],
+    "counts": {
+     "total": 2160,
+     "bound_risk": 0,
+     "same_sides": 0,
+     "real_gaps": 0
+    },
+    "checks": 0,
+    "first": []
+   },
+   {
+    "types": [
+     3,
+     7,
+     13
+    ],
+    "counts": {
+     "total": 1980,
+     "bound_risk": 0,
+     "same_sides": 0,
+     "real_gaps": 0
+    },
+    "checks": 0,
+    "first": []
+   },
+   {
+    "types": [
+     3,
+     9,
+     13
+    ],
+    "counts": {
+     "total": 1980,
+     "bound_risk": 0,
+     "same_sides": 0,
+     "real_gaps": 0
+    },
+    "checks": 0,
+    "first": []
+   },
+   {
+    "types": [
+     5,
+     7,
+     9
+    ],
+    "counts": {
+     "total": 2160,
+     "bound_risk": 0,
+     "same_sides": 0,
+     "real_gaps": 0
+    },
+    "checks": 0,
+    "first": []
+   },
+   {
+    "types": [
+     5,
+     7,
+     13
+    ],
+    "counts": {
+     "total": 1980,
+     "bound_risk": 0,
+     "same_sides": 0,
+     "real_gaps": 0
+    },
+    "checks": 0,
+    "first": []
+   },
+   {
+    "types": [
+     5,
+     9,
+     13
+    ],
+    "counts": {
+     "total": 1980,
+     "bound_risk": 0,
+     "same_sides": 0,
+     "real_gaps": 0
+    },
+    "checks": 0,
+    "first": []
+   },
+   {
+    "types": [
+     7,
+     9,
+     13
+    ],
+    "counts": {
+     "total": 1584,
+     "bound_risk": 0,
+     "same_sides": 0,
+     "real_gaps": 0
+    },
+    "checks": 0,
+    "first": []
+   }
+  ]
+ },
+ "symmetric": {
+  "totals": {
+   "total": 46944,
+   "bound_risk": 16165,
+   "same_sides": 2067,
+   "real_gaps": 2002
+  },
+  "prefixes": 1944,
+  "extensions": 7009,
+  "table": [
+   {
+    "types": [
+     1,
+     3,
+     5
+    ],
+    "counts": {
+     "total": 3375,
+     "bound_risk": 1611,
+     "same_sides": 0,
+     "real_gaps": 0
+    },
+    "checks": 162,
+    "first": []
+   },
+   {
+    "types": [
+     1,
+     3,
+     7
+    ],
+    "counts": {
+     "total": 2700,
+     "bound_risk": 1329,
+     "same_sides": 0,
+     "real_gaps": 0
+    },
+    "checks": 167,
+    "first": []
+   },
+   {
+    "types": [
+     1,
+     3,
+     9
+    ],
+    "counts": {
+     "total": 2700,
+     "bound_risk": 1836,
+     "same_sides": 585,
+     "real_gaps": 558
+    },
+    "checks": 208,
+    "first": [
+     [
+      [
+       [
+        1,
+        1
+       ],
+       [
+        3,
+        1
+       ],
+       [
+        9,
+        2
+       ]
+      ],
+      [
+       [
+        3,
+        1,
+        2
+       ],
+       "0",
+       [
+        "(r(10475613,23279140,11994990,1),r(142966510396,0,-48500303125,-1))",
+        "(r(142966510396,0,-48500303125,1),1]"
+       ]
+      ]
+     ]
+    ]
+   },
+   {
+    "types": [
+     1,
+     3,
+     13
+    ],
+    "counts": {
+     "total": 2475,
+     "bound_risk": 1213,
+     "same_sides": 0,
+     "real_gaps": 0
+    },
+    "checks": 161,
+    "first": []
+   },
+   {
+    "types": [
+     1,
+     5,
+     7
+    ],
+    "counts": {
+     "total": 2700,
+     "bound_risk": 1035,
+     "same_sides": 0,
+     "real_gaps": 0
+    },
+    "checks": 131,
+    "first": []
+   },
+   {
+    "types": [
+     1,
+     5,
+     9
+    ],
+    "counts": {
+     "total": 2700,
+     "bound_risk": 1406,
+     "same_sides": 585,
+     "real_gaps": 575
+    },
+    "checks": 148,
+    "first": [
+     [
+      [
+       [
+        1,
+        1
+       ],
+       [
+        5,
+        1
+       ],
+       [
+        9,
+        2
+       ]
+      ],
+      [
+       [
+        3,
+        1,
+        2
+       ],
+       "0",
+       [
+        "(r(10475613,23279140,11994990,1),r(142966510396,0,-48500303125,-1))",
+        "(r(142966510396,0,-48500303125,1),1]"
+       ]
+      ]
+     ]
+    ]
+   },
+   {
+    "types": [
+     1,
+     5,
+     13
+    ],
+    "counts": {
+     "total": 2475,
+     "bound_risk": 993,
+     "same_sides": 0,
+     "real_gaps": 0
+    },
+    "checks": 125,
+    "first": []
+   },
+   {
+    "types": [
+     1,
+     7,
+     9
+    ],
+    "counts": {
+     "total": 2160,
+     "bound_risk": 1351,
+     "same_sides": 468,
+     "real_gaps": 457
+    },
+    "checks": 162,
+    "first": [
+     [
+      [
+       [
+        1,
+        1
+       ],
+       [
+        7,
+        1
+       ],
+       [
+        9,
+        2
+       ]
+      ],
+      [
+       [
+        3,
+        1,
+        2
+       ],
+       "0",
+       [
+        "(r(10475613,23279140,11994990,1),r(142966510396,0,-48500303125,-1))",
+        "(r(142966510396,0,-48500303125,1),1]"
+       ]
+      ]
+     ]
+    ]
+   },
+   {
+    "types": [
+     1,
+     7,
+     13
+    ],
+    "counts": {
+     "total": 1980,
+     "bound_risk": 830,
+     "same_sides": 0,
+     "real_gaps": 0
+    },
+    "checks": 130,
+    "first": []
+   },
+   {
+    "types": [
+     1,
+     9,
+     13
+    ],
+    "counts": {
+     "total": 1980,
+     "bound_risk": 1240,
+     "same_sides": 429,
+     "real_gaps": 412
+    },
+    "checks": 154,
+    "first": [
+     [
+      [
+       [
+        1,
+        1
+       ],
+       [
+        9,
+        2
+       ],
+       [
+        13,
+        1
+       ]
+      ],
+      [
+       [
+        3,
+        2,
+        1
+       ],
+       "0",
+       [
+        "(r(10475613,23279140,11994990,1),r(142966510396,0,-48500303125,-1))",
+        "(r(142966510396,0,-48500303125,1),1]"
+       ]
+      ]
+     ]
+    ]
+   },
+   {
+    "types": [
+     3,
+     5,
+     7
+    ],
+    "counts": {
+     "total": 2700,
+     "bound_risk": 0,
+     "same_sides": 0,
+     "real_gaps": 0
+    },
+    "checks": 0,
+    "first": []
+   },
+   {
+    "types": [
+     3,
+     5,
+     9
+    ],
+    "counts": {
+     "total": 2700,
+     "bound_risk": 751,
+     "same_sides": 0,
+     "real_gaps": 0
+    },
+    "checks": 70,
+    "first": []
+   },
+   {
+    "types": [
+     3,
+     5,
+     13
+    ],
+    "counts": {
+     "total": 2475,
+     "bound_risk": 0,
+     "same_sides": 0,
+     "real_gaps": 0
+    },
+    "checks": 0,
+    "first": []
+   },
+   {
+    "types": [
+     3,
+     7,
+     9
+    ],
+    "counts": {
+     "total": 2160,
+     "bound_risk": 633,
+     "same_sides": 0,
+     "real_gaps": 0
+    },
+    "checks": 79,
+    "first": []
+   },
+   {
+    "types": [
+     3,
+     7,
+     13
+    ],
+    "counts": {
+     "total": 1980,
+     "bound_risk": 0,
+     "same_sides": 0,
+     "real_gaps": 0
+    },
+    "checks": 0,
+    "first": []
+   },
+   {
+    "types": [
+     3,
+     9,
+     13
+    ],
+    "counts": {
+     "total": 1980,
+     "bound_risk": 577,
+     "same_sides": 0,
+     "real_gaps": 0
+    },
+    "checks": 77,
+    "first": []
+   },
+   {
+    "types": [
+     5,
+     7,
+     9
+    ],
+    "counts": {
+     "total": 2160,
+     "bound_risk": 485,
+     "same_sides": 0,
+     "real_gaps": 0
+    },
+    "checks": 55,
+    "first": []
+   },
+   {
+    "types": [
+     5,
+     7,
+     13
+    ],
+    "counts": {
+     "total": 1980,
+     "bound_risk": 0,
+     "same_sides": 0,
+     "real_gaps": 0
+    },
+    "checks": 0,
+    "first": []
+   },
+   {
+    "types": [
+     5,
+     9,
+     13
+    ],
+    "counts": {
+     "total": 1980,
+     "bound_risk": 473,
+     "same_sides": 0,
+     "real_gaps": 0
+    },
+    "checks": 53,
+    "first": []
+   },
+   {
+    "types": [
+     7,
+     9,
+     13
+    ],
+    "counts": {
+     "total": 1584,
+     "bound_risk": 402,
+     "same_sides": 0,
+     "real_gaps": 0
+    },
+    "checks": 62,
+    "first": []
+   }
+  ]
+ }
+}

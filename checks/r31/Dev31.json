@@ -1,0 +1,386 @@
+[
+ {
+  "radius": "1/4",
+  "K": [
+   24,
+   20
+  ],
+  "bounds": [
+   "4/5",
+   "8/5"
+  ],
+  "centres": [
+   "1/2",
+   "3/8"
+  ],
+  "delta": 1,
+  "reserve": 1000,
+  "gamma": "1/1000",
+  "rho": "1",
+  "eta": "1/5000",
+  "max_bits": 11,
+  "contract": "hard",
+  "free": "left-nine",
+  "tol": 5
+ },
+ {
+  "radius": "1/4",
+  "K": [
+   24,
+   20
+  ],
+  "bounds": [
+   "4/5",
+   "8/5"
+  ],
+  "centres": [
+   "1/2",
+   "3/8"
+  ],
+  "delta": 1,
+  "reserve": 1000,
+  "gamma": "1/1000",
+  "rho": "1",
+  "eta": "1/5000",
+  "max_bits": 11,
+  "contract": "review",
+  "free": "left-nine",
+  "tol": 5
+ },
+ {
+  "radius": "1/4",
+  "K": [
+   24,
+   20
+  ],
+  "bounds": [
+   "4/5",
+   "8/5"
+  ],
+  "centres": [
+   "1/2",
+   "3/8"
+  ],
+  "delta": 1,
+  "reserve": 1000,
+  "gamma": "1/1000",
+  "rho": "0",
+  "eta": "0",
+  "max_bits": 11,
+  "contract": "hard",
+  "free": "left-nine",
+  "tol": 5
+ },
+ {
+  "radius": "1/4",
+  "K": [
+   24,
+   20
+  ],
+  "bounds": [
+   "4/5",
+   "8/5"
+  ],
+  "centres": [
+   "1/2",
+   "3/8"
+  ],
+  "delta": 1,
+  "reserve": 1000,
+  "gamma": "1/1000",
+  "rho": "0",
+  "eta": "0",
+  "max_bits": 11,
+  "contract": "review",
+  "free": "left-nine",
+  "tol": 5
+ },
+ {
+  "radius": "1/4",
+  "K": [
+   24,
+   20
+  ],
+  "bounds": [
+   "4/5",
+   "8/5"
+  ],
+  "centres": [
+   "1/2",
+   "3/8"
+  ],
+  "delta": 1,
+  "reserve": 1000,
+  "gamma": "1/2000",
+  "rho": "1",
+  "eta": "1/5000",
+  "max_bits": 11,
+  "contract": "hard",
+  "free": "left-nine",
+  "tol": 5
+ },
+ {
+  "radius": "1/4",
+  "K": [
+   24,
+   20
+  ],
+  "bounds": [
+   "4/5",
+   "8/5"
+  ],
+  "centres": [
+   "1/2",
+   "3/8"
+  ],
+  "delta": 1,
+  "reserve": 1000,
+  "gamma": "1/500",
+  "rho": "1",
+  "eta": "1/5000",
+  "max_bits": 11,
+  "contract": "hard",
+  "free": "left-nine",
+  "tol": 5
+ },
+ {
+  "radius": "1/4",
+  "K": [
+   24,
+   20
+  ],
+  "bounds": [
+   "4/5",
+   "8/5"
+  ],
+  "centres": [
+   "1/2",
+   "3/8"
+  ],
+  "delta": 1,
+  "reserve": 1000,
+  "gamma": "1/200",
+  "rho": "1",
+  "eta": "1/5000",
+  "max_bits": 11,
+  "contract": "hard",
+  "free": "left-nine",
+  "tol": 5
+ },
+ {
+  "radius": "1/4",
+  "K": [
+   24,
+   20
+  ],
+  "bounds": [
+   "4/5",
+   "8/5"
+  ],
+  "centres": [
+   "1/2",
+   "3/8"
+  ],
+  "delta": 1,
+  "reserve": 1000,
+  "gamma": "1/100",
+  "rho": "1",
+  "eta": "1/5000",
+  "max_bits": 11,
+  "contract": "hard",
+  "free": "left-nine",
+  "tol": 5
+ },
+ {
+  "radius": "1/4",
+  "K": [
+   24,
+   20
+  ],
+  "bounds": [
+   "4/5",
+   "8/5"
+  ],
+  "centres": [
+   "1/2",
+   "3/8"
+  ],
+  "delta": 1,
+  "reserve": 1000,
+  "gamma": "1/1000",
+  "rho": "1/2",
+  "eta": "1/5000",
+  "max_bits": 11,
+  "contract": "hard",
+  "free": "left-nine",
+  "tol": 5
+ },
+ {
+  "radius": "1/4",
+  "K": [
+   24,
+   20
+  ],
+  "bounds": [
+   "4/5",
+   "8/5"
+  ],
+  "centres": [
+   "1/2",
+   "3/8"
+  ],
+  "delta": 1,
+  "reserve": 1000,
+  "gamma": "1/1000",
+  "rho": "2",
+  "eta": "1/5000",
+  "max_bits": 11,
+  "contract": "hard",
+  "free": "left-nine",
+  "tol": 5
+ },
+ {
+  "radius": "1/4",
+  "K": [
+   24,
+   20
+  ],
+  "bounds": [
+   "4/5",
+   "8/5"
+  ],
+  "centres": [
+   "1/2",
+   "3/8"
+  ],
+  "delta": 1,
+  "reserve": 1000,
+  "gamma": "1/1000",
+  "rho": "4",
+  "eta": "1/5000",
+  "max_bits": 11,
+  "contract": "hard",
+  "free": "left-nine",
+  "tol": 5
+ },
+ {
+  "radius": "1/4",
+  "K": [
+   24,
+   20
+  ],
+  "bounds": [
+   "4/5",
+   "8/5"
+  ],
+  "centres": [
+   "1/2",
+   "3/8"
+  ],
+  "delta": 1,
+  "reserve": 1000,
+  "gamma": "1/1000",
+  "rho": "1",
+  "eta": "0",
+  "max_bits": 11,
+  "contract": "hard",
+  "free": "left-nine",
+  "tol": 5
+ },
+ {
+  "radius": "1/4",
+  "K": [
+   24,
+   20
+  ],
+  "bounds": [
+   "4/5",
+   "8/5"
+  ],
+  "centres": [
+   "1/2",
+   "3/8"
+  ],
+  "delta": 1,
+  "reserve": 1000,
+  "gamma": "1/1000",
+  "rho": "1",
+  "eta": "1/2000",
+  "max_bits": 11,
+  "contract": "hard",
+  "free": "left-nine",
+  "tol": 5
+ },
+ {
+  "radius": "1/4",
+  "K": [
+   24,
+   20
+  ],
+  "bounds": [
+   "4/5",
+   "8/5"
+  ],
+  "centres": [
+   "1/2",
+   "3/8"
+  ],
+  "delta": 1,
+  "reserve": 1000,
+  "gamma": "1/1000",
+  "rho": "1",
+  "eta": "3/2500",
+  "max_bits": 11,
+  "contract": "hard",
+  "free": "left-nine",
+  "tol": 5
+ },
+ {
+  "radius": "1/4",
+  "K": [
+   24,
+   20
+  ],
+  "bounds": [
+   "4/5",
+   "17/20"
+  ],
+  "centres": [
+   "1/2",
+   "3/8"
+  ],
+  "delta": 1,
+  "reserve": 1000,
+  "gamma": "1/1000",
+  "rho": "1",
+  "eta": "1/5000",
+  "max_bits": 11,
+  "contract": "hard",
+  "free": "left-nine",
+  "tol": 5
+ },
+ {
+  "radius": "1/4",
+  "K": [
+   24,
+   20
+  ],
+  "bounds": [
+   "6/5",
+   "7/5"
+  ],
+  "centres": [
+   "1/2",
+   "3/8"
+  ],
+  "delta": 1,
+  "reserve": 1000,
+  "gamma": "1/1000",
+  "rho": "1",
+  "eta": "1/5000",
+  "max_bits": 11,
+  "contract": "hard",
+  "free": "left-nine",
+  "tol": 5
+ }
+]

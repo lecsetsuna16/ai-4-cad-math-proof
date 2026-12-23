@@ -1,0 +1,32 @@
+Lean (version 4.24.0, x86_64-w64-windows-gnu, commit 797c613eb9b6d4ec95db23e3e00af9ac6657f24b, Release)
+Mathlib v4.24.0 f897ebcf72cd16f89ab4577d0c826cd14afaafc7
+Even31.lean SHA256 2993A47516F8F8F45DBED04D528BD5BBB4D0004E624774ECEE9374F2A875E3BB
+'Even31.in_cell' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Even31.edges' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Even31.ordered' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Even31.eval_cell' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Even31.spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Even31.mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Even31.half' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Even31.cut_even' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Even31.cut_odd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Even31.residue' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Even31.no_right_edge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Even31.edge_jump' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS Even31.lean | Lean exit 0 | 12 theorems | 12 axiom reports
+Common36.lean SHA256 0E664A1188B8C05562E69A78ACB2880687B333BB74E43FA6409BBE1E8EC07D4C
+'Common36.shared' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Common36.project' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Common36.prefix_safe' does not depend on any axioms
+'Common36.recoverHole' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS Common36.lean | Lean exit 0 | 4 theorems | 4 axiom reports
+Critical36.lean SHA256 4FF1086E998E3C17FA95B9264A6DE180340208B469424624E69D5E99CF184A66
+'Critical36.one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Critical36.zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Critical36.high100' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Critical36.endpoint100' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Critical36.all100' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Critical36.high111' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Critical36.slit111' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Critical36.dualsign' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS Critical36.lean | Lean exit 0 | 8 theorems | 8 axiom reports

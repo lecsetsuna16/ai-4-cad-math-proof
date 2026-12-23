@@ -1,0 +1,25 @@
+PASS first-run hashes 3.12.16
+PASS Robust31.py Public31.json NewSol31.json 5.459 s 5 both 9 9
+PASS Atlas31.py Public31.json NewSol31.json NewChart31.json 6.019 s 5 [(9, 2, 4845, 11.8421, 121), (10, 2, 25683, 10.3182, 129)]
+PASS Use31.py 0 0.104 s {"next": "J", "xy": ["1/4", "3/8"], "left_bits": 3}
+PASS Use31.py 0 0 0.095 s {"next": "Z", "local_bits": 1, "physical_bits": 7, "in_order": [{"panel": 1, "local": ["1/2", "1/2"], "physical": ["163/128", "15/
+PASS Use31.py 0 0 4 0.096 s {"verdict": "reject"}
+PASS Use31.py 0 1 3 0.095 s {"verdict": "pass"}
+PASS Use31.py 1 0 3 4 0.094 s {"verdict": "review"}
+PASS Use31.py 2 0.092 s {"verdict": "pass"}
+PASS Use31.py 3 0.094 s {"verdict": "reject"}
+PASS Make31.py --frozen 0.097 s 
+PASS Make31.py 0.082 s 
+PASS Robust31.py Dev31.json DevSol31.json 5.309 s 15 reject None None
+PASS Atlas31.py Dev31.json DevSol31.json DevChart31.json 5.363 s 15 []
+PASS Use31.py --prepare 2.146 s 
+PASS Audit31.py 3.672 s PASS exact old-grid and dyadic reachability
+PASS Build31.py 1.193 s B-rep(s): faces,edges,vertices [(2, 19, 18), (2, 19, 18), (5, 29, 24), (5, 29, 24), (6, 32, 26), (6, 32, 26)]
+PASS CheckShell31.py 0.806 s PASS 5 3/8 actual and artificial seams 4 6 layers [[Fraction(4, 5), Fraction(4, 5)], [Fraction(8, 5), Fraction(8, 5)]]
+PASS Integer31.py 7.058 s Public 5 9 9 0hi lower witness 0 raw orbits survive before trim
+PASS CheckCharts31.py 0.171 s PASS 37 charts and serialized thresholds.
+PASS Conflict31.py 0.277 s PASS common reports at b=6,8 [([Fraction(3, 2), Fraction(1, 2)], 4), ([Fraction(17, 256), Fraction(57, 64)], 0)]
+PASS Baselines31.py 4.58 s 34 old=0,1 manual=1,1
+PASS Joint31.py 0.082 s PASS joint no-read proof [{'xy': [Fraction(3, 4), Fraction(5, 8)], 'Bmin': Fraction(4394367184531325001, 25000000000000000000), 'u
+PASS Replay31.py 6.488 s PASS 6300 executions; 22 with raw control checks. {('dev', 'hard', True, 'pass'): 792, ('dev', 'hard', False, 'pass'): 792, ('dev'
+PASS full independent audit and replay

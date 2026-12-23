@@ -1,0 +1,15034 @@
+[
+ {
+  "rho": 100,
+  "candidate_size": 30,
+  "outcomes": [
+   [
+    "gain",
+    "budget",
+    10
+   ],
+   [
+    "gain",
+    "calls",
+    326
+   ],
+   [
+    "gain",
+    "found",
+    41
+   ],
+   [
+    "gain",
+    "none_both",
+    21
+   ],
+   [
+    "near",
+    "budget",
+    11
+   ],
+   [
+    "near",
+    "calls",
+    370
+   ],
+   [
+    "near",
+    "found",
+    40
+   ],
+   [
+    "near",
+    "none_both",
+    21
+   ],
+   [
+    "peak",
+    "budget",
+    5
+   ],
+   [
+    "peak",
+    "calls",
+    343
+   ],
+   [
+    "peak",
+    "found",
+    46
+   ],
+   [
+    "peak",
+    "none_both",
+    21
+   ],
+   [
+    "spread",
+    "calls",
+    251
+   ],
+   [
+    "spread",
+    "found",
+    51
+   ],
+   [
+    "spread",
+    "none_both",
+    21
+   ]
+  ],
+  "cases": [
+   {
+    "normal": [
+     -3,
+     -3
+    ],
+    "distance": "1/32",
+    "numH": 54,
+    "numUseful": 7,
+    "signatures": {
+     "near": [
+      "found",
+      [
+       1
+      ]
+     ],
+     "peak": [
+      "found",
+      [
+       1
+      ]
+     ],
+     "gain": [
+      "found",
+      [
+       1
+      ]
+     ],
+     "spread": [
+      "found",
+      [
+       0,
+       1
+      ]
+     ]
+    }
+   },
+   {
+    "normal": [
+     -3,
+     -3
+    ],
+    "distance": "3/32",
+    "numH": 48,
+    "numUseful": 3,
+    "signatures": {
+     "near": [
+      "found",
+      [
+       0,
+       0,
+       0,
+       1
+      ]
+     ],
+     "peak": [
+      "budget",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ],
+     "gain": [
+      "found",
+      [
+       1
+      ]
+     ],
+     "spread": [
+      "found",
+      [
+       0,
+       0,
+       1
+      ]
+     ]
+    }
+   },
+   {
+    "normal": [
+     -3,
+     -3
+    ],
+    "distance": "5/32",
+    "numH": 44,
+    "numUseful": 1,
+    "signatures": {
+     "near": [
+      "found",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       1
+      ]
+     ],
+     "peak": [
+      "budget",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ],
+     "gain": [
+      "found",
+      [
+       1
+      ]
+     ],
+     "spread": [
+      "found",
+      [
+       0,
+       0,
+       1
+      ]
+     ]
+    }
+   },
+   {
+    "normal": [
+     -3,
+     -2
+    ],
+    "distance": "1/32",
+    "numH": 55,
+    "numUseful": 8,
+    "signatures": {
+     "near": [
+      "found",
+      [
+       0,
+       0,
+       1
+      ]
+     ],
+     "peak": [
+      "found",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       1
+      ]
+     ],
+     "gain": [
+      "found",
+      [
+       1
+      ]
+     ],
+     "spread": [
+      "found",
+      [
+       0,
+       0,
+       1
+      ]
+     ]
+    }
+   },
+   {
+    "normal": [
+     -3,
+     -2
+    ],
+    "distance": "3/32",
+    "numH": 49,
+    "numUseful": 5,
+    "signatures": {
+     "near": [
+      "found",
+      [
+       0,
+       0,
+       0,
+       1
+      ]
+     ],
+     "peak": [
+      "budget",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ],
+     "gain": [
+      "found",
+      [
+       1
+      ]
+     ],
+     "spread": [
+      "found",
+      [
+       0,
+       0,
+       1
+      ]
+     ]
+    }
+   },
+   {
+    "normal": [
+     -3,
+     -2
+    ],
+    "distance": "5/32",
+    "numH": 44,
+    "numUseful": 2,
+    "signatures": {
+     "near": [
+      "found",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       1
+      ]
+     ],
+     "peak": [
+      "budget",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ],
+     "gain": [
+      "found",
+      [
+       1
+      ]
+     ],
+     "spread": [
+      "found",
+      [
+       0,
+       0,
+       1
+      ]
+     ]
+    }
+   },
+   {
+    "normal": [
+     -3,
+     -1
+    ],
+    "distance": "1/32",
+    "numH": 64,
+    "numUseful": 16,
+    "signatures": {
+     "near": [
+      "found",
+      [
+       0,
+       0,
+       1
+      ]
+     ],
+     "peak": [
+      "found",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       1
+      ]
+     ],
+     "gain": [
+      "found",
+      [
+       1
+      ]
+     ],
+     "spread": [
+      "found",
+      [
+       0,
+       0,
+       1
+      ]
+     ]
+    }
+   },
+   {
+    "normal": [
+     -3,
+     -1
+    ],
+    "distance": "3/32",
+    "numH": 55,
+    "numUseful": 11,
+    "signatures": {
+     "near": [
+      "found",
+      [
+       0,
+       0,
+       1
+      ]
+     ],
+     "peak": [
+      "found",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       1
+      ]
+     ],
+     "gain": [
+      "found",
+      [
+       1
+      ]
+     ],
+     "spread": [
+      "found",
+      [
+       0,
+       0,
+       1
+      ]
+     ]
+    }
+   },
+   {
+    "normal": [
+     -3,
+     -1
+    ],
+    "distance": "5/32",
+    "numH": 48,
+    "numUseful": 6,
+    "signatures": {
+     "near": [
+      "found",
+      [
+       0,
+       0,
+       0,
+       1
+      ]
+     ],
+     "peak": [
+      "budget",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ],
+     "gain": [
+      "found",
+      [
+       1
+      ]
+     ],
+     "spread": [
+      "found",
+      [
+       0,
+       0,
+       1
+      ]
+     ]
+    }
+   },
+   {
+    "normal": [
+     -3,
+     0
+    ],
+    "distance": "1/32",
+    "numH": 81,
+    "numUseful": 25,
+    "signatures": {
+     "near": [
+      "found",
+      [
+       0,
+       0,
+       1
+      ]
+     ],
+     "peak": [
+      "found",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       1
+      ]
+     ],
+     "gain": [
+      "found",
+      [
+       1
+      ]
+     ],
+     "spread": [
+      "found",
+      [
+       1
+      ]
+     ]
+    }
+   },
+   {
+    "normal": [
+     -3,
+     0
+    ],
+    "distance": "3/32",
+    "numH": 75,
+    "numUseful": 25,
+    "signatures": {
+     "near": [
+      "found",
+      [
+       0,
+       0,
+       1
+      ]
+     ],
+     "peak": [
+      "found",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       1
+      ]
+     ],
+     "gain": [
+      "found",
+      [
+       1
+      ]
+     ],
+     "spread": [
+      "found",
+      [
+       1
+      ]
+     ]
+    }
+   },
+   {
+    "normal": [
+     -3,
+     0
+    ],
+    "distance": "5/32",
+    "numH": 67,
+    "numUseful": 25,
+    "signatures": {
+     "near": [
+      "found",
+      [
+       0,
+       0,
+       1
+      ]
+     ],
+     "peak": [
+      "found",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       1
+      ]
+     ],
+     "gain": [
+      "found",
+      [
+       1
+      ]
+     ],
+     "spread": [
+      "found",
+      [
+       1
+      ]
+     ]
+    }
+   },
+   {
+    "normal": [
+     -3,
+     1
+    ],
+    "distance": "1/32",
+    "numH": 91,
+    "numUseful": 28,
+    "signatures": {
+     "near": [
+      "found",
+      [
+       0,
+       0,
+       1
+      ]
+     ],
+     "peak": [
+      "found",
+      [
+       0,
+       0,
+       1
+      ]
+     ],
+     "gain": [
+      "found",
+      [
+       1
+      ]
+     ],
+     "spread": [
+      "found",
+      [
+       1
+      ]
+     ]
+    }
+   },
+   {
+    "normal": [
+     -3,
+     1
+    ],
+    "distance": "3/32",
+    "numH": 85,
+    "numUseful": 28,
+    "signatures": {
+     "near": [
+      "found",
+      [
+       0,
+       0,
+       1
+      ]
+     ],
+     "peak": [
+      "found",
+      [
+       0,
+       0,
+       1
+      ]
+     ],
+     "gain": [
+      "found",
+      [
+       1
+      ]
+     ],
+     "spread": [
+      "found",
+      [
+       1
+      ]
+     ]
+    }
+   },
+   {
+    "normal": [
+     -3,
+     1
+    ],
+    "distance": "5/32",
+    "numH": 79,
+    "numUseful": 28,
+    "signatures": {
+     "near": [
+      "found",
+      [
+       0,
+       0,
+       1
+      ]
+     ],
+     "peak": [
+      "found",
+      [
+       0,
+       0,
+       1
+      ]
+     ],
+     "gain": [
+      "found",
+      [
+       1
+      ]
+     ],
+     "spread": [
+      "found",
+      [
+       1
+      ]
+     ]
+    }
+   },
+   {
+    "normal": [
+     -3,
+     2
+    ],
+    "distance": "1/32",
+    "numH": 103,
+    "numUseful": 28,
+    "signatures": {
+     "near": [
+      "found",
+      [
+       0,
+       0,
+       1
+      ]
+     ],
+     "peak": [
+      "found",
+      [
+       0,
+       0,
+       1
+      ]
+     ],
+     "gain": [
+      "found",
+      [
+       1
+      ]
+     ],
+     "spread": [
+      "found",
+      [
+       1
+      ]
+     ]
+    }
+   },
+   {
+    "normal": [
+     -3,
+     2
+    ],
+    "distance": "3/32",
+    "numH": 98,
+    "numUseful": 28,
+    "signatures": {
+     "near": [
+      "found",
+      [
+       0,
+       0,
+       1
+      ]
+     ],
+     "peak": [
+      "found",
+      [
+       0,
+       0,
+       1
+      ]
+     ],
+     "gain": [
+      "found",
+      [
+       1
+      ]
+     ],
+     "spread": [
+      "found",
+      [
+       1
+      ]
+     ]
+    }
+   },
+   {
+    "normal": [
+     -3,
+     2
+    ],
+    "distance": "5/32",
+    "numH": 92,
+    "numUseful": 28,
+    "signatures": {
+     "near": [
+      "found",
+      [
+       0,
+       0,
+       1
+      ]
+     ],
+     "peak": [
+      "found",
+      [
+       0,
+       0,
+       1
+      ]
+     ],
+     "gain": [
+      "found",
+      [
+       1
+      ]
+     ],
+     "spread": [
+      "found",
+      [
+       1
+      ]
+     ]
+    }
+   },
+   {
+    "normal": [
+     -3,
+     3
+    ],
+    "distance": "1/32",
+    "numH": 107,
+    "numUseful": 29,
+    "signatures": {
+     "near": [
+      "found",
+      [
+       0,
+       1
+      ]
+     ],
+     "peak": [
+      "found",
+      [
+       0,
+       1
+      ]
+     ],
+     "gain": [
+      "found",
+      [
+       1
+      ]
+     ],
+     "spread": [
+      "found",
+      [
+       1
+      ]
+     ]
+    }
+   },
+   {
+    "normal": [
+     -3,
+     3
+    ],
+    "distance": "3/32",
+    "numH": 104,
+    "numUseful": 28,
+    "signatures": {
+     "near": [
+      "found",
+      [
+       0,
+       0,
+       1
+      ]
+     ],
+     "peak": [
+      "found",
+      [
+       0,
+       0,
+       1
+      ]
+     ],
+     "gain": [
+      "found",
+      [
+       1
+      ]
+     ],
+     "spread": [
+      "found",
+      [
+       1
+      ]
+     ]
+    }
+   },
+   {
+    "normal": [
+     -3,
+     3
+    ],
+    "distance": "5/32",
+    "numH": 101,
+    "numUseful": 28,
+    "signatures": {
+     "near": [
+      "found",
+      [
+       0,
+       0,
+       1
+      ]
+     ],
+     "peak": [
+      "found",
+      [
+       0,
+       0,
+       1
+      ]
+     ],
+     "gain": [
+      "found",
+      [
+       1
+      ]
+     ],
+     "spread": [
+      "found",
+      [
+       1
+      ]
+     ]
+    }
+   },
+   {
+    "normal": [
+     -2,
+     -3
+    ],
+    "distance": "1/32",
+    "numH": 47,
+    "numUseful": 2,
+    "signatures": {
+     "near": [
+      "found",
+      [
+       1
+      ]
+     ],
+     "peak": [
+      "found",
+      [
+       1
+      ]
+     ],
+     "gain": [
+      "found",
+      [
+       1
+      ]
+     ],
+     "spread": [
+      "found",
+      [
+       0,
+       1
+      ]
+     ]
+    }
+   },
+   {
+    "normal": [
+     -2,
+     -3
+    ],
+    "distance": "3/32",
+    "numH": 43,
+    "numUseful": 0,
+    "signatures": {
+     "near": [
+      "none_both",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ],
+     "peak": [
+      "none_both",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ],
+     "gain": [
+      "none_both",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ],
+     "spread": [
+      "none_both",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   {
+    "normal": [
+     -2,
+     -3
+    ],
+    "distance": "5/32",
+    "numH": 42,
+    "numUseful": 0,
+    "signatures": {
+     "near": [
+      "none_both",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ],
+     "peak": [
+      "none_both",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ],
+     "gain": [
+      "none_both",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ],
+     "spread": [
+      "none_both",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   {
+    "normal": [
+     -2,
+     3
+    ],
+    "distance": "1/32",
+    "numH": 105,
+    "numUseful": 29,
+    "signatures": {
+     "near": [
+      "found",
+      [
+       0,
+       1
+      ]
+     ],
+     "peak": [
+      "found",
+      [
+       0,
+       1
+      ]
+     ],
+     "gain": [
+      "found",
+      [
+       1
+      ]
+     ],
+     "spread": [
+      "found",
+      [
+       1
+      ]
+     ]
+    }
+   },
+   {
+    "normal": [
+     -2,
+     3
+    ],
+    "distance": "3/32",
+    "numH": 102,
+    "numUseful": 28,
+    "signatures": {
+     "near": [
+      "found",
+      [
+       0,
+       0,
+       1
+      ]
+     ],
+     "peak": [
+      "found",
+      [
+       0,
+       0,
+       1
+      ]
+     ],
+     "gain": [
+      "found",
+      [
+       1
+      ]
+     ],
+     "spread": [
+      "found",
+      [
+       1
+      ]
+     ]
+    }
+   },
+   {
+    "normal": [
+     -2,
+     3
+    ],
+    "distance": "5/32",
+    "numH": 101,
+    "numUseful": 28,
+    "signatures": {
+     "near": [
+      "found",
+      [
+       0,
+       0,
+       1
+      ]
+     ],
+     "peak": [
+      "found",
+      [
+       0,
+       0,
+       1
+      ]
+     ],
+     "gain": [
+      "found",
+      [
+       1
+      ]
+     ],
+     "spread": [
+      "found",
+      [
+       1
+      ]
+     ]
+    }
+   },
+   {
+    "normal": [
+     -1,
+     -3
+    ],
+    "distance": "1/32",
+    "numH": 45,
+    "numUseful": 1,
+    "signatures": {
+     "near": [
+      "found",
+      [
+       1
+      ]
+     ],
+     "peak": [
+      "found",
+      [
+       1
+      ]
+     ],
+     "gain": [
+      "budget",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ],
+     "spread": [
+      "found",
+      [
+       0,
+       1
+      ]
+     ]
+    }
+   },
+   {
+    "normal": [
+     -1,
+     -3
+    ],
+    "distance": "3/32",
+    "numH": 42,
+    "numUseful": 0,
+    "signatures": {
+     "near": [
+      "none_both",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ],
+     "peak": [
+      "none_both",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ],
+     "gain": [
+      "none_both",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ],
+     "spread": [
+      "none_both",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   {
+    "normal": [
+     -1,
+     -3
+    ],
+    "distance": "5/32",
+    "numH": 42,
+    "numUseful": 0,
+    "signatures": {
+     "near": [
+      "none_both",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ],
+     "peak": [
+      "none_both",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ],
+     "gain": [
+      "none_both",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ],
+     "spread": [
+      "none_both",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   {
+    "normal": [
+     -1,
+     3
+    ],
+    "distance": "1/32",
+    "numH": 106,
+    "numUseful": 29,
+    "signatures": {
+     "near": [
+      "found",
+      [
+       0,
+       1
+      ]
+     ],
+     "peak": [
+      "found",
+      [
+       0,
+       1
+      ]
+     ],
+     "gain": [
+      "found",
+      [
+       1
+      ]
+     ],
+     "spread": [
+      "found",
+      [
+       1
+      ]
+     ]
+    }
+   },
+   {
+    "normal": [
+     -1,
+     3
+    ],
+    "distance": "3/32",
+    "numH": 102,
+    "numUseful": 28,
+    "signatures": {
+     "near": [
+      "found",
+      [
+       0,
+       0,
+       1
+      ]
+     ],
+     "peak": [
+      "found",
+      [
+       0,
+       0,
+       1
+      ]
+     ],
+     "gain": [
+      "found",
+      [
+       1
+      ]
+     ],
+     "spread": [
+      "found",
+      [
+       1
+      ]
+     ]
+    }
+   },
+   {
+    "normal": [
+     -1,
+     3
+    ],
+    "distance": "5/32",
+    "numH": 100,
+    "numUseful": 28,
+    "signatures": {
+     "near": [
+      "found",
+      [
+       0,
+       0,
+       1
+      ]
+     ],
+     "peak": [
+      "found",
+      [
+       0,
+       0,
+       1
+      ]
+     ],
+     "gain": [
+      "found",
+      [
+       1
+      ]
+     ],
+     "spread": [
+      "found",
+      [
+       1
+      ]
+     ]
+    }
+   },
+   {
+    "normal": [
+     0,
+     -3
+    ],
+    "distance": "1/32",
+    "numH": 51,
+    "numUseful": 1,
+    "signatures": {
+     "near": [
+      "found",
+      [
+       1
+      ]
+     ],
+     "peak": [
+      "found",
+      [
+       1
+      ]
+     ],
+     "gain": [
+      "budget",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ],
+     "spread": [
+      "found",
+      [
+       0,
+       1
+      ]
+     ]
+    }
+   },
+   {
+    "normal": [
+     0,
+     -3
+    ],
+    "distance": "3/32",
+    "numH": 42,
+    "numUseful": 0,
+    "signatures": {
+     "near": [
+      "none_both",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ],
+     "peak": [
+      "none_both",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ],
+     "gain": [
+      "none_both",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ],
+     "spread": [
+      "none_both",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   {
+    "normal": [
+     0,
+     -3
+    ],
+    "distance": "5/32",
+    "numH": 42,
+    "numUseful": 0,
+    "signatures": {
+     "near": [
+      "none_both",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ],
+     "peak": [
+      "none_both",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ],
+     "gain": [
+      "none_both",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ],
+     "spread": [
+      "none_both",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   {
+    "normal": [
+     0,
+     3
+    ],
+    "distance": "1/32",
+    "numH": 115,
+    "numUseful": 29,
+    "signatures": {
+     "near": [
+      "found",
+      [
+       0,
+       1
+      ]
+     ],
+     "peak": [
+      "found",
+      [
+       0,
+       1
+      ]
+     ],
+     "gain": [
+      "found",
+      [
+       1
+      ]
+     ],
+     "spread": [
+      "found",
+      [
+       1
+      ]
+     ]
+    }
+   },
+   {
+    "normal": [
+     0,
+     3
+    ],
+    "distance": "3/32",
+    "numH": 106,
+    "numUseful": 28,
+    "signatures": {
+     "near": [
+      "found",
+      [
+       0,
+       0,
+       1
+      ]
+     ],
+     "peak": [
+      "found",
+      [
+       0,
+       0,
+       1
+      ]
+     ],
+     "gain": [
+      "found",
+      [
+       1
+      ]
+     ],
+     "spread": [
+      "found",
+      [
+       1
+      ]
+     ]
+    }
+   },
+   {
+    "normal": [
+     0,
+     3
+    ],
+    "distance": "5/32",
+    "numH": 99,
+    "numUseful": 25,
+    "signatures": {
+     "near": [
+      "found",
+      [
+       0,
+       0,
+       0,
+       0,
+       1
+      ]
+     ],
+     "peak": [
+      "found",
+      [
+       0,
+       0,
+       1
+      ]
+     ],
+     "gain": [
+      "found",
+      [
+       0,
+       1
+      ]
+     ],
+     "spread": [
+      "found",
+      [
+       1
+      ]
+     ]
+    }
+   },
+   {
+    "normal": [
+     1,
+     -3
+    ],
+    "distance": "1/32",
+    "numH": 54,
+    "numUseful": 1,
+    "signatures": {
+     "near": [
+      "found",
+      [
+       1
+      ]
+     ],
+     "peak": [
+      "found",
+      [
+       1
+      ]
+     ],
+     "gain": [
+      "budget",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ],
+     "spread": [
+      "found",
+      [
+       0,
+       1
+      ]
+     ]
+    }
+   },
+   {
+    "normal": [
+     1,
+     -3
+    ],
+    "distance": "3/32",
+    "numH": 47,
+    "numUseful": 0,
+    "signatures": {
+     "near": [
+      "none_both",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ],
+     "peak": [
+      "none_both",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ],
+     "gain": [
+      "none_both",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ],
+     "spread": [
+      "none_both",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   {
+    "normal": [
+     1,
+     -3
+    ],
+    "distance": "5/32",
+    "numH": 43,
+    "numUseful": 0,
+    "signatures": {
+     "near": [
+      "none_both",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ],
+     "peak": [
+      "none_both",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ],
+     "gain": [
+      "none_both",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ],
+     "spread": [
+      "none_both",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   {
+    "normal": [
+     1,
+     3
+    ],
+    "distance": "1/32",
+    "numH": 116,
+    "numUseful": 27,
+    "signatures": {
+     "near": [
+      "found",
+      [
+       0,
+       1
+      ]
+     ],
+     "peak": [
+      "found",
+      [
+       0,
+       1
+      ]
+     ],
+     "gain": [
+      "found",
+      [
+       0,
+       1
+      ]
+     ],
+     "spread": [
+      "found",
+      [
+       1
+      ]
+     ]
+    }
+   },
+   {
+    "normal": [
+     1,
+     3
+    ],
+    "distance": "3/32",
+    "numH": 105,
+    "numUseful": 23,
+    "signatures": {
+     "near": [
+      "found",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       1
+      ]
+     ],
+     "peak": [
+      "found",
+      [
+       0,
+       0,
+       1
+      ]
+     ],
+     "gain": [
+      "found",
+      [
+       0,
+       0,
+       1
+      ]
+     ],
+     "spread": [
+      "found",
+      [
+       1
+      ]
+     ]
+    }
+   },
+   {
+    "normal": [
+     1,
+     3
+    ],
+    "distance": "5/32",
+    "numH": 99,
+    "numUseful": 21,
+    "signatures": {
+     "near": [
+      "budget",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ],
+     "peak": [
+      "found",
+      [
+       0,
+       0,
+       1
+      ]
+     ],
+     "gain": [
+      "found",
+      [
+       0,
+       0,
+       0,
+       1
+      ]
+     ],
+     "spread": [
+      "found",
+      [
+       1
+      ]
+     ]
+    }
+   },
+   {
+    "normal": [
+     2,
+     -3
+    ],
+    "distance": "1/32",
+    "numH": 61,
+    "numUseful": 1,
+    "signatures": {
+     "near": [
+      "found",
+      [
+       1
+      ]
+     ],
+     "peak": [
+      "found",
+      [
+       1
+      ]
+     ],
+     "gain": [
+      "budget",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ],
+     "spread": [
+      "found",
+      [
+       0,
+       1
+      ]
+     ]
+    }
+   },
+   {
+    "normal": [
+     2,
+     -3
+    ],
+    "distance": "3/32",
+    "numH": 54,
+    "numUseful": 0,
+    "signatures": {
+     "near": [
+      "none_both",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ],
+     "peak": [
+      "none_both",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ],
+     "gain": [
+      "none_both",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ],
+     "spread": [
+      "none_both",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   {
+    "normal": [
+     2,
+     -3
+    ],
+    "distance": "5/32",
+    "numH": 49,
+    "numUseful": 0,
+    "signatures": {
+     "near": [
+      "none_both",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ],
+     "peak": [
+      "none_both",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ],
+     "gain": [
+      "none_both",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ],
+     "spread": [
+      "none_both",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   {
+    "normal": [
+     2,
+     3
+    ],
+    "distance": "1/32",
+    "numH": 115,
+    "numUseful": 23,
+    "signatures": {
+     "near": [
+      "found",
+      [
+       0,
+       1
+      ]
+     ],
+     "peak": [
+      "found",
+      [
+       0,
+       1
+      ]
+     ],
+     "gain": [
+      "found",
+      [
+       0,
+       0,
+       0,
+       1
+      ]
+     ],
+     "spread": [
+      "found",
+      [
+       1
+      ]
+     ]
+    }
+   },
+   {
+    "normal": [
+     2,
+     3
+    ],
+    "distance": "3/32",
+    "numH": 108,
+    "numUseful": 20,
+    "signatures": {
+     "near": [
+      "budget",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ],
+     "peak": [
+      "found",
+      [
+       0,
+       0,
+       1
+      ]
+     ],
+     "gain": [
+      "found",
+      [
+       0,
+       0,
+       0,
+       0,
+       1
+      ]
+     ],
+     "spread": [
+      "found",
+      [
+       1
+      ]
+     ]
+    }
+   },
+   {
+    "normal": [
+     2,
+     3
+    ],
+    "distance": "5/32",
+    "numH": 104,
+    "numUseful": 20,
+    "signatures": {
+     "near": [
+      "budget",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ],
+     "peak": [
+      "found",
+      [
+       0,
+       0,
+       1
+      ]
+     ],
+     "gain": [
+      "found",
+      [
+       0,
+       0,
+       0,
+       0,
+       1
+      ]
+     ],
+     "spread": [
+      "found",
+      [
+       1
+      ]
+     ]
+    }
+   },
+   {
+    "normal": [
+     3,
+     -3
+    ],
+    "distance": "1/32",
+    "numH": 65,
+    "numUseful": 1,
+    "signatures": {
+     "near": [
+      "found",
+      [
+       1
+      ]
+     ],
+     "peak": [
+      "found",
+      [
+       1
+      ]
+     ],
+     "gain": [
+      "budget",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ],
+     "spread": [
+      "found",
+      [
+       0,
+       1
+      ]
+     ]
+    }
+   },
+   {
+    "normal": [
+     3,
+     -3
+    ],
+    "distance": "3/32",
+    "numH": 62,
+    "numUseful": 0,
+    "signatures": {
+     "near": [
+      "none_both",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ],
+     "peak": [
+      "none_both",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ],
+     "gain": [
+      "none_both",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ],
+     "spread": [
+      "none_both",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   {
+    "normal": [
+     3,
+     -3
+    ],
+    "distance": "5/32",
+    "numH": 57,
+    "numUseful": 0,
+    "signatures": {
+     "near": [
+      "none_both",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ],
+     "peak": [
+      "none_both",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ],
+     "gain": [
+      "none_both",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ],
+     "spread": [
+      "none_both",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   {
+    "normal": [
+     3,
+     -2
+    ],
+    "distance": "1/32",
+    "numH": 64,
+    "numUseful": 0,
+    "signatures": {
+     "near": [
+      "none_both",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ],
+     "peak": [
+      "none_both",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ],
+     "gain": [
+      "none_both",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ],
+     "spread": [
+      "none_both",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   {
+    "normal": [
+     3,
+     -2
+    ],
+    "distance": "3/32",
+    "numH": 61,
+    "numUseful": 0,
+    "signatures": {
+     "near": [
+      "none_both",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ],
+     "peak": [
+      "none_both",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ],
+     "gain": [
+      "none_both",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ],
+     "spread": [
+      "none_both",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   {
+    "normal": [
+     3,
+     -2
+    ],
+    "distance": "5/32",
+    "numH": 57,
+    "numUseful": 0,
+    "signatures": {
+     "near": [
+      "none_both",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ],
+     "peak": [
+      "none_both",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ],
+     "gain": [
+      "none_both",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ],
+     "spread": [
+      "none_both",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   {
+    "normal": [
+     3,
+     -1
+    ],
+    "distance": "1/32",
+    "numH": 73,
+    "numUseful": 0,
+    "signatures": {
+     "near": [
+      "none_both",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ],
+     "peak": [
+      "none_both",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ],
+     "gain": [
+      "none_both",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ],
+     "spread": [
+      "none_both",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   {
+    "normal": [
+     3,
+     -1
+    ],
+    "distance": "3/32",
+    "numH": 66,
+    "numUseful": 0,
+    "signatures": {
+     "near": [
+      "none_both",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ],
+     "peak": [
+      "none_both",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ],
+     "gain": [
+      "none_both",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ],
+     "spread": [
+      "none_both",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   {
+    "normal": [
+     3,
+     -1
+    ],
+    "distance": "5/32",
+    "numH": 60,
+    "numUseful": 0,
+    "signatures": {
+     "near": [
+      "none_both",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ],
+     "peak": [
+      "none_both",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ],
+     "gain": [
+      "none_both",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ],
+     "spread": [
+      "none_both",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   {
+    "normal": [
+     3,
+     0
+    ],
+    "distance": "1/32",
+    "numH": 88,
+    "numUseful": 0,
+    "signatures": {
+     "near": [
+      "none_both",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ],
+     "peak": [
+      "none_both",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ],
+     "gain": [
+      "none_both",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ],
+     "spread": [
+      "none_both",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   {
+    "normal": [
+     3,
+     0
+    ],
+    "distance": "3/32",
+    "numH": 82,
+    "numUseful": 0,
+    "signatures": {
+     "near": [
+      "none_both",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ],
+     "peak": [
+      "none_both",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ],
+     "gain": [
+      "none_both",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ],
+     "spread": [
+      "none_both",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   {
+    "normal": [
+     3,
+     0
+    ],
+    "distance": "5/32",
+    "numH": 76,
+    "numUseful": 0,
+    "signatures": {
+     "near": [
+      "none_both",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ],
+     "peak": [
+      "none_both",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ],
+     "gain": [
+      "none_both",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ],
+     "spread": [
+      "none_both",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   {
+    "normal": [
+     3,
+     1
+    ],
+    "distance": "1/32",
+    "numH": 99,
+    "numUseful": 5,
+    "signatures": {
+     "near": [
+      "budget",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ],
+     "peak": [
+      "found",
+      [
+       0,
+       0,
+       1
+      ]
+     ],
+     "gain": [
+      "budget",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ],
+     "spread": [
+      "found",
+      [
+       0,
+       0,
+       0,
+       1
+      ]
+     ]
+    }
+   },
+   {
+    "normal": [
+     3,
+     1
+    ],
+    "distance": "3/32",
+    "numH": 92,
+    "numUseful": 3,
+    "signatures": {
+     "near": [
+      "budget",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ],
+     "peak": [
+      "found",
+      [
+       0,
+       0,
+       1
+      ]
+     ],
+     "gain": [
+      "budget",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ],
+     "spread": [
+      "found",
+      [
+       0,
+       0,
+       0,
+       1
+      ]
+     ]
+    }
+   },
+   {
+    "normal": [
+     3,
+     1
+    ],
+    "distance": "5/32",
+    "numH": 86,
+    "numUseful": 3,
+    "signatures": {
+     "near": [
+      "budget",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ],
+     "peak": [
+      "found",
+      [
+       0,
+       0,
+       1
+      ]
+     ],
+     "gain": [
+      "budget",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ],
+     "spread": [
+      "found",
+      [
+       0,
+       0,
+       0,
+       1
+      ]
+     ]
+    }
+   },
+   {
+    "normal": [
+     3,
+     2
+    ],
+    "distance": "1/32",
+    "numH": 112,
+    "numUseful": 18,
+    "signatures": {
+     "near": [
+      "budget",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ],
+     "peak": [
+      "found",
+      [
+       0,
+       0,
+       1
+      ]
+     ],
+     "gain": [
+      "found",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       1
+      ]
+     ],
+     "spread": [
+      "found",
+      [
+       1
+      ]
+     ]
+    }
+   },
+   {
+    "normal": [
+     3,
+     2
+    ],
+    "distance": "3/32",
+    "numH": 106,
+    "numUseful": 15,
+    "signatures": {
+     "near": [
+      "budget",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ],
+     "peak": [
+      "found",
+      [
+       0,
+       0,
+       1
+      ]
+     ],
+     "gain": [
+      "budget",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ],
+     "spread": [
+      "found",
+      [
+       1
+      ]
+     ]
+    }
+   },
+   {
+    "normal": [
+     3,
+     2
+    ],
+    "distance": "5/32",
+    "numH": 100,
+    "numUseful": 12,
+    "signatures": {
+     "near": [
+      "budget",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ],
+     "peak": [
+      "found",
+      [
+       0,
+       0,
+       1
+      ]
+     ],
+     "gain": [
+      "budget",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ],
+     "spread": [
+      "found",
+      [
+       1
+      ]
+     ]
+    }
+   },
+   {
+    "normal": [
+     3,
+     3
+    ],
+    "distance": "1/32",
+    "numH": 115,
+    "numUseful": 21,
+    "signatures": {
+     "near": [
+      "found",
+      [
+       0,
+       1
+      ]
+     ],
+     "peak": [
+      "found",
+      [
+       0,
+       1
+      ]
+     ],
+     "gain": [
+      "found",
+      [
+       0,
+       0,
+       0,
+       0,
+       1
+      ]
+     ],
+     "spread": [
+      "found",
+      [
+       1
+      ]
+     ]
+    }
+   },
+   {
+    "normal": [
+     3,
+     3
+    ],
+    "distance": "3/32",
+    "numH": 112,
+    "numUseful": 20,
+    "signatures": {
+     "near": [
+      "budget",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ],
+     "peak": [
+      "found",
+      [
+       0,
+       0,
+       1
+      ]
+     ],
+     "gain": [
+      "found",
+      [
+       0,
+       0,
+       0,
+       0,
+       1
+      ]
+     ],
+     "spread": [
+      "found",
+      [
+       1
+      ]
+     ]
+    }
+   },
+   {
+    "normal": [
+     3,
+     3
+    ],
+    "distance": "5/32",
+    "numH": 108,
+    "numUseful": 19,
+    "signatures": {
+     "near": [
+      "budget",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ],
+     "peak": [
+      "found",
+      [
+       0,
+       0,
+       1
+      ]
+     ],
+     "gain": [
+      "found",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       1
+      ]
+     ],
+     "spread": [
+      "found",
+      [
+       1
+      ]
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "rho": 1000,
+  "candidate_size": 30,
+  "outcomes": [
+   [
+    "gain",
+    "budget",
+    8
+   ],
+   [
+    "gain",
+    "calls",
+    336
+   ],
+   [
+    "gain",
+    "found",
+    40
+   ],
+   [
+    "gain",
+    "none_both",
+    24
+   ],
+   [
+    "near",
+    "budget",
+    12
+   ],
+   [
+    "near",
+    "calls",
+    409
+   ],
+   [
+    "near",
+    "found",
+    36
+   ],
+   [
+    "near",
+    "none_both",
+    24
+   ],
+   [
+    "peak",
+    "budget",
+    6
+   ],
+   [
+    "peak",
+    "calls",
+    375
+   ],
+   [
+    "peak",
+    "found",
+    42
+   ],
+   [
+    "peak",
+    "none_both",
+    24
+   ],
+   [
+    "spread",
+    "calls",
+    264
+   ],
+   [
+    "spread",
+    "found",
+    48
+   ],
+   [
+    "spread",
+    "none_both",
+    24
+   ]
+  ],
+  "cases": [
+   {
+    "normal": [
+     -3,
+     -3
+    ],
+    "distance": "1/32",
+    "numH": 48,
+    "numUseful": 3,
+    "signatures": {
+     "near": [
+      "found",
+      [
+       0,
+       0,
+       0,
+       1
+      ]
+     ],
+     "peak": [
+      "budget",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ],
+     "gain": [
+      "found",
+      [
+       1
+      ]
+     ],
+     "spread": [
+      "found",
+      [
+       0,
+       1
+      ]
+     ]
+    }
+   },
+   {
+    "normal": [
+     -3,
+     -3
+    ],
+    "distance": "3/32",
+    "numH": 44,
+    "numUseful": 1,
+    "signatures": {
+     "near": [
+      "found",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       1
+      ]
+     ],
+     "peak": [
+      "budget",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ],
+     "gain": [
+      "found",
+      [
+       1
+      ]
+     ],
+     "spread": [
+      "found",
+      [
+       0,
+       1
+      ]
+     ]
+    }
+   },
+   {
+    "normal": [
+     -3,
+     -3
+    ],
+    "distance": "5/32",
+    "numH": 42,
+    "numUseful": 0,
+    "signatures": {
+     "near": [
+      "none_both",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ],
+     "peak": [
+      "none_both",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ],
+     "gain": [
+      "none_both",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ],
+     "spread": [
+      "none_both",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   {
+    "normal": [
+     -3,
+     -2
+    ],
+    "distance": "1/32",
+    "numH": 54,
+    "numUseful": 8,
+    "signatures": {
+     "near": [
+      "found",
+      [
+       0,
+       0,
+       1
+      ]
+     ],
+     "peak": [
+      "found",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       1
+      ]
+     ],
+     "gain": [
+      "found",
+      [
+       1
+      ]
+     ],
+     "spread": [
+      "found",
+      [
+       0,
+       1
+      ]
+     ]
+    }
+   },
+   {
+    "normal": [
+     -3,
+     -2
+    ],
+    "distance": "3/32",
+    "numH": 47,
+    "numUseful": 4,
+    "signatures": {
+     "near": [
+      "found",
+      [
+       0,
+       0,
+       0,
+       1
+      ]
+     ],
+     "peak": [
+      "budget",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ],
+     "gain": [
+      "found",
+      [
+       1
+      ]
+     ],
+     "spread": [
+      "found",
+      [
+       0,
+       1
+      ]
+     ]
+    }
+   },
+   {
+    "normal": [
+     -3,
+     -2
+    ],
+    "distance": "5/32",
+    "numH": 43,
+    "numUseful": 1,
+    "signatures": {
+     "near": [
+      "found",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       1
+      ]
+     ],
+     "peak": [
+      "budget",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ],
+     "gain": [
+      "found",
+      [
+       1
+      ]
+     ],
+     "spread": [
+      "found",
+      [
+       0,
+       1
+      ]
+     ]
+    }
+   },
+   {
+    "normal": [
+     -3,
+     -1
+    ],
+    "distance": "1/32",
+    "numH": 64,
+    "numUseful": 16,
+    "signatures": {
+     "near": [
+      "found",
+      [
+       0,
+       0,
+       1
+      ]
+     ],
+     "peak": [
+      "found",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       1
+      ]
+     ],
+     "gain": [
+      "found",
+      [
+       1
+      ]
+     ],
+     "spread": [
+      "found",
+      [
+       0,
+       1
+      ]
+     ]
+    }
+   },
+   {
+    "normal": [
+     -3,
+     -1
+    ],
+    "distance": "3/32",
+    "numH": 55,
+    "numUseful": 11,
+    "signatures": {
+     "near": [
+      "found",
+      [
+       0,
+       0,
+       1
+      ]
+     ],
+     "peak": [
+      "found",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       1
+      ]
+     ],
+     "gain": [
+      "found",
+      [
+       1
+      ]
+     ],
+     "spread": [
+      "found",
+      [
+       0,
+       1
+      ]
+     ]
+    }
+   },
+   {
+    "normal": [
+     -3,
+     -1
+    ],
+    "distance": "5/32",
+    "numH": 48,
+    "numUseful": 6,
+    "signatures": {
+     "near": [
+      "found",
+      [
+       0,
+       0,
+       0,
+       1
+      ]
+     ],
+     "peak": [
+      "budget",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ],
+     "gain": [
+      "found",
+      [
+       1
+      ]
+     ],
+     "spread": [
+      "found",
+      [
+       0,
+       1
+      ]
+     ]
+    }
+   },
+   {
+    "normal": [
+     -3,
+     0
+    ],
+    "distance": "1/32",
+    "numH": 81,
+    "numUseful": 25,
+    "signatures": {
+     "near": [
+      "found",
+      [
+       0,
+       0,
+       1
+      ]
+     ],
+     "peak": [
+      "found",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       1
+      ]
+     ],
+     "gain": [
+      "found",
+      [
+       1
+      ]
+     ],
+     "spread": [
+      "found",
+      [
+       1
+      ]
+     ]
+    }
+   },
+   {
+    "normal": [
+     -3,
+     0
+    ],
+    "distance": "3/32",
+    "numH": 75,
+    "numUseful": 25,
+    "signatures": {
+     "near": [
+      "found",
+      [
+       0,
+       0,
+       1
+      ]
+     ],
+     "peak": [
+      "found",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       1
+      ]
+     ],
+     "gain": [
+      "found",
+      [
+       1
+      ]
+     ],
+     "spread": [
+      "found",
+      [
+       1
+      ]
+     ]
+    }
+   },
+   {
+    "normal": [
+     -3,
+     0
+    ],
+    "distance": "5/32",
+    "numH": 67,
+    "numUseful": 25,
+    "signatures": {
+     "near": [
+      "found",
+      [
+       0,
+       0,
+       1
+      ]
+     ],
+     "peak": [
+      "found",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       1
+      ]
+     ],
+     "gain": [
+      "found",
+      [
+       1
+      ]
+     ],
+     "spread": [
+      "found",
+      [
+       1
+      ]
+     ]
+    }
+   },
+   {
+    "normal": [
+     -3,
+     1
+    ],
+    "distance": "1/32",
+    "numH": 91,
+    "numUseful": 28,
+    "signatures": {
+     "near": [
+      "found",
+      [
+       0,
+       0,
+       1
+      ]
+     ],
+     "peak": [
+      "found",
+      [
+       0,
+       0,
+       1
+      ]
+     ],
+     "gain": [
+      "found",
+      [
+       1
+      ]
+     ],
+     "spread": [
+      "found",
+      [
+       1
+      ]
+     ]
+    }
+   },
+   {
+    "normal": [
+     -3,
+     1
+    ],
+    "distance": "3/32",
+    "numH": 85,
+    "numUseful": 28,
+    "signatures": {
+     "near": [
+      "found",
+      [
+       0,
+       0,
+       1
+      ]
+     ],
+     "peak": [
+      "found",
+      [
+       0,
+       0,
+       1
+      ]
+     ],
+     "gain": [
+      "found",
+      [
+       1
+      ]
+     ],
+     "spread": [
+      "found",
+      [
+       1
+      ]
+     ]
+    }
+   },
+   {
+    "normal": [
+     -3,
+     1
+    ],
+    "distance": "5/32",
+    "numH": 79,
+    "numUseful": 28,
+    "signatures": {
+     "near": [
+      "found",
+      [
+       0,
+       0,
+       1
+      ]
+     ],
+     "peak": [
+      "found",
+      [
+       0,
+       0,
+       1
+      ]
+     ],
+     "gain": [
+      "found",
+      [
+       1
+      ]
+     ],
+     "spread": [
+      "found",
+      [
+       1
+      ]
+     ]
+    }
+   },
+   {
+    "normal": [
+     -3,
+     2
+    ],
+    "distance": "1/32",
+    "numH": 102,
+    "numUseful": 28,
+    "signatures": {
+     "near": [
+      "found",
+      [
+       0,
+       0,
+       1
+      ]
+     ],
+     "peak": [
+      "found",
+      [
+       0,
+       0,
+       1
+      ]
+     ],
+     "gain": [
+      "found",
+      [
+       1
+      ]
+     ],
+     "spread": [
+      "found",
+      [
+       1
+      ]
+     ]
+    }
+   },
+   {
+    "normal": [
+     -3,
+     2
+    ],
+    "distance": "3/32",
+    "numH": 96,
+    "numUseful": 28,
+    "signatures": {
+     "near": [
+      "found",
+      [
+       0,
+       0,
+       1
+      ]
+     ],
+     "peak": [
+      "found",
+      [
+       0,
+       0,
+       1
+      ]
+     ],
+     "gain": [
+      "found",
+      [
+       1
+      ]
+     ],
+     "spread": [
+      "found",
+      [
+       1
+      ]
+     ]
+    }
+   },
+   {
+    "normal": [
+     -3,
+     2
+    ],
+    "distance": "5/32",
+    "numH": 91,
+    "numUseful": 28,
+    "signatures": {
+     "near": [
+      "found",
+      [
+       0,
+       0,
+       1
+      ]
+     ],
+     "peak": [
+      "found",
+      [
+       0,
+       0,
+       1
+      ]
+     ],
+     "gain": [
+      "found",
+      [
+       1
+      ]
+     ],
+     "spread": [
+      "found",
+      [
+       1
+      ]
+     ]
+    }
+   },
+   {
+    "normal": [
+     -3,
+     3
+    ],
+    "distance": "1/32",
+    "numH": 104,
+    "numUseful": 28,
+    "signatures": {
+     "near": [
+      "found",
+      [
+       0,
+       0,
+       1
+      ]
+     ],
+     "peak": [
+      "found",
+      [
+       0,
+       0,
+       1
+      ]
+     ],
+     "gain": [
+      "found",
+      [
+       1
+      ]
+     ],
+     "spread": [
+      "found",
+      [
+       1
+      ]
+     ]
+    }
+   },
+   {
+    "normal": [
+     -3,
+     3
+    ],
+    "distance": "3/32",
+    "numH": 101,
+    "numUseful": 28,
+    "signatures": {
+     "near": [
+      "found",
+      [
+       0,
+       0,
+       1
+      ]
+     ],
+     "peak": [
+      "found",
+      [
+       0,
+       0,
+       1
+      ]
+     ],
+     "gain": [
+      "found",
+      [
+       1
+      ]
+     ],
+     "spread": [
+      "found",
+      [
+       1
+      ]
+     ]
+    }
+   },
+   {
+    "normal": [
+     -3,
+     3
+    ],
+    "distance": "5/32",
+    "numH": 99,
+    "numUseful": 28,
+    "signatures": {
+     "near": [
+      "found",
+      [
+       0,
+       0,
+       1
+      ]
+     ],
+     "peak": [
+      "found",
+      [
+       0,
+       0,
+       1
+      ]
+     ],
+     "gain": [
+      "found",
+      [
+       1
+      ]
+     ],
+     "spread": [
+      "found",
+      [
+       1
+      ]
+     ]
+    }
+   },
+   {
+    "normal": [
+     -2,
+     -3
+    ],
+    "distance": "1/32",
+    "numH": 46,
+    "numUseful": 1,
+    "signatures": {
+     "near": [
+      "found",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       1
+      ]
+     ],
+     "peak": [
+      "budget",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ],
+     "gain": [
+      "found",
+      [
+       1
+      ]
+     ],
+     "spread": [
+      "found",
+      [
+       0,
+       1
+      ]
+     ]
+    }
+   },
+   {
+    "normal": [
+     -2,
+     -3
+    ],
+    "distance": "3/32",
+    "numH": 43,
+    "numUseful": 0,
+    "signatures": {
+     "near": [
+      "none_both",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ],
+     "peak": [
+      "none_both",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ],
+     "gain": [
+      "none_both",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ],
+     "spread": [
+      "none_both",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   {
+    "normal": [
+     -2,
+     -3
+    ],
+    "distance": "5/32",
+    "numH": 42,
+    "numUseful": 0,
+    "signatures": {
+     "near": [
+      "none_both",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ],
+     "peak": [
+      "none_both",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ],
+     "gain": [
+      "none_both",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ],
+     "spread": [
+      "none_both",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   {
+    "normal": [
+     -2,
+     3
+    ],
+    "distance": "1/32",
+    "numH": 104,
+    "numUseful": 28,
+    "signatures": {
+     "near": [
+      "found",
+      [
+       0,
+       0,
+       1
+      ]
+     ],
+     "peak": [
+      "found",
+      [
+       0,
+       0,
+       1
+      ]
+     ],
+     "gain": [
+      "found",
+      [
+       1
+      ]
+     ],
+     "spread": [
+      "found",
+      [
+       1
+      ]
+     ]
+    }
+   },
+   {
+    "normal": [
+     -2,
+     3
+    ],
+    "distance": "3/32",
+    "numH": 102,
+    "numUseful": 28,
+    "signatures": {
+     "near": [
+      "found",
+      [
+       0,
+       0,
+       1
+      ]
+     ],
+     "peak": [
+      "found",
+      [
+       0,
+       0,
+       1
+      ]
+     ],
+     "gain": [
+      "found",
+      [
+       1
+      ]
+     ],
+     "spread": [
+      "found",
+      [
+       1
+      ]
+     ]
+    }
+   },
+   {
+    "normal": [
+     -2,
+     3
+    ],
+    "distance": "5/32",
+    "numH": 101,
+    "numUseful": 28,
+    "signatures": {
+     "near": [
+      "found",
+      [
+       0,
+       0,
+       1
+      ]
+     ],
+     "peak": [
+      "found",
+      [
+       0,
+       0,
+       1
+      ]
+     ],
+     "gain": [
+      "found",
+      [
+       1
+      ]
+     ],
+     "spread": [
+      "found",
+      [
+       1
+      ]
+     ]
+    }
+   },
+   {
+    "normal": [
+     -1,
+     -3
+    ],
+    "distance": "1/32",
+    "numH": 45,
+    "numUseful": 1,
+    "signatures": {
+     "near": [
+      "found",
+      [
+       1
+      ]
+     ],
+     "peak": [
+      "found",
+      [
+       1
+      ]
+     ],
+     "gain": [
+      "budget",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ],
+     "spread": [
+      "found",
+      [
+       0,
+       0,
+       1
+      ]
+     ]
+    }
+   },
+   {
+    "normal": [
+     -1,
+     -3
+    ],
+    "distance": "3/32",
+    "numH": 42,
+    "numUseful": 0,
+    "signatures": {
+     "near": [
+      "none_both",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ],
+     "peak": [
+      "none_both",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ],
+     "gain": [
+      "none_both",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ],
+     "spread": [
+      "none_both",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   {
+    "normal": [
+     -1,
+     -3
+    ],
+    "distance": "5/32",
+    "numH": 42,
+    "numUseful": 0,
+    "signatures": {
+     "near": [
+      "none_both",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ],
+     "peak": [
+      "none_both",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ],
+     "gain": [
+      "none_both",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ],
+     "spread": [
+      "none_both",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   {
+    "normal": [
+     -1,
+     3
+    ],
+    "distance": "1/32",
+    "numH": 106,
+    "numUseful": 29,
+    "signatures": {
+     "near": [
+      "found",
+      [
+       0,
+       1
+      ]
+     ],
+     "peak": [
+      "found",
+      [
+       0,
+       1
+      ]
+     ],
+     "gain": [
+      "found",
+      [
+       1
+      ]
+     ],
+     "spread": [
+      "found",
+      [
+       1
+      ]
+     ]
+    }
+   },
+   {
+    "normal": [
+     -1,
+     3
+    ],
+    "distance": "3/32",
+    "numH": 102,
+    "numUseful": 28,
+    "signatures": {
+     "near": [
+      "found",
+      [
+       0,
+       0,
+       1
+      ]
+     ],
+     "peak": [
+      "found",
+      [
+       0,
+       0,
+       1
+      ]
+     ],
+     "gain": [
+      "found",
+      [
+       1
+      ]
+     ],
+     "spread": [
+      "found",
+      [
+       1
+      ]
+     ]
+    }
+   },
+   {
+    "normal": [
+     -1,
+     3
+    ],
+    "distance": "5/32",
+    "numH": 100,
+    "numUseful": 28,
+    "signatures": {
+     "near": [
+      "found",
+      [
+       0,
+       0,
+       1
+      ]
+     ],
+     "peak": [
+      "found",
+      [
+       0,
+       0,
+       1
+      ]
+     ],
+     "gain": [
+      "found",
+      [
+       1
+      ]
+     ],
+     "spread": [
+      "found",
+      [
+       1
+      ]
+     ]
+    }
+   },
+   {
+    "normal": [
+     0,
+     -3
+    ],
+    "distance": "1/32",
+    "numH": 51,
+    "numUseful": 1,
+    "signatures": {
+     "near": [
+      "found",
+      [
+       1
+      ]
+     ],
+     "peak": [
+      "found",
+      [
+       1
+      ]
+     ],
+     "gain": [
+      "budget",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ],
+     "spread": [
+      "found",
+      [
+       0,
+       0,
+       1
+      ]
+     ]
+    }
+   },
+   {
+    "normal": [
+     0,
+     -3
+    ],
+    "distance": "3/32",
+    "numH": 42,
+    "numUseful": 0,
+    "signatures": {
+     "near": [
+      "none_both",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ],
+     "peak": [
+      "none_both",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ],
+     "gain": [
+      "none_both",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ],
+     "spread": [
+      "none_both",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   {
+    "normal": [
+     0,
+     -3
+    ],
+    "distance": "5/32",
+    "numH": 42,
+    "numUseful": 0,
+    "signatures": {
+     "near": [
+      "none_both",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ],
+     "peak": [
+      "none_both",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ],
+     "gain": [
+      "none_both",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ],
+     "spread": [
+      "none_both",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   {
+    "normal": [
+     0,
+     3
+    ],
+    "distance": "1/32",
+    "numH": 115,
+    "numUseful": 29,
+    "signatures": {
+     "near": [
+      "found",
+      [
+       0,
+       1
+      ]
+     ],
+     "peak": [
+      "found",
+      [
+       0,
+       1
+      ]
+     ],
+     "gain": [
+      "found",
+      [
+       1
+      ]
+     ],
+     "spread": [
+      "found",
+      [
+       1
+      ]
+     ]
+    }
+   },
+   {
+    "normal": [
+     0,
+     3
+    ],
+    "distance": "3/32",
+    "numH": 106,
+    "numUseful": 28,
+    "signatures": {
+     "near": [
+      "found",
+      [
+       0,
+       0,
+       1
+      ]
+     ],
+     "peak": [
+      "found",
+      [
+       0,
+       0,
+       1
+      ]
+     ],
+     "gain": [
+      "found",
+      [
+       1
+      ]
+     ],
+     "spread": [
+      "found",
+      [
+       1
+      ]
+     ]
+    }
+   },
+   {
+    "normal": [
+     0,
+     3
+    ],
+    "distance": "5/32",
+    "numH": 99,
+    "numUseful": 25,
+    "signatures": {
+     "near": [
+      "found",
+      [
+       0,
+       0,
+       0,
+       0,
+       1
+      ]
+     ],
+     "peak": [
+      "found",
+      [
+       0,
+       0,
+       1
+      ]
+     ],
+     "gain": [
+      "found",
+      [
+       0,
+       1
+      ]
+     ],
+     "spread": [
+      "found",
+      [
+       1
+      ]
+     ]
+    }
+   },
+   {
+    "normal": [
+     1,
+     -3
+    ],
+    "distance": "1/32",
+    "numH": 54,
+    "numUseful": 1,
+    "signatures": {
+     "near": [
+      "found",
+      [
+       1
+      ]
+     ],
+     "peak": [
+      "found",
+      [
+       1
+      ]
+     ],
+     "gain": [
+      "budget",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ],
+     "spread": [
+      "found",
+      [
+       0,
+       0,
+       1
+      ]
+     ]
+    }
+   },
+   {
+    "normal": [
+     1,
+     -3
+    ],
+    "distance": "3/32",
+    "numH": 47,
+    "numUseful": 0,
+    "signatures": {
+     "near": [
+      "none_both",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ],
+     "peak": [
+      "none_both",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ],
+     "gain": [
+      "none_both",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ],
+     "spread": [
+      "none_both",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   {
+    "normal": [
+     1,
+     -3
+    ],
+    "distance": "5/32",
+    "numH": 43,
+    "numUseful": 0,
+    "signatures": {
+     "near": [
+      "none_both",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ],
+     "peak": [
+      "none_both",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ],
+     "gain": [
+      "none_both",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ],
+     "spread": [
+      "none_both",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   {
+    "normal": [
+     1,
+     3
+    ],
+    "distance": "1/32",
+    "numH": 116,
+    "numUseful": 27,
+    "signatures": {
+     "near": [
+      "found",
+      [
+       0,
+       1
+      ]
+     ],
+     "peak": [
+      "found",
+      [
+       0,
+       1
+      ]
+     ],
+     "gain": [
+      "found",
+      [
+       0,
+       1
+      ]
+     ],
+     "spread": [
+      "found",
+      [
+       1
+      ]
+     ]
+    }
+   },
+   {
+    "normal": [
+     1,
+     3
+    ],
+    "distance": "3/32",
+    "numH": 105,
+    "numUseful": 23,
+    "signatures": {
+     "near": [
+      "found",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       1
+      ]
+     ],
+     "peak": [
+      "found",
+      [
+       0,
+       0,
+       1
+      ]
+     ],
+     "gain": [
+      "found",
+      [
+       0,
+       0,
+       1
+      ]
+     ],
+     "spread": [
+      "found",
+      [
+       1
+      ]
+     ]
+    }
+   },
+   {
+    "normal": [
+     1,
+     3
+    ],
+    "distance": "5/32",
+    "numH": 99,
+    "numUseful": 21,
+    "signatures": {
+     "near": [
+      "budget",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ],
+     "peak": [
+      "found",
+      [
+       0,
+       0,
+       1
+      ]
+     ],
+     "gain": [
+      "found",
+      [
+       0,
+       0,
+       0,
+       1
+      ]
+     ],
+     "spread": [
+      "found",
+      [
+       1
+      ]
+     ]
+    }
+   },
+   {
+    "normal": [
+     2,
+     -3
+    ],
+    "distance": "1/32",
+    "numH": 58,
+    "numUseful": 0,
+    "signatures": {
+     "near": [
+      "none_both",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ],
+     "peak": [
+      "none_both",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ],
+     "gain": [
+      "none_both",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ],
+     "spread": [
+      "none_both",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   {
+    "normal": [
+     2,
+     -3
+    ],
+    "distance": "3/32",
+    "numH": 52,
+    "numUseful": 0,
+    "signatures": {
+     "near": [
+      "none_both",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ],
+     "peak": [
+      "none_both",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ],
+     "gain": [
+      "none_both",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ],
+     "spread": [
+      "none_both",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   {
+    "normal": [
+     2,
+     -3
+    ],
+    "distance": "5/32",
+    "numH": 47,
+    "numUseful": 0,
+    "signatures": {
+     "near": [
+      "none_both",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ],
+     "peak": [
+      "none_both",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ],
+     "gain": [
+      "none_both",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ],
+     "spread": [
+      "none_both",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   {
+    "normal": [
+     2,
+     3
+    ],
+    "distance": "1/32",
+    "numH": 113,
+    "numUseful": 22,
+    "signatures": {
+     "near": [
+      "found",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       1
+      ]
+     ],
+     "peak": [
+      "found",
+      [
+       0,
+       0,
+       1
+      ]
+     ],
+     "gain": [
+      "found",
+      [
+       0,
+       0,
+       0,
+       1
+      ]
+     ],
+     "spread": [
+      "found",
+      [
+       1
+      ]
+     ]
+    }
+   },
+   {
+    "normal": [
+     2,
+     3
+    ],
+    "distance": "3/32",
+    "numH": 107,
+    "numUseful": 20,
+    "signatures": {
+     "near": [
+      "budget",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ],
+     "peak": [
+      "found",
+      [
+       0,
+       0,
+       1
+      ]
+     ],
+     "gain": [
+      "found",
+      [
+       0,
+       0,
+       0,
+       0,
+       1
+      ]
+     ],
+     "spread": [
+      "found",
+      [
+       1
+      ]
+     ]
+    }
+   },
+   {
+    "normal": [
+     2,
+     3
+    ],
+    "distance": "5/32",
+    "numH": 102,
+    "numUseful": 20,
+    "signatures": {
+     "near": [
+      "budget",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ],
+     "peak": [
+      "found",
+      [
+       0,
+       0,
+       1
+      ]
+     ],
+     "gain": [
+      "found",
+      [
+       0,
+       0,
+       0,
+       0,
+       1
+      ]
+     ],
+     "spread": [
+      "found",
+      [
+       1
+      ]
+     ]
+    }
+   },
+   {
+    "normal": [
+     3,
+     -3
+    ],
+    "distance": "1/32",
+    "numH": 62,
+    "numUseful": 0,
+    "signatures": {
+     "near": [
+      "none_both",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ],
+     "peak": [
+      "none_both",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ],
+     "gain": [
+      "none_both",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ],
+     "spread": [
+      "none_both",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   {
+    "normal": [
+     3,
+     -3
+    ],
+    "distance": "3/32",
+    "numH": 57,
+    "numUseful": 0,
+    "signatures": {
+     "near": [
+      "none_both",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ],
+     "peak": [
+      "none_both",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ],
+     "gain": [
+      "none_both",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ],
+     "spread": [
+      "none_both",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   {
+    "normal": [
+     3,
+     -3
+    ],
+    "distance": "5/32",
+    "numH": 52,
+    "numUseful": 0,
+    "signatures": {
+     "near": [
+      "none_both",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ],
+     "peak": [
+      "none_both",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ],
+     "gain": [
+      "none_both",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ],
+     "spread": [
+      "none_both",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   {
+    "normal": [
+     3,
+     -2
+    ],
+    "distance": "1/32",
+    "numH": 63,
+    "numUseful": 0,
+    "signatures": {
+     "near": [
+      "none_both",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ],
+     "peak": [
+      "none_both",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ],
+     "gain": [
+      "none_both",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ],
+     "spread": [
+      "none_both",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   {
+    "normal": [
+     3,
+     -2
+    ],
+    "distance": "3/32",
+    "numH": 60,
+    "numUseful": 0,
+    "signatures": {
+     "near": [
+      "none_both",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ],
+     "peak": [
+      "none_both",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ],
+     "gain": [
+      "none_both",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ],
+     "spread": [
+      "none_both",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   {
+    "normal": [
+     3,
+     -2
+    ],
+    "distance": "5/32",
+    "numH": 56,
+    "numUseful": 0,
+    "signatures": {
+     "near": [
+      "none_both",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ],
+     "peak": [
+      "none_both",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ],
+     "gain": [
+      "none_both",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ],
+     "spread": [
+      "none_both",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   {
+    "normal": [
+     3,
+     -1
+    ],
+    "distance": "1/32",
+    "numH": 73,
+    "numUseful": 0,
+    "signatures": {
+     "near": [
+      "none_both",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ],
+     "peak": [
+      "none_both",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ],
+     "gain": [
+      "none_both",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ],
+     "spread": [
+      "none_both",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   {
+    "normal": [
+     3,
+     -1
+    ],
+    "distance": "3/32",
+    "numH": 66,
+    "numUseful": 0,
+    "signatures": {
+     "near": [
+      "none_both",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ],
+     "peak": [
+      "none_both",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ],
+     "gain": [
+      "none_both",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ],
+     "spread": [
+      "none_both",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   {
+    "normal": [
+     3,
+     -1
+    ],
+    "distance": "5/32",
+    "numH": 60,
+    "numUseful": 0,
+    "signatures": {
+     "near": [
+      "none_both",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ],
+     "peak": [
+      "none_both",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ],
+     "gain": [
+      "none_both",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ],
+     "spread": [
+      "none_both",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   {
+    "normal": [
+     3,
+     0
+    ],
+    "distance": "1/32",
+    "numH": 88,
+    "numUseful": 0,
+    "signatures": {
+     "near": [
+      "none_both",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ],
+     "peak": [
+      "none_both",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ],
+     "gain": [
+      "none_both",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ],
+     "spread": [
+      "none_both",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   {
+    "normal": [
+     3,
+     0
+    ],
+    "distance": "3/32",
+    "numH": 82,
+    "numUseful": 0,
+    "signatures": {
+     "near": [
+      "none_both",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ],
+     "peak": [
+      "none_both",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ],
+     "gain": [
+      "none_both",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ],
+     "spread": [
+      "none_both",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   {
+    "normal": [
+     3,
+     0
+    ],
+    "distance": "5/32",
+    "numH": 76,
+    "numUseful": 0,
+    "signatures": {
+     "near": [
+      "none_both",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ],
+     "peak": [
+      "none_both",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ],
+     "gain": [
+      "none_both",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ],
+     "spread": [
+      "none_both",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   {
+    "normal": [
+     3,
+     1
+    ],
+    "distance": "1/32",
+    "numH": 99,
+    "numUseful": 5,
+    "signatures": {
+     "near": [
+      "budget",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ],
+     "peak": [
+      "found",
+      [
+       0,
+       0,
+       1
+      ]
+     ],
+     "gain": [
+      "budget",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ],
+     "spread": [
+      "found",
+      [
+       0,
+       0,
+       0,
+       1
+      ]
+     ]
+    }
+   },
+   {
+    "normal": [
+     3,
+     1
+    ],
+    "distance": "3/32",
+    "numH": 92,
+    "numUseful": 3,
+    "signatures": {
+     "near": [
+      "budget",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ],
+     "peak": [
+      "found",
+      [
+       0,
+       0,
+       1
+      ]
+     ],
+     "gain": [
+      "budget",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ],
+     "spread": [
+      "found",
+      [
+       0,
+       0,
+       0,
+       1
+      ]
+     ]
+    }
+   },
+   {
+    "normal": [
+     3,
+     1
+    ],
+    "distance": "5/32",
+    "numH": 86,
+    "numUseful": 3,
+    "signatures": {
+     "near": [
+      "budget",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ],
+     "peak": [
+      "found",
+      [
+       0,
+       0,
+       1
+      ]
+     ],
+     "gain": [
+      "budget",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ],
+     "spread": [
+      "found",
+      [
+       0,
+       0,
+       0,
+       1
+      ]
+     ]
+    }
+   },
+   {
+    "normal": [
+     3,
+     2
+    ],
+    "distance": "1/32",
+    "numH": 110,
+    "numUseful": 17,
+    "signatures": {
+     "near": [
+      "budget",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ],
+     "peak": [
+      "found",
+      [
+       0,
+       0,
+       1
+      ]
+     ],
+     "gain": [
+      "found",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       1
+      ]
+     ],
+     "spread": [
+      "found",
+      [
+       1
+      ]
+     ]
+    }
+   },
+   {
+    "normal": [
+     3,
+     2
+    ],
+    "distance": "3/32",
+    "numH": 104,
+    "numUseful": 14,
+    "signatures": {
+     "near": [
+      "budget",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ],
+     "peak": [
+      "found",
+      [
+       0,
+       0,
+       1
+      ]
+     ],
+     "gain": [
+      "budget",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ],
+     "spread": [
+      "found",
+      [
+       1
+      ]
+     ]
+    }
+   },
+   {
+    "normal": [
+     3,
+     2
+    ],
+    "distance": "5/32",
+    "numH": 98,
+    "numUseful": 11,
+    "signatures": {
+     "near": [
+      "budget",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ],
+     "peak": [
+      "found",
+      [
+       0,
+       0,
+       1
+      ]
+     ],
+     "gain": [
+      "budget",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ],
+     "spread": [
+      "found",
+      [
+       1
+      ]
+     ]
+    }
+   },
+   {
+    "normal": [
+     3,
+     3
+    ],
+    "distance": "1/32",
+    "numH": 112,
+    "numUseful": 20,
+    "signatures": {
+     "near": [
+      "budget",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ],
+     "peak": [
+      "found",
+      [
+       0,
+       0,
+       1
+      ]
+     ],
+     "gain": [
+      "found",
+      [
+       0,
+       0,
+       0,
+       0,
+       1
+      ]
+     ],
+     "spread": [
+      "found",
+      [
+       1
+      ]
+     ]
+    }
+   },
+   {
+    "normal": [
+     3,
+     3
+    ],
+    "distance": "3/32",
+    "numH": 108,
+    "numUseful": 19,
+    "signatures": {
+     "near": [
+      "budget",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ],
+     "peak": [
+      "found",
+      [
+       0,
+       0,
+       1
+      ]
+     ],
+     "gain": [
+      "found",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       1
+      ]
+     ],
+     "spread": [
+      "found",
+      [
+       1
+      ]
+     ]
+    }
+   },
+   {
+    "normal": [
+     3,
+     3
+    ],
+    "distance": "5/32",
+    "numH": 104,
+    "numUseful": 18,
+    "signatures": {
+     "near": [
+      "budget",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ],
+     "peak": [
+      "found",
+      [
+       0,
+       0,
+       1
+      ]
+     ],
+     "gain": [
+      "found",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       1
+      ]
+     ],
+     "spread": [
+      "found",
+      [
+       1
+      ]
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "rho": "3125/2",
+  "candidate_size": 28,
+  "outcomes": [
+   [
+    "gain",
+    "budget",
+    6
+   ],
+   [
+    "gain",
+    "calls",
+    336
+   ],
+   [
+    "gain",
+    "found",
+    40
+   ],
+   [
+    "gain",
+    "none_both",
+    26
+   ],
+   [
+    "near",
+    "budget",
+    13
+   ],
+   [
+    "near",
+    "calls",
+    430
+   ],
+   [
+    "near",
+    "found",
+    33
+   ],
+   [
+    "near",
+    "none_both",
+    26
+   ],
+   [
+    "peak",
+    "budget",
+    6
+   ],
+   [
+    "peak",
+    "calls",
+    391
+   ],
+   [
+    "peak",
+    "found",
+    40
+   ],
+   [
+    "peak",
+    "none_both",
+    26
+   ],
+   [
+    "spread",
+    "calls",
+    272
+   ],
+   [
+    "spread",
+    "found",
+    46
+   ],
+   [
+    "spread",
+    "none_both",
+    26
+   ]
+  ],
+  "cases": [
+   {
+    "normal": [
+     -3,
+     -3
+    ],
+    "distance": "1/32",
+    "numH": 48,
+    "numUseful": 3,
+    "signatures": {
+     "near": [
+      "found",
+      [
+       0,
+       0,
+       0,
+       1
+      ]
+     ],
+     "peak": [
+      "budget",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ],
+     "gain": [
+      "found",
+      [
+       1
+      ]
+     ],
+     "spread": [
+      "found",
+      [
+       0,
+       1
+      ]
+     ]
+    }
+   },
+   {
+    "normal": [
+     -3,
+     -3
+    ],
+    "distance": "3/32",
+    "numH": 44,
+    "numUseful": 1,
+    "signatures": {
+     "near": [
+      "found",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       1
+      ]
+     ],
+     "peak": [
+      "budget",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ],
+     "gain": [
+      "found",
+      [
+       1
+      ]
+     ],
+     "spread": [
+      "found",
+      [
+       0,
+       1
+      ]
+     ]
+    }
+   },
+   {
+    "normal": [
+     -3,
+     -3
+    ],
+    "distance": "5/32",
+    "numH": 42,
+    "numUseful": 0,
+    "signatures": {
+     "near": [
+      "none_both",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ],
+     "peak": [
+      "none_both",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ],
+     "gain": [
+      "none_both",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ],
+     "spread": [
+      "none_both",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   {
+    "normal": [
+     -3,
+     -2
+    ],
+    "distance": "1/32",
+    "numH": 53,
+    "numUseful": 7,
+    "signatures": {
+     "near": [
+      "found",
+      [
+       0,
+       0,
+       1
+      ]
+     ],
+     "peak": [
+      "found",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       1
+      ]
+     ],
+     "gain": [
+      "found",
+      [
+       1
+      ]
+     ],
+     "spread": [
+      "found",
+      [
+       0,
+       1
+      ]
+     ]
+    }
+   },
+   {
+    "normal": [
+     -3,
+     -2
+    ],
+    "distance": "3/32",
+    "numH": 47,
+    "numUseful": 4,
+    "signatures": {
+     "near": [
+      "found",
+      [
+       0,
+       0,
+       0,
+       1
+      ]
+     ],
+     "peak": [
+      "budget",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ],
+     "gain": [
+      "found",
+      [
+       1
+      ]
+     ],
+     "spread": [
+      "found",
+      [
+       0,
+       1
+      ]
+     ]
+    }
+   },
+   {
+    "normal": [
+     -3,
+     -2
+    ],
+    "distance": "5/32",
+    "numH": 43,
+    "numUseful": 1,
+    "signatures": {
+     "near": [
+      "found",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       1
+      ]
+     ],
+     "peak": [
+      "budget",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ],
+     "gain": [
+      "found",
+      [
+       1
+      ]
+     ],
+     "spread": [
+      "found",
+      [
+       0,
+       1
+      ]
+     ]
+    }
+   },
+   {
+    "normal": [
+     -3,
+     -1
+    ],
+    "distance": "1/32",
+    "numH": 58,
+    "numUseful": 12,
+    "signatures": {
+     "near": [
+      "found",
+      [
+       0,
+       0,
+       1
+      ]
+     ],
+     "peak": [
+      "found",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       1
+      ]
+     ],
+     "gain": [
+      "found",
+      [
+       1
+      ]
+     ],
+     "spread": [
+      "found",
+      [
+       0,
+       1
+      ]
+     ]
+    }
+   },
+   {
+    "normal": [
+     -3,
+     -1
+    ],
+    "distance": "3/32",
+    "numH": 52,
+    "numUseful": 9,
+    "signatures": {
+     "near": [
+      "found",
+      [
+       0,
+       0,
+       1
+      ]
+     ],
+     "peak": [
+      "found",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       1
+      ]
+     ],
+     "gain": [
+      "found",
+      [
+       1
+      ]
+     ],
+     "spread": [
+      "found",
+      [
+       0,
+       1
+      ]
+     ]
+    }
+   },
+   {
+    "normal": [
+     -3,
+     -1
+    ],
+    "distance": "5/32",
+    "numH": 47,
+    "numUseful": 5,
+    "signatures": {
+     "near": [
+      "found",
+      [
+       0,
+       0,
+       0,
+       1
+      ]
+     ],
+     "peak": [
+      "budget",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ],
+     "gain": [
+      "found",
+      [
+       1
+      ]
+     ],
+     "spread": [
+      "found",
+      [
+       0,
+       1
+      ]
+     ]
+    }
+   },
+   {
+    "normal": [
+     -3,
+     0
+    ],
+    "distance": "1/32",
+    "numH": 77,
+    "numUseful": 23,
+    "signatures": {
+     "near": [
+      "found",
+      [
+       0,
+       0,
+       1
+      ]
+     ],
+     "peak": [
+      "found",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       1
+      ]
+     ],
+     "gain": [
+      "found",
+      [
+       1
+      ]
+     ],
+     "spread": [
+      "found",
+      [
+       1
+      ]
+     ]
+    }
+   },
+   {
+    "normal": [
+     -3,
+     0
+    ],
+    "distance": "3/32",
+    "numH": 71,
+    "numUseful": 23,
+    "signatures": {
+     "near": [
+      "found",
+      [
+       0,
+       0,
+       1
+      ]
+     ],
+     "peak": [
+      "found",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       1
+      ]
+     ],
+     "gain": [
+      "found",
+      [
+       1
+      ]
+     ],
+     "spread": [
+      "found",
+      [
+       1
+      ]
+     ]
+    }
+   },
+   {
+    "normal": [
+     -3,
+     0
+    ],
+    "distance": "5/32",
+    "numH": 65,
+    "numUseful": 23,
+    "signatures": {
+     "near": [
+      "found",
+      [
+       0,
+       0,
+       1
+      ]
+     ],
+     "peak": [
+      "found",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       1
+      ]
+     ],
+     "gain": [
+      "found",
+      [
+       1
+      ]
+     ],
+     "spread": [
+      "found",
+      [
+       1
+      ]
+     ]
+    }
+   },
+   {
+    "normal": [
+     -3,
+     1
+    ],
+    "distance": "1/32",
+    "numH": 85,
+    "numUseful": 26,
+    "signatures": {
+     "near": [
+      "found",
+      [
+       0,
+       0,
+       1
+      ]
+     ],
+     "peak": [
+      "found",
+      [
+       0,
+       0,
+       1
+      ]
+     ],
+     "gain": [
+      "found",
+      [
+       1
+      ]
+     ],
+     "spread": [
+      "found",
+      [
+       1
+      ]
+     ]
+    }
+   },
+   {
+    "normal": [
+     -3,
+     1
+    ],
+    "distance": "3/32",
+    "numH": 79,
+    "numUseful": 26,
+    "signatures": {
+     "near": [
+      "found",
+      [
+       0,
+       0,
+       1
+      ]
+     ],
+     "peak": [
+      "found",
+      [
+       0,
+       0,
+       1
+      ]
+     ],
+     "gain": [
+      "found",
+      [
+       1
+      ]
+     ],
+     "spread": [
+      "found",
+      [
+       1
+      ]
+     ]
+    }
+   },
+   {
+    "normal": [
+     -3,
+     1
+    ],
+    "distance": "5/32",
+    "numH": 75,
+    "numUseful": 26,
+    "signatures": {
+     "near": [
+      "found",
+      [
+       0,
+       0,
+       1
+      ]
+     ],
+     "peak": [
+      "found",
+      [
+       0,
+       0,
+       1
+      ]
+     ],
+     "gain": [
+      "found",
+      [
+       1
+      ]
+     ],
+     "spread": [
+      "found",
+      [
+       1
+      ]
+     ]
+    }
+   },
+   {
+    "normal": [
+     -3,
+     2
+    ],
+    "distance": "1/32",
+    "numH": 97,
+    "numUseful": 26,
+    "signatures": {
+     "near": [
+      "found",
+      [
+       0,
+       0,
+       1
+      ]
+     ],
+     "peak": [
+      "found",
+      [
+       0,
+       0,
+       1
+      ]
+     ],
+     "gain": [
+      "found",
+      [
+       1
+      ]
+     ],
+     "spread": [
+      "found",
+      [
+       1
+      ]
+     ]
+    }
+   },
+   {
+    "normal": [
+     -3,
+     2
+    ],
+    "distance": "3/32",
+    "numH": 91,
+    "numUseful": 26,
+    "signatures": {
+     "near": [
+      "found",
+      [
+       0,
+       0,
+       1
+      ]
+     ],
+     "peak": [
+      "found",
+      [
+       0,
+       0,
+       1
+      ]
+     ],
+     "gain": [
+      "found",
+      [
+       1
+      ]
+     ],
+     "spread": [
+      "found",
+      [
+       1
+      ]
+     ]
+    }
+   },
+   {
+    "normal": [
+     -3,
+     2
+    ],
+    "distance": "5/32",
+    "numH": 87,
+    "numUseful": 26,
+    "signatures": {
+     "near": [
+      "found",
+      [
+       0,
+       0,
+       1
+      ]
+     ],
+     "peak": [
+      "found",
+      [
+       0,
+       0,
+       1
+      ]
+     ],
+     "gain": [
+      "found",
+      [
+       1
+      ]
+     ],
+     "spread": [
+      "found",
+      [
+       1
+      ]
+     ]
+    }
+   },
+   {
+    "normal": [
+     -3,
+     3
+    ],
+    "distance": "1/32",
+    "numH": 98,
+    "numUseful": 26,
+    "signatures": {
+     "near": [
+      "found",
+      [
+       0,
+       0,
+       1
+      ]
+     ],
+     "peak": [
+      "found",
+      [
+       0,
+       0,
+       1
+      ]
+     ],
+     "gain": [
+      "found",
+      [
+       1
+      ]
+     ],
+     "spread": [
+      "found",
+      [
+       1
+      ]
+     ]
+    }
+   },
+   {
+    "normal": [
+     -3,
+     3
+    ],
+    "distance": "3/32",
+    "numH": 96,
+    "numUseful": 26,
+    "signatures": {
+     "near": [
+      "found",
+      [
+       0,
+       0,
+       1
+      ]
+     ],
+     "peak": [
+      "found",
+      [
+       0,
+       0,
+       1
+      ]
+     ],
+     "gain": [
+      "found",
+      [
+       1
+      ]
+     ],
+     "spread": [
+      "found",
+      [
+       1
+      ]
+     ]
+    }
+   },
+   {
+    "normal": [
+     -3,
+     3
+    ],
+    "distance": "5/32",
+    "numH": 94,
+    "numUseful": 26,
+    "signatures": {
+     "near": [
+      "found",
+      [
+       0,
+       0,
+       1
+      ]
+     ],
+     "peak": [
+      "found",
+      [
+       0,
+       0,
+       1
+      ]
+     ],
+     "gain": [
+      "found",
+      [
+       1
+      ]
+     ],
+     "spread": [
+      "found",
+      [
+       1
+      ]
+     ]
+    }
+   },
+   {
+    "normal": [
+     -2,
+     -3
+    ],
+    "distance": "1/32",
+    "numH": 46,
+    "numUseful": 1,
+    "signatures": {
+     "near": [
+      "found",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       1
+      ]
+     ],
+     "peak": [
+      "budget",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ],
+     "gain": [
+      "found",
+      [
+       1
+      ]
+     ],
+     "spread": [
+      "found",
+      [
+       0,
+       1
+      ]
+     ]
+    }
+   },
+   {
+    "normal": [
+     -2,
+     -3
+    ],
+    "distance": "3/32",
+    "numH": 43,
+    "numUseful": 0,
+    "signatures": {
+     "near": [
+      "none_both",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ],
+     "peak": [
+      "none_both",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ],
+     "gain": [
+      "none_both",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ],
+     "spread": [
+      "none_both",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   {
+    "normal": [
+     -2,
+     -3
+    ],
+    "distance": "5/32",
+    "numH": 42,
+    "numUseful": 0,
+    "signatures": {
+     "near": [
+      "none_both",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ],
+     "peak": [
+      "none_both",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ],
+     "gain": [
+      "none_both",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ],
+     "spread": [
+      "none_both",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   {
+    "normal": [
+     -2,
+     3
+    ],
+    "distance": "1/32",
+    "numH": 98,
+    "numUseful": 26,
+    "signatures": {
+     "near": [
+      "found",
+      [
+       0,
+       0,
+       1
+      ]
+     ],
+     "peak": [
+      "found",
+      [
+       0,
+       0,
+       1
+      ]
+     ],
+     "gain": [
+      "found",
+      [
+       1
+      ]
+     ],
+     "spread": [
+      "found",
+      [
+       1
+      ]
+     ]
+    }
+   },
+   {
+    "normal": [
+     -2,
+     3
+    ],
+    "distance": "3/32",
+    "numH": 96,
+    "numUseful": 26,
+    "signatures": {
+     "near": [
+      "found",
+      [
+       0,
+       0,
+       1
+      ]
+     ],
+     "peak": [
+      "found",
+      [
+       0,
+       0,
+       1
+      ]
+     ],
+     "gain": [
+      "found",
+      [
+       1
+      ]
+     ],
+     "spread": [
+      "found",
+      [
+       1
+      ]
+     ]
+    }
+   },
+   {
+    "normal": [
+     -2,
+     3
+    ],
+    "distance": "5/32",
+    "numH": 95,
+    "numUseful": 26,
+    "signatures": {
+     "near": [
+      "found",
+      [
+       0,
+       0,
+       1
+      ]
+     ],
+     "peak": [
+      "found",
+      [
+       0,
+       0,
+       1
+      ]
+     ],
+     "gain": [
+      "found",
+      [
+       1
+      ]
+     ],
+     "spread": [
+      "found",
+      [
+       1
+      ]
+     ]
+    }
+   },
+   {
+    "normal": [
+     -1,
+     -3
+    ],
+    "distance": "1/32",
+    "numH": 44,
+    "numUseful": 0,
+    "signatures": {
+     "near": [
+      "none_both",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ],
+     "peak": [
+      "none_both",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ],
+     "gain": [
+      "none_both",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ],
+     "spread": [
+      "none_both",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   {
+    "normal": [
+     -1,
+     -3
+    ],
+    "distance": "3/32",
+    "numH": 42,
+    "numUseful": 0,
+    "signatures": {
+     "near": [
+      "none_both",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ],
+     "peak": [
+      "none_both",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ],
+     "gain": [
+      "none_both",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ],
+     "spread": [
+      "none_both",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   {
+    "normal": [
+     -1,
+     -3
+    ],
+    "distance": "5/32",
+    "numH": 42,
+    "numUseful": 0,
+    "signatures": {
+     "near": [
+      "none_both",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ],
+     "peak": [
+      "none_both",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ],
+     "gain": [
+      "none_both",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ],
+     "spread": [
+      "none_both",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   {
+    "normal": [
+     -1,
+     3
+    ],
+    "distance": "1/32",
+    "numH": 97,
+    "numUseful": 26,
+    "signatures": {
+     "near": [
+      "found",
+      [
+       0,
+       0,
+       1
+      ]
+     ],
+     "peak": [
+      "found",
+      [
+       0,
+       0,
+       1
+      ]
+     ],
+     "gain": [
+      "found",
+      [
+       1
+      ]
+     ],
+     "spread": [
+      "found",
+      [
+       1
+      ]
+     ]
+    }
+   },
+   {
+    "normal": [
+     -1,
+     3
+    ],
+    "distance": "3/32",
+    "numH": 95,
+    "numUseful": 26,
+    "signatures": {
+     "near": [
+      "found",
+      [
+       0,
+       0,
+       1
+      ]
+     ],
+     "peak": [
+      "found",
+      [
+       0,
+       0,
+       1
+      ]
+     ],
+     "gain": [
+      "found",
+      [
+       1
+      ]
+     ],
+     "spread": [
+      "found",
+      [
+       1
+      ]
+     ]
+    }
+   },
+   {
+    "normal": [
+     -1,
+     3
+    ],
+    "distance": "5/32",
+    "numH": 94,
+    "numUseful": 25,
+    "signatures": {
+     "near": [
+      "found",
+      [
+       0,
+       0,
+       0,
+       1
+      ]
+     ],
+     "peak": [
+      "found",
+      [
+       0,
+       0,
+       1
+      ]
+     ],
+     "gain": [
+      "found",
+      [
+       1
+      ]
+     ],
+     "spread": [
+      "found",
+      [
+       1
+      ]
+     ]
+    }
+   },
+   {
+    "normal": [
+     0,
+     -3
+    ],
+    "distance": "1/32",
+    "numH": 51,
+    "numUseful": 1,
+    "signatures": {
+     "near": [
+      "found",
+      [
+       1
+      ]
+     ],
+     "peak": [
+      "found",
+      [
+       1
+      ]
+     ],
+     "gain": [
+      "budget",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ],
+     "spread": [
+      "found",
+      [
+       0,
+       0,
+       0,
+       1
+      ]
+     ]
+    }
+   },
+   {
+    "normal": [
+     0,
+     -3
+    ],
+    "distance": "3/32",
+    "numH": 42,
+    "numUseful": 0,
+    "signatures": {
+     "near": [
+      "none_both",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ],
+     "peak": [
+      "none_both",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ],
+     "gain": [
+      "none_both",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ],
+     "spread": [
+      "none_both",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   {
+    "normal": [
+     0,
+     -3
+    ],
+    "distance": "5/32",
+    "numH": 42,
+    "numUseful": 0,
+    "signatures": {
+     "near": [
+      "none_both",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ],
+     "peak": [
+      "none_both",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ],
+     "gain": [
+      "none_both",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ],
+     "spread": [
+      "none_both",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   {
+    "normal": [
+     0,
+     3
+    ],
+    "distance": "1/32",
+    "numH": 107,
+    "numUseful": 27,
+    "signatures": {
+     "near": [
+      "found",
+      [
+       0,
+       1
+      ]
+     ],
+     "peak": [
+      "found",
+      [
+       0,
+       1
+      ]
+     ],
+     "gain": [
+      "found",
+      [
+       1
+      ]
+     ],
+     "spread": [
+      "found",
+      [
+       1
+      ]
+     ]
+    }
+   },
+   {
+    "normal": [
+     0,
+     3
+    ],
+    "distance": "3/32",
+    "numH": 98,
+    "numUseful": 26,
+    "signatures": {
+     "near": [
+      "found",
+      [
+       0,
+       0,
+       1
+      ]
+     ],
+     "peak": [
+      "found",
+      [
+       0,
+       0,
+       1
+      ]
+     ],
+     "gain": [
+      "found",
+      [
+       1
+      ]
+     ],
+     "spread": [
+      "found",
+      [
+       1
+      ]
+     ]
+    }
+   },
+   {
+    "normal": [
+     0,
+     3
+    ],
+    "distance": "5/32",
+    "numH": 93,
+    "numUseful": 23,
+    "signatures": {
+     "near": [
+      "found",
+      [
+       0,
+       0,
+       0,
+       0,
+       1
+      ]
+     ],
+     "peak": [
+      "found",
+      [
+       0,
+       0,
+       1
+      ]
+     ],
+     "gain": [
+      "found",
+      [
+       0,
+       1
+      ]
+     ],
+     "spread": [
+      "found",
+      [
+       1
+      ]
+     ]
+    }
+   },
+   {
+    "normal": [
+     1,
+     -3
+    ],
+    "distance": "1/32",
+    "numH": 51,
+    "numUseful": 0,
+    "signatures": {
+     "near": [
+      "none_both",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ],
+     "peak": [
+      "none_both",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ],
+     "gain": [
+      "none_both",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ],
+     "spread": [
+      "none_both",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   {
+    "normal": [
+     1,
+     -3
+    ],
+    "distance": "3/32",
+    "numH": 45,
+    "numUseful": 0,
+    "signatures": {
+     "near": [
+      "none_both",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ],
+     "peak": [
+      "none_both",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ],
+     "gain": [
+      "none_both",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ],
+     "spread": [
+      "none_both",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   {
+    "normal": [
+     1,
+     -3
+    ],
+    "distance": "5/32",
+    "numH": 42,
+    "numUseful": 0,
+    "signatures": {
+     "near": [
+      "none_both",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ],
+     "peak": [
+      "none_both",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ],
+     "gain": [
+      "none_both",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ],
+     "spread": [
+      "none_both",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   {
+    "normal": [
+     1,
+     3
+    ],
+    "distance": "1/32",
+    "numH": 104,
+    "numUseful": 23,
+    "signatures": {
+     "near": [
+      "found",
+      [
+       0,
+       0,
+       0,
+       0,
+       1
+      ]
+     ],
+     "peak": [
+      "found",
+      [
+       0,
+       0,
+       1
+      ]
+     ],
+     "gain": [
+      "found",
+      [
+       0,
+       1
+      ]
+     ],
+     "spread": [
+      "found",
+      [
+       1
+      ]
+     ]
+    }
+   },
+   {
+    "normal": [
+     1,
+     3
+    ],
+    "distance": "3/32",
+    "numH": 96,
+    "numUseful": 21,
+    "signatures": {
+     "near": [
+      "found",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       1
+      ]
+     ],
+     "peak": [
+      "found",
+      [
+       0,
+       0,
+       1
+      ]
+     ],
+     "gain": [
+      "found",
+      [
+       0,
+       0,
+       1
+      ]
+     ],
+     "spread": [
+      "found",
+      [
+       1
+      ]
+     ]
+    }
+   },
+   {
+    "normal": [
+     1,
+     3
+    ],
+    "distance": "5/32",
+    "numH": 92,
+    "numUseful": 20,
+    "signatures": {
+     "near": [
+      "budget",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ],
+     "peak": [
+      "found",
+      [
+       0,
+       0,
+       1
+      ]
+     ],
+     "gain": [
+      "found",
+      [
+       0,
+       0,
+       0,
+       1
+      ]
+     ],
+     "spread": [
+      "found",
+      [
+       1
+      ]
+     ]
+    }
+   },
+   {
+    "normal": [
+     2,
+     -3
+    ],
+    "distance": "1/32",
+    "numH": 58,
+    "numUseful": 0,
+    "signatures": {
+     "near": [
+      "none_both",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ],
+     "peak": [
+      "none_both",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ],
+     "gain": [
+      "none_both",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ],
+     "spread": [
+      "none_both",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   {
+    "normal": [
+     2,
+     -3
+    ],
+    "distance": "3/32",
+    "numH": 52,
+    "numUseful": 0,
+    "signatures": {
+     "near": [
+      "none_both",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ],
+     "peak": [
+      "none_both",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ],
+     "gain": [
+      "none_both",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ],
+     "spread": [
+      "none_both",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   {
+    "normal": [
+     2,
+     -3
+    ],
+    "distance": "5/32",
+    "numH": 47,
+    "numUseful": 0,
+    "signatures": {
+     "near": [
+      "none_both",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ],
+     "peak": [
+      "none_both",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ],
+     "gain": [
+      "none_both",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ],
+     "spread": [
+      "none_both",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   {
+    "normal": [
+     2,
+     3
+    ],
+    "distance": "1/32",
+    "numH": 106,
+    "numUseful": 20,
+    "signatures": {
+     "near": [
+      "budget",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ],
+     "peak": [
+      "found",
+      [
+       0,
+       0,
+       1
+      ]
+     ],
+     "gain": [
+      "found",
+      [
+       0,
+       0,
+       0,
+       1
+      ]
+     ],
+     "spread": [
+      "found",
+      [
+       1
+      ]
+     ]
+    }
+   },
+   {
+    "normal": [
+     2,
+     3
+    ],
+    "distance": "3/32",
+    "numH": 101,
+    "numUseful": 19,
+    "signatures": {
+     "near": [
+      "budget",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ],
+     "peak": [
+      "found",
+      [
+       0,
+       0,
+       1
+      ]
+     ],
+     "gain": [
+      "found",
+      [
+       0,
+       0,
+       0,
+       0,
+       1
+      ]
+     ],
+     "spread": [
+      "found",
+      [
+       1
+      ]
+     ]
+    }
+   },
+   {
+    "normal": [
+     2,
+     3
+    ],
+    "distance": "5/32",
+    "numH": 96,
+    "numUseful": 19,
+    "signatures": {
+     "near": [
+      "budget",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ],
+     "peak": [
+      "found",
+      [
+       0,
+       0,
+       1
+      ]
+     ],
+     "gain": [
+      "found",
+      [
+       0,
+       0,
+       0,
+       0,
+       1
+      ]
+     ],
+     "spread": [
+      "found",
+      [
+       1
+      ]
+     ]
+    }
+   },
+   {
+    "normal": [
+     3,
+     -3
+    ],
+    "distance": "1/32",
+    "numH": 60,
+    "numUseful": 0,
+    "signatures": {
+     "near": [
+      "none_both",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ],
+     "peak": [
+      "none_both",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ],
+     "gain": [
+      "none_both",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ],
+     "spread": [
+      "none_both",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   {
+    "normal": [
+     3,
+     -3
+    ],
+    "distance": "3/32",
+    "numH": 57,
+    "numUseful": 0,
+    "signatures": {
+     "near": [
+      "none_both",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ],
+     "peak": [
+      "none_both",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ],
+     "gain": [
+      "none_both",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ],
+     "spread": [
+      "none_both",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   {
+    "normal": [
+     3,
+     -3
+    ],
+    "distance": "5/32",
+    "numH": 52,
+    "numUseful": 0,
+    "signatures": {
+     "near": [
+      "none_both",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ],
+     "peak": [
+      "none_both",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ],
+     "gain": [
+      "none_both",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ],
+     "spread": [
+      "none_both",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   {
+    "normal": [
+     3,
+     -2
+    ],
+    "distance": "1/32",
+    "numH": 61,
+    "numUseful": 0,
+    "signatures": {
+     "near": [
+      "none_both",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ],
+     "peak": [
+      "none_both",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ],
+     "gain": [
+      "none_both",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ],
+     "spread": [
+      "none_both",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   {
+    "normal": [
+     3,
+     -2
+    ],
+    "distance": "3/32",
+    "numH": 58,
+    "numUseful": 0,
+    "signatures": {
+     "near": [
+      "none_both",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ],
+     "peak": [
+      "none_both",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ],
+     "gain": [
+      "none_both",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ],
+     "spread": [
+      "none_both",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   {
+    "normal": [
+     3,
+     -2
+    ],
+    "distance": "5/32",
+    "numH": 55,
+    "numUseful": 0,
+    "signatures": {
+     "near": [
+      "none_both",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ],
+     "peak": [
+      "none_both",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ],
+     "gain": [
+      "none_both",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ],
+     "spread": [
+      "none_both",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   {
+    "normal": [
+     3,
+     -1
+    ],
+    "distance": "1/32",
+    "numH": 68,
+    "numUseful": 0,
+    "signatures": {
+     "near": [
+      "none_both",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ],
+     "peak": [
+      "none_both",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ],
+     "gain": [
+      "none_both",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ],
+     "spread": [
+      "none_both",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   {
+    "normal": [
+     3,
+     -1
+    ],
+    "distance": "3/32",
+    "numH": 61,
+    "numUseful": 0,
+    "signatures": {
+     "near": [
+      "none_both",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ],
+     "peak": [
+      "none_both",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ],
+     "gain": [
+      "none_both",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ],
+     "spread": [
+      "none_both",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   {
+    "normal": [
+     3,
+     -1
+    ],
+    "distance": "5/32",
+    "numH": 55,
+    "numUseful": 0,
+    "signatures": {
+     "near": [
+      "none_both",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ],
+     "peak": [
+      "none_both",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ],
+     "gain": [
+      "none_both",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ],
+     "spread": [
+      "none_both",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   {
+    "normal": [
+     3,
+     0
+    ],
+    "distance": "1/32",
+    "numH": 84,
+    "numUseful": 0,
+    "signatures": {
+     "near": [
+      "none_both",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ],
+     "peak": [
+      "none_both",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ],
+     "gain": [
+      "none_both",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ],
+     "spread": [
+      "none_both",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   {
+    "normal": [
+     3,
+     0
+    ],
+    "distance": "3/32",
+    "numH": 78,
+    "numUseful": 0,
+    "signatures": {
+     "near": [
+      "none_both",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ],
+     "peak": [
+      "none_both",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ],
+     "gain": [
+      "none_both",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ],
+     "spread": [
+      "none_both",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   {
+    "normal": [
+     3,
+     0
+    ],
+    "distance": "5/32",
+    "numH": 72,
+    "numUseful": 0,
+    "signatures": {
+     "near": [
+      "none_both",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ],
+     "peak": [
+      "none_both",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ],
+     "gain": [
+      "none_both",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ],
+     "spread": [
+      "none_both",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   {
+    "normal": [
+     3,
+     1
+    ],
+    "distance": "1/32",
+    "numH": 92,
+    "numUseful": 4,
+    "signatures": {
+     "near": [
+      "budget",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ],
+     "peak": [
+      "found",
+      [
+       0,
+       0,
+       1
+      ]
+     ],
+     "gain": [
+      "budget",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ],
+     "spread": [
+      "found",
+      [
+       0,
+       0,
+       1
+      ]
+     ]
+    }
+   },
+   {
+    "normal": [
+     3,
+     1
+    ],
+    "distance": "3/32",
+    "numH": 86,
+    "numUseful": 3,
+    "signatures": {
+     "near": [
+      "budget",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ],
+     "peak": [
+      "found",
+      [
+       0,
+       0,
+       1
+      ]
+     ],
+     "gain": [
+      "budget",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ],
+     "spread": [
+      "found",
+      [
+       0,
+       0,
+       1
+      ]
+     ]
+    }
+   },
+   {
+    "normal": [
+     3,
+     1
+    ],
+    "distance": "5/32",
+    "numH": 80,
+    "numUseful": 3,
+    "signatures": {
+     "near": [
+      "budget",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ],
+     "peak": [
+      "found",
+      [
+       0,
+       0,
+       1
+      ]
+     ],
+     "gain": [
+      "budget",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ],
+     "spread": [
+      "found",
+      [
+       0,
+       0,
+       1
+      ]
+     ]
+    }
+   },
+   {
+    "normal": [
+     3,
+     2
+    ],
+    "distance": "1/32",
+    "numH": 104,
+    "numUseful": 16,
+    "signatures": {
+     "near": [
+      "budget",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ],
+     "peak": [
+      "found",
+      [
+       0,
+       0,
+       1
+      ]
+     ],
+     "gain": [
+      "found",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       1
+      ]
+     ],
+     "spread": [
+      "found",
+      [
+       1
+      ]
+     ]
+    }
+   },
+   {
+    "normal": [
+     3,
+     2
+    ],
+    "distance": "3/32",
+    "numH": 99,
+    "numUseful": 14,
+    "signatures": {
+     "near": [
+      "budget",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ],
+     "peak": [
+      "found",
+      [
+       0,
+       0,
+       1
+      ]
+     ],
+     "gain": [
+      "budget",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ],
+     "spread": [
+      "found",
+      [
+       1
+      ]
+     ]
+    }
+   },
+   {
+    "normal": [
+     3,
+     2
+    ],
+    "distance": "5/32",
+    "numH": 93,
+    "numUseful": 11,
+    "signatures": {
+     "near": [
+      "budget",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ],
+     "peak": [
+      "found",
+      [
+       0,
+       0,
+       1
+      ]
+     ],
+     "gain": [
+      "budget",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ],
+     "spread": [
+      "found",
+      [
+       1
+      ]
+     ]
+    }
+   },
+   {
+    "normal": [
+     3,
+     3
+    ],
+    "distance": "1/32",
+    "numH": 106,
+    "numUseful": 19,
+    "signatures": {
+     "near": [
+      "budget",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ],
+     "peak": [
+      "found",
+      [
+       0,
+       0,
+       1
+      ]
+     ],
+     "gain": [
+      "found",
+      [
+       0,
+       0,
+       0,
+       0,
+       1
+      ]
+     ],
+     "spread": [
+      "found",
+      [
+       1
+      ]
+     ]
+    }
+   },
+   {
+    "normal": [
+     3,
+     3
+    ],
+    "distance": "3/32",
+    "numH": 102,
+    "numUseful": 18,
+    "signatures": {
+     "near": [
+      "budget",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ],
+     "peak": [
+      "found",
+      [
+       0,
+       0,
+       1
+      ]
+     ],
+     "gain": [
+      "found",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       1
+      ]
+     ],
+     "spread": [
+      "found",
+      [
+       1
+      ]
+     ]
+    }
+   },
+   {
+    "normal": [
+     3,
+     3
+    ],
+    "distance": "5/32",
+    "numH": 98,
+    "numUseful": 17,
+    "signatures": {
+     "near": [
+      "budget",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     ],
+     "peak": [
+      "found",
+      [
+       0,
+       0,
+       1
+      ]
+     ],
+     "gain": [
+      "found",
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       1
+      ]
+     ],
+     "spread": [
+      "found",
+      [
+       1
+      ]
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "rho": 3125,
+  "candidate_size": 0,
+  "outcomes": [
+   [
+    "gain",
+    "calls",
+    0
+   ],
+   [
+    "gain",
+    "no_pair",
+    72
+   ],
+   [
+    "near",
+    "calls",
+    0
+   ],
+   [
+    "near",
+    "no_pair",
+    72
+   ],
+   [
+    "peak",
+    "calls",
+    0
+   ],
+   [
+    "peak",
+    "no_pair",
+    72
+   ],
+   [
+    "spread",
+    "calls",
+    0
+   ],
+   [
+    "spread",
+    "no_pair",
+    72
+   ]
+  ],
+  "cases": [
+   {
+    "normal": [
+     -3,
+     -3
+    ],
+    "distance": "1/32",
+    "numH": 48,
+    "numUseful": 0,
+    "signatures": {
+     "near": [
+      "no_pair",
+      []
+     ],
+     "peak": [
+      "no_pair",
+      []
+     ],
+     "gain": [
+      "no_pair",
+      []
+     ],
+     "spread": [
+      "no_pair",
+      []
+     ]
+    }
+   },
+   {
+    "normal": [
+     -3,
+     -3
+    ],
+    "distance": "3/32",
+    "numH": 44,
+    "numUseful": 0,
+    "signatures": {
+     "near": [
+      "no_pair",
+      []
+     ],
+     "peak": [
+      "no_pair",
+      []
+     ],
+     "gain": [
+      "no_pair",
+      []
+     ],
+     "spread": [
+      "no_pair",
+      []
+     ]
+    }
+   },
+   {
+    "normal": [
+     -3,
+     -3
+    ],
+    "distance": "5/32",
+    "numH": 42,
+    "numUseful": 0,
+    "signatures": {
+     "near": [
+      "no_pair",
+      []
+     ],
+     "peak": [
+      "no_pair",
+      []
+     ],
+     "gain": [
+      "no_pair",
+      []
+     ],
+     "spread": [
+      "no_pair",
+      []
+     ]
+    }
+   },
+   {
+    "normal": [
+     -3,
+     -2
+    ],
+    "distance": "1/32",
+    "numH": 52,
+    "numUseful": 0,
+    "signatures": {
+     "near": [
+      "no_pair",
+      []
+     ],
+     "peak": [
+      "no_pair",
+      []
+     ],
+     "gain": [
+      "no_pair",
+      []
+     ],
+     "spread": [
+      "no_pair",
+      []
+     ]
+    }
+   },
+   {
+    "normal": [
+     -3,
+     -2
+    ],
+    "distance": "3/32",
+    "numH": 46,
+    "numUseful": 0,
+    "signatures": {
+     "near": [
+      "no_pair",
+      []
+     ],
+     "peak": [
+      "no_pair",
+      []
+     ],
+     "gain": [
+      "no_pair",
+      []
+     ],
+     "spread": [
+      "no_pair",
+      []
+     ]
+    }
+   },
+   {
+    "normal": [
+     -3,
+     -2
+    ],
+    "distance": "5/32",
+    "numH": 43,
+    "numUseful": 0,
+    "signatures": {
+     "near": [
+      "no_pair",
+      []
+     ],
+     "peak": [
+      "no_pair",
+      []
+     ],
+     "gain": [
+      "no_pair",
+      []
+     ],
+     "spread": [
+      "no_pair",
+      []
+     ]
+    }
+   },
+   {
+    "normal": [
+     -3,
+     -1
+    ],
+    "distance": "1/32",
+    "numH": 56,
+    "numUseful": 0,
+    "signatures": {
+     "near": [
+      "no_pair",
+      []
+     ],
+     "peak": [
+      "no_pair",
+      []
+     ],
+     "gain": [
+      "no_pair",
+      []
+     ],
+     "spread": [
+      "no_pair",
+      []
+     ]
+    }
+   },
+   {
+    "normal": [
+     -3,
+     -1
+    ],
+    "distance": "3/32",
+    "numH": 49,
+    "numUseful": 0,
+    "signatures": {
+     "near": [
+      "no_pair",
+      []
+     ],
+     "peak": [
+      "no_pair",
+      []
+     ],
+     "gain": [
+      "no_pair",
+      []
+     ],
+     "spread": [
+      "no_pair",
+      []
+     ]
+    }
+   },
+   {
+    "normal": [
+     -3,
+     -1
+    ],
+    "distance": "5/32",
+    "numH": 45,
+    "numUseful": 0,
+    "signatures": {
+     "near": [
+      "no_pair",
+      []
+     ],
+     "peak": [
+      "no_pair",
+      []
+     ],
+     "gain": [
+      "no_pair",
+      []
+     ],
+     "spread": [
+      "no_pair",
+      []
+     ]
+    }
+   },
+   {
+    "normal": [
+     -3,
+     0
+    ],
+    "distance": "1/32",
+    "numH": 71,
+    "numUseful": 0,
+    "signatures": {
+     "near": [
+      "no_pair",
+      []
+     ],
+     "peak": [
+      "no_pair",
+      []
+     ],
+     "gain": [
+      "no_pair",
+      []
+     ],
+     "spread": [
+      "no_pair",
+      []
+     ]
+    }
+   },
+   {
+    "normal": [
+     -3,
+     0
+    ],
+    "distance": "3/32",
+    "numH": 65,
+    "numUseful": 0,
+    "signatures": {
+     "near": [
+      "no_pair",
+      []
+     ],
+     "peak": [
+      "no_pair",
+      []
+     ],
+     "gain": [
+      "no_pair",
+      []
+     ],
+     "spread": [
+      "no_pair",
+      []
+     ]
+    }
+   },
+   {
+    "normal": [
+     -3,
+     0
+    ],
+    "distance": "5/32",
+    "numH": 60,
+    "numUseful": 0,
+    "signatures": {
+     "near": [
+      "no_pair",
+      []
+     ],
+     "peak": [
+      "no_pair",
+      []
+     ],
+     "gain": [
+      "no_pair",
+      []
+     ],
+     "spread": [
+      "no_pair",
+      []
+     ]
+    }
+   },
+   {
+    "normal": [
+     -3,
+     1
+    ],
+    "distance": "1/32",
+    "numH": 83,
+    "numUseful": 0,
+    "signatures": {
+     "near": [
+      "no_pair",
+      []
+     ],
+     "peak": [
+      "no_pair",
+      []
+     ],
+     "gain": [
+      "no_pair",
+      []
+     ],
+     "spread": [
+      "no_pair",
+      []
+     ]
+    }
+   },
+   {
+    "normal": [
+     -3,
+     1
+    ],
+    "distance": "3/32",
+    "numH": 77,
+    "numUseful": 0,
+    "signatures": {
+     "near": [
+      "no_pair",
+      []
+     ],
+     "peak": [
+      "no_pair",
+      []
+     ],
+     "gain": [
+      "no_pair",
+      []
+     ],
+     "spread": [
+      "no_pair",
+      []
+     ]
+    }
+   },
+   {
+    "normal": [
+     -3,
+     1
+    ],
+    "distance": "5/32",
+    "numH": 74,
+    "numUseful": 0,
+    "signatures": {
+     "near": [
+      "no_pair",
+      []
+     ],
+     "peak": [
+      "no_pair",
+      []
+     ],
+     "gain": [
+      "no_pair",
+      []
+     ],
+     "spread": [
+      "no_pair",
+      []
+     ]
+    }
+   },
+   {
+    "normal": [
+     -3,
+     2
+    ],
+    "distance": "1/32",
+    "numH": 95,
+    "numUseful": 0,
+    "signatures": {
+     "near": [
+      "no_pair",
+      []
+     ],
+     "peak": [
+      "no_pair",
+      []
+     ],
+     "gain": [
+      "no_pair",
+      []
+     ],
+     "spread": [
+      "no_pair",
+      []
+     ]
+    }
+   },
+   {
+    "normal": [
+     -3,
+     2
+    ],
+    "distance": "3/32",
+    "numH": 90,
+    "numUseful": 0,
+    "signatures": {
+     "near": [
+      "no_pair",
+      []
+     ],
+     "peak": [
+      "no_pair",
+      []
+     ],
+     "gain": [
+      "no_pair",
+      []
+     ],
+     "spread": [
+      "no_pair",
+      []
+     ]
+    }
+   },
+   {
+    "normal": [
+     -3,
+     2
+    ],
+    "distance": "5/32",
+    "numH": 86,
+    "numUseful": 0,
+    "signatures": {
+     "near": [
+      "no_pair",
+      []
+     ],
+     "peak": [
+      "no_pair",
+      []
+     ],
+     "gain": [
+      "no_pair",
+      []
+     ],
+     "spread": [
+      "no_pair",
+      []
+     ]
+    }
+   },
+   {
+    "normal": [
+     -3,
+     3
+    ],
+    "distance": "1/32",
+    "numH": 98,
+    "numUseful": 0,
+    "signatures": {
+     "near": [
+      "no_pair",
+      []
+     ],
+     "peak": [
+      "no_pair",
+      []
+     ],
+     "gain": [
+      "no_pair",
+      []
+     ],
+     "spread": [
+      "no_pair",
+      []
+     ]
+    }
+   },
+   {
+    "normal": [
+     -3,
+     3
+    ],
+    "distance": "3/32",
+    "numH": 96,
+    "numUseful": 0,
+    "signatures": {
+     "near": [
+      "no_pair",
+      []
+     ],
+     "peak": [
+      "no_pair",
+      []
+     ],
+     "gain": [
+      "no_pair",
+      []
+     ],
+     "spread": [
+      "no_pair",
+      []
+     ]
+    }
+   },
+   {
+    "normal": [
+     -3,
+     3
+    ],
+    "distance": "5/32",
+    "numH": 94,
+    "numUseful": 0,
+    "signatures": {
+     "near": [
+      "no_pair",
+      []
+     ],
+     "peak": [
+      "no_pair",
+      []
+     ],
+     "gain": [
+      "no_pair",
+      []
+     ],
+     "spread": [
+      "no_pair",
+      []
+     ]
+    }
+   },
+   {
+    "normal": [
+     -2,
+     -3
+    ],
+    "distance": "1/32",
+    "numH": 44,
+    "numUseful": 0,
+    "signatures": {
+     "near": [
+      "no_pair",
+      []
+     ],
+     "peak": [
+      "no_pair",
+      []
+     ],
+     "gain": [
+      "no_pair",
+      []
+     ],
+     "spread": [
+      "no_pair",
+      []
+     ]
+    }
+   },
+   {
+    "normal": [
+     -2,
+     -3
+    ],
+    "distance": "3/32",
+    "numH": 42,
+    "numUseful": 0,
+    "signatures": {
+     "near": [
+      "no_pair",
+      []
+     ],
+     "peak": [
+      "no_pair",
+      []
+     ],
+     "gain": [
+      "no_pair",
+      []
+     ],
+     "spread": [
+      "no_pair",
+      []
+     ]
+    }
+   },
+   {
+    "normal": [
+     -2,
+     -3
+    ],
+    "distance": "5/32",
+    "numH": 42,
+    "numUseful": 0,
+    "signatures": {
+     "near": [
+      "no_pair",
+      []
+     ],
+     "peak": [
+      "no_pair",
+      []
+     ],
+     "gain": [
+      "no_pair",
+      []
+     ],
+     "spread": [
+      "no_pair",
+      []
+     ]
+    }
+   },
+   {
+    "normal": [
+     -2,
+     3
+    ],
+    "distance": "1/32",
+    "numH": 97,
+    "numUseful": 0,
+    "signatures": {
+     "near": [
+      "no_pair",
+      []
+     ],
+     "peak": [
+      "no_pair",
+      []
+     ],
+     "gain": [
+      "no_pair",
+      []
+     ],
+     "spread": [
+      "no_pair",
+      []
+     ]
+    }
+   },
+   {
+    "normal": [
+     -2,
+     3
+    ],
+    "distance": "3/32",
+    "numH": 95,
+    "numUseful": 0,
+    "signatures": {
+     "near": [
+      "no_pair",
+      []
+     ],
+     "peak": [
+      "no_pair",
+      []
+     ],
+     "gain": [
+      "no_pair",
+      []
+     ],
+     "spread": [
+      "no_pair",
+      []
+     ]
+    }
+   },
+   {
+    "normal": [
+     -2,
+     3
+    ],
+    "distance": "5/32",
+    "numH": 95,
+    "numUseful": 0,
+    "signatures": {
+     "near": [
+      "no_pair",
+      []
+     ],
+     "peak": [
+      "no_pair",
+      []
+     ],
+     "gain": [
+      "no_pair",
+      []
+     ],
+     "spread": [
+      "no_pair",
+      []
+     ]
+    }
+   },
+   {
+    "normal": [
+     -1,
+     -3
+    ],
+    "distance": "1/32",
+    "numH": 43,
+    "numUseful": 0,
+    "signatures": {
+     "near": [
+      "no_pair",
+      []
+     ],
+     "peak": [
+      "no_pair",
+      []
+     ],
+     "gain": [
+      "no_pair",
+      []
+     ],
+     "spread": [
+      "no_pair",
+      []
+     ]
+    }
+   },
+   {
+    "normal": [
+     -1,
+     -3
+    ],
+    "distance": "3/32",
+    "numH": 42,
+    "numUseful": 0,
+    "signatures": {
+     "near": [
+      "no_pair",
+      []
+     ],
+     "peak": [
+      "no_pair",
+      []
+     ],
+     "gain": [
+      "no_pair",
+      []
+     ],
+     "spread": [
+      "no_pair",
+      []
+     ]
+    }
+   },
+   {
+    "normal": [
+     -1,
+     -3
+    ],
+    "distance": "5/32",
+    "numH": 42,
+    "numUseful": 0,
+    "signatures": {
+     "near": [
+      "no_pair",
+      []
+     ],
+     "peak": [
+      "no_pair",
+      []
+     ],
+     "gain": [
+      "no_pair",
+      []
+     ],
+     "spread": [
+      "no_pair",
+      []
+     ]
+    }
+   },
+   {
+    "normal": [
+     -1,
+     3
+    ],
+    "distance": "1/32",
+    "numH": 96,
+    "numUseful": 0,
+    "signatures": {
+     "near": [
+      "no_pair",
+      []
+     ],
+     "peak": [
+      "no_pair",
+      []
+     ],
+     "gain": [
+      "no_pair",
+      []
+     ],
+     "spread": [
+      "no_pair",
+      []
+     ]
+    }
+   },
+   {
+    "normal": [
+     -1,
+     3
+    ],
+    "distance": "3/32",
+    "numH": 95,
+    "numUseful": 0,
+    "signatures": {
+     "near": [
+      "no_pair",
+      []
+     ],
+     "peak": [
+      "no_pair",
+      []
+     ],
+     "gain": [
+      "no_pair",
+      []
+     ],
+     "spread": [
+      "no_pair",
+      []
+     ]
+    }
+   },
+   {
+    "normal": [
+     -1,
+     3
+    ],
+    "distance": "5/32",
+    "numH": 93,
+    "numUseful": 0,
+    "signatures": {
+     "near": [
+      "no_pair",
+      []
+     ],
+     "peak": [
+      "no_pair",
+      []
+     ],
+     "gain": [
+      "no_pair",
+      []
+     ],
+     "spread": [
+      "no_pair",
+      []
+     ]
+    }
+   },
+   {
+    "normal": [
+     0,
+     -3
+    ],
+    "distance": "1/32",
+    "numH": 42,
+    "numUseful": 0,
+    "signatures": {
+     "near": [
+      "no_pair",
+      []
+     ],
+     "peak": [
+      "no_pair",
+      []
+     ],
+     "gain": [
+      "no_pair",
+      []
+     ],
+     "spread": [
+      "no_pair",
+      []
+     ]
+    }
+   },
+   {
+    "normal": [
+     0,
+     -3
+    ],
+    "distance": "3/32",
+    "numH": 42,
+    "numUseful": 0,
+    "signatures": {
+     "near": [
+      "no_pair",
+      []
+     ],
+     "peak": [
+      "no_pair",
+      []
+     ],
+     "gain": [
+      "no_pair",
+      []
+     ],
+     "spread": [
+      "no_pair",
+      []
+     ]
+    }
+   },
+   {
+    "normal": [
+     0,
+     -3
+    ],
+    "distance": "5/32",
+    "numH": 42,
+    "numUseful": 0,
+    "signatures": {
+     "near": [
+      "no_pair",
+      []
+     ],
+     "peak": [
+      "no_pair",
+      []
+     ],
+     "gain": [
+      "no_pair",
+      []
+     ],
+     "spread": [
+      "no_pair",
+      []
+     ]
+    }
+   },
+   {
+    "normal": [
+     0,
+     3
+    ],
+    "distance": "1/32",
+    "numH": 98,
+    "numUseful": 0,
+    "signatures": {
+     "near": [
+      "no_pair",
+      []
+     ],
+     "peak": [
+      "no_pair",
+      []
+     ],
+     "gain": [
+      "no_pair",
+      []
+     ],
+     "spread": [
+      "no_pair",
+      []
+     ]
+    }
+   },
+   {
+    "normal": [
+     0,
+     3
+    ],
+    "distance": "3/32",
+    "numH": 93,
+    "numUseful": 0,
+    "signatures": {
+     "near": [
+      "no_pair",
+      []
+     ],
+     "peak": [
+      "no_pair",
+      []
+     ],
+     "gain": [
+      "no_pair",
+      []
+     ],
+     "spread": [
+      "no_pair",
+      []
+     ]
+    }
+   },
+   {
+    "normal": [
+     0,
+     3
+    ],
+    "distance": "5/32",
+    "numH": 90,
+    "numUseful": 0,
+    "signatures": {
+     "near": [
+      "no_pair",
+      []
+     ],
+     "peak": [
+      "no_pair",
+      []
+     ],
+     "gain": [
+      "no_pair",
+      []
+     ],
+     "spread": [
+      "no_pair",
+      []
+     ]
+    }
+   },
+   {
+    "normal": [
+     1,
+     -3
+    ],
+    "distance": "1/32",
+    "numH": 49,
+    "numUseful": 0,
+    "signatures": {
+     "near": [
+      "no_pair",
+      []
+     ],
+     "peak": [
+      "no_pair",
+      []
+     ],
+     "gain": [
+      "no_pair",
+      []
+     ],
+     "spread": [
+      "no_pair",
+      []
+     ]
+    }
+   },
+   {
+    "normal": [
+     1,
+     -3
+    ],
+    "distance": "3/32",
+    "numH": 44,
+    "numUseful": 0,
+    "signatures": {
+     "near": [
+      "no_pair",
+      []
+     ],
+     "peak": [
+      "no_pair",
+      []
+     ],
+     "gain": [
+      "no_pair",
+      []
+     ],
+     "spread": [
+      "no_pair",
+      []
+     ]
+    }
+   },
+   {
+    "normal": [
+     1,
+     -3
+    ],
+    "distance": "5/32",
+    "numH": 42,
+    "numUseful": 0,
+    "signatures": {
+     "near": [
+      "no_pair",
+      []
+     ],
+     "peak": [
+      "no_pair",
+      []
+     ],
+     "gain": [
+      "no_pair",
+      []
+     ],
+     "spread": [
+      "no_pair",
+      []
+     ]
+    }
+   },
+   {
+    "normal": [
+     1,
+     3
+    ],
+    "distance": "1/32",
+    "numH": 101,
+    "numUseful": 0,
+    "signatures": {
+     "near": [
+      "no_pair",
+      []
+     ],
+     "peak": [
+      "no_pair",
+      []
+     ],
+     "gain": [
+      "no_pair",
+      []
+     ],
+     "spread": [
+      "no_pair",
+      []
+     ]
+    }
+   },
+   {
+    "normal": [
+     1,
+     3
+    ],
+    "distance": "3/32",
+    "numH": 94,
+    "numUseful": 0,
+    "signatures": {
+     "near": [
+      "no_pair",
+      []
+     ],
+     "peak": [
+      "no_pair",
+      []
+     ],
+     "gain": [
+      "no_pair",
+      []
+     ],
+     "spread": [
+      "no_pair",
+      []
+     ]
+    }
+   },
+   {
+    "normal": [
+     1,
+     3
+    ],
+    "distance": "5/32",
+    "numH": 91,
+    "numUseful": 0,
+    "signatures": {
+     "near": [
+      "no_pair",
+      []
+     ],
+     "peak": [
+      "no_pair",
+      []
+     ],
+     "gain": [
+      "no_pair",
+      []
+     ],
+     "spread": [
+      "no_pair",
+      []
+     ]
+    }
+   },
+   {
+    "normal": [
+     2,
+     -3
+    ],
+    "distance": "1/32",
+    "numH": 56,
+    "numUseful": 0,
+    "signatures": {
+     "near": [
+      "no_pair",
+      []
+     ],
+     "peak": [
+      "no_pair",
+      []
+     ],
+     "gain": [
+      "no_pair",
+      []
+     ],
+     "spread": [
+      "no_pair",
+      []
+     ]
+    }
+   },
+   {
+    "normal": [
+     2,
+     -3
+    ],
+    "distance": "3/32",
+    "numH": 50,
+    "numUseful": 0,
+    "signatures": {
+     "near": [
+      "no_pair",
+      []
+     ],
+     "peak": [
+      "no_pair",
+      []
+     ],
+     "gain": [
+      "no_pair",
+      []
+     ],
+     "spread": [
+      "no_pair",
+      []
+     ]
+    }
+   },
+   {
+    "normal": [
+     2,
+     -3
+    ],
+    "distance": "5/32",
+    "numH": 46,
+    "numUseful": 0,
+    "signatures": {
+     "near": [
+      "no_pair",
+      []
+     ],
+     "peak": [
+      "no_pair",
+      []
+     ],
+     "gain": [
+      "no_pair",
+      []
+     ],
+     "spread": [
+      "no_pair",
+      []
+     ]
+    }
+   },
+   {
+    "normal": [
+     2,
+     3
+    ],
+    "distance": "1/32",
+    "numH": 105,
+    "numUseful": 0,
+    "signatures": {
+     "near": [
+      "no_pair",
+      []
+     ],
+     "peak": [
+      "no_pair",
+      []
+     ],
+     "gain": [
+      "no_pair",
+      []
+     ],
+     "spread": [
+      "no_pair",
+      []
+     ]
+    }
+   },
+   {
+    "normal": [
+     2,
+     3
+    ],
+    "distance": "3/32",
+    "numH": 99,
+    "numUseful": 0,
+    "signatures": {
+     "near": [
+      "no_pair",
+      []
+     ],
+     "peak": [
+      "no_pair",
+      []
+     ],
+     "gain": [
+      "no_pair",
+      []
+     ],
+     "spread": [
+      "no_pair",
+      []
+     ]
+    }
+   },
+   {
+    "normal": [
+     2,
+     3
+    ],
+    "distance": "5/32",
+    "numH": 95,
+    "numUseful": 0,
+    "signatures": {
+     "near": [
+      "no_pair",
+      []
+     ],
+     "peak": [
+      "no_pair",
+      []
+     ],
+     "gain": [
+      "no_pair",
+      []
+     ],
+     "spread": [
+      "no_pair",
+      []
+     ]
+    }
+   },
+   {
+    "normal": [
+     3,
+     -3
+    ],
+    "distance": "1/32",
+    "numH": 60,
+    "numUseful": 0,
+    "signatures": {
+     "near": [
+      "no_pair",
+      []
+     ],
+     "peak": [
+      "no_pair",
+      []
+     ],
+     "gain": [
+      "no_pair",
+      []
+     ],
+     "spread": [
+      "no_pair",
+      []
+     ]
+    }
+   },
+   {
+    "normal": [
+     3,
+     -3
+    ],
+    "distance": "3/32",
+    "numH": 57,
+    "numUseful": 0,
+    "signatures": {
+     "near": [
+      "no_pair",
+      []
+     ],
+     "peak": [
+      "no_pair",
+      []
+     ],
+     "gain": [
+      "no_pair",
+      []
+     ],
+     "spread": [
+      "no_pair",
+      []
+     ]
+    }
+   },
+   {
+    "normal": [
+     3,
+     -3
+    ],
+    "distance": "5/32",
+    "numH": 52,
+    "numUseful": 0,
+    "signatures": {
+     "near": [
+      "no_pair",
+      []
+     ],
+     "peak": [
+      "no_pair",
+      []
+     ],
+     "gain": [
+      "no_pair",
+      []
+     ],
+     "spread": [
+      "no_pair",
+      []
+     ]
+    }
+   },
+   {
+    "normal": [
+     3,
+     -2
+    ],
+    "distance": "1/32",
+    "numH": 60,
+    "numUseful": 0,
+    "signatures": {
+     "near": [
+      "no_pair",
+      []
+     ],
+     "peak": [
+      "no_pair",
+      []
+     ],
+     "gain": [
+      "no_pair",
+      []
+     ],
+     "spread": [
+      "no_pair",
+      []
+     ]
+    }
+   },
+   {
+    "normal": [
+     3,
+     -2
+    ],
+    "distance": "3/32",
+    "numH": 57,
+    "numUseful": 0,
+    "signatures": {
+     "near": [
+      "no_pair",
+      []
+     ],
+     "peak": [
+      "no_pair",
+      []
+     ],
+     "gain": [
+      "no_pair",
+      []
+     ],
+     "spread": [
+      "no_pair",
+      []
+     ]
+    }
+   },
+   {
+    "normal": [
+     3,
+     -2
+    ],
+    "distance": "5/32",
+    "numH": 54,
+    "numUseful": 0,
+    "signatures": {
+     "near": [
+      "no_pair",
+      []
+     ],
+     "peak": [
+      "no_pair",
+      []
+     ],
+     "gain": [
+      "no_pair",
+      []
+     ],
+     "spread": [
+      "no_pair",
+      []
+     ]
+    }
+   },
+   {
+    "normal": [
+     3,
+     -1
+    ],
+    "distance": "1/32",
+    "numH": 66,
+    "numUseful": 0,
+    "signatures": {
+     "near": [
+      "no_pair",
+      []
+     ],
+     "peak": [
+      "no_pair",
+      []
+     ],
+     "gain": [
+      "no_pair",
+      []
+     ],
+     "spread": [
+      "no_pair",
+      []
+     ]
+    }
+   },
+   {
+    "normal": [
+     3,
+     -1
+    ],
+    "distance": "3/32",
+    "numH": 59,
+    "numUseful": 0,
+    "signatures": {
+     "near": [
+      "no_pair",
+      []
+     ],
+     "peak": [
+      "no_pair",
+      []
+     ],
+     "gain": [
+      "no_pair",
+      []
+     ],
+     "spread": [
+      "no_pair",
+      []
+     ]
+    }
+   },
+   {
+    "normal": [
+     3,
+     -1
+    ],
+    "distance": "5/32",
+    "numH": 54,
+    "numUseful": 0,
+    "signatures": {
+     "near": [
+      "no_pair",
+      []
+     ],
+     "peak": [
+      "no_pair",
+      []
+     ],
+     "gain": [
+      "no_pair",
+      []
+     ],
+     "spread": [
+      "no_pair",
+      []
+     ]
+    }
+   },
+   {
+    "normal": [
+     3,
+     0
+    ],
+    "distance": "1/32",
+    "numH": 78,
+    "numUseful": 0,
+    "signatures": {
+     "near": [
+      "no_pair",
+      []
+     ],
+     "peak": [
+      "no_pair",
+      []
+     ],
+     "gain": [
+      "no_pair",
+      []
+     ],
+     "spread": [
+      "no_pair",
+      []
+     ]
+    }
+   },
+   {
+    "normal": [
+     3,
+     0
+    ],
+    "distance": "3/32",
+    "numH": 72,
+    "numUseful": 0,
+    "signatures": {
+     "near": [
+      "no_pair",
+      []
+     ],
+     "peak": [
+      "no_pair",
+      []
+     ],
+     "gain": [
+      "no_pair",
+      []
+     ],
+     "spread": [
+      "no_pair",
+      []
+     ]
+    }
+   },
+   {
+    "normal": [
+     3,
+     0
+    ],
+    "distance": "5/32",
+    "numH": 66,
+    "numUseful": 0,
+    "signatures": {
+     "near": [
+      "no_pair",
+      []
+     ],
+     "peak": [
+      "no_pair",
+      []
+     ],
+     "gain": [
+      "no_pair",
+      []
+     ],
+     "spread": [
+      "no_pair",
+      []
+     ]
+    }
+   },
+   {
+    "normal": [
+     3,
+     1
+    ],
+    "distance": "1/32",
+    "numH": 90,
+    "numUseful": 0,
+    "signatures": {
+     "near": [
+      "no_pair",
+      []
+     ],
+     "peak": [
+      "no_pair",
+      []
+     ],
+     "gain": [
+      "no_pair",
+      []
+     ],
+     "spread": [
+      "no_pair",
+      []
+     ]
+    }
+   },
+   {
+    "normal": [
+     3,
+     1
+    ],
+    "distance": "3/32",
+    "numH": 84,
+    "numUseful": 0,
+    "signatures": {
+     "near": [
+      "no_pair",
+      []
+     ],
+     "peak": [
+      "no_pair",
+      []
+     ],
+     "gain": [
+      "no_pair",
+      []
+     ],
+     "spread": [
+      "no_pair",
+      []
+     ]
+    }
+   },
+   {
+    "normal": [
+     3,
+     1
+    ],
+    "distance": "5/32",
+    "numH": 78,
+    "numUseful": 0,
+    "signatures": {
+     "near": [
+      "no_pair",
+      []
+     ],
+     "peak": [
+      "no_pair",
+      []
+     ],
+     "gain": [
+      "no_pair",
+      []
+     ],
+     "spread": [
+      "no_pair",
+      []
+     ]
+    }
+   },
+   {
+    "normal": [
+     3,
+     2
+    ],
+    "distance": "1/32",
+    "numH": 103,
+    "numUseful": 0,
+    "signatures": {
+     "near": [
+      "no_pair",
+      []
+     ],
+     "peak": [
+      "no_pair",
+      []
+     ],
+     "gain": [
+      "no_pair",
+      []
+     ],
+     "spread": [
+      "no_pair",
+      []
+     ]
+    }
+   },
+   {
+    "normal": [
+     3,
+     2
+    ],
+    "distance": "3/32",
+    "numH": 97,
+    "numUseful": 0,
+    "signatures": {
+     "near": [
+      "no_pair",
+      []
+     ],
+     "peak": [
+      "no_pair",
+      []
+     ],
+     "gain": [
+      "no_pair",
+      []
+     ],
+     "spread": [
+      "no_pair",
+      []
+     ]
+    }
+   },
+   {
+    "normal": [
+     3,
+     2
+    ],
+    "distance": "5/32",
+    "numH": 91,
+    "numUseful": 0,
+    "signatures": {
+     "near": [
+      "no_pair",
+      []
+     ],
+     "peak": [
+      "no_pair",
+      []
+     ],
+     "gain": [
+      "no_pair",
+      []
+     ],
+     "spread": [
+      "no_pair",
+      []
+     ]
+    }
+   },
+   {
+    "normal": [
+     3,
+     3
+    ],
+    "distance": "1/32",
+    "numH": 106,
+    "numUseful": 0,
+    "signatures": {
+     "near": [
+      "no_pair",
+      []
+     ],
+     "peak": [
+      "no_pair",
+      []
+     ],
+     "gain": [
+      "no_pair",
+      []
+     ],
+     "spread": [
+      "no_pair",
+      []
+     ]
+    }
+   },
+   {
+    "normal": [
+     3,
+     3
+    ],
+    "distance": "3/32",
+    "numH": 102,
+    "numUseful": 0,
+    "signatures": {
+     "near": [
+      "no_pair",
+      []
+     ],
+     "peak": [
+      "no_pair",
+      []
+     ],
+     "gain": [
+      "no_pair",
+      []
+     ],
+     "spread": [
+      "no_pair",
+      []
+     ]
+    }
+   },
+   {
+    "normal": [
+     3,
+     3
+    ],
+    "distance": "5/32",
+    "numH": 98,
+    "numUseful": 0,
+    "signatures": {
+     "near": [
+      "no_pair",
+      []
+     ],
+     "peak": [
+      "no_pair",
+      []
+     ],
+     "gain": [
+      "no_pair",
+      []
+     ],
+     "spread": [
+      "no_pair",
+      []
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "rho": 6250,
+  "candidate_size": 0,
+  "outcomes": [
+   [
+    "gain",
+    "calls",
+    0
+   ],
+   [
+    "gain",
+    "no_pair",
+    72
+   ],
+   [
+    "near",
+    "calls",
+    0
+   ],
+   [
+    "near",
+    "no_pair",
+    72
+   ],
+   [
+    "peak",
+    "calls",
+    0
+   ],
+   [
+    "peak",
+    "no_pair",
+    72
+   ],
+   [
+    "spread",
+    "calls",
+    0
+   ],
+   [
+    "spread",
+    "no_pair",
+    72
+   ]
+  ],
+  "cases": [
+   {
+    "normal": [
+     -3,
+     -3
+    ],
+    "distance": "1/32",
+    "numH": 10,
+    "numUseful": 0,
+    "signatures": {
+     "near": [
+      "no_pair",
+      []
+     ],
+     "peak": [
+      "no_pair",
+      []
+     ],
+     "gain": [
+      "no_pair",
+      []
+     ],
+     "spread": [
+      "no_pair",
+      []
+     ]
+    }
+   },
+   {
+    "normal": [
+     -3,
+     -3
+    ],
+    "distance": "3/32",
+    "numH": 10,
+    "numUseful": 0,
+    "signatures": {
+     "near": [
+      "no_pair",
+      []
+     ],
+     "peak": [
+      "no_pair",
+      []
+     ],
+     "gain": [
+      "no_pair",
+      []
+     ],
+     "spread": [
+      "no_pair",
+      []
+     ]
+    }
+   },
+   {
+    "normal": [
+     -3,
+     -3
+    ],
+    "distance": "5/32",
+    "numH": 10,
+    "numUseful": 0,
+    "signatures": {
+     "near": [
+      "no_pair",
+      []
+     ],
+     "peak": [
+      "no_pair",
+      []
+     ],
+     "gain": [
+      "no_pair",
+      []
+     ],
+     "spread": [
+      "no_pair",
+      []
+     ]
+    }
+   },
+   {
+    "normal": [
+     -3,
+     -2
+    ],
+    "distance": "1/32",
+    "numH": 10,
+    "numUseful": 0,
+    "signatures": {
+     "near": [
+      "no_pair",
+      []
+     ],
+     "peak": [
+      "no_pair",
+      []
+     ],
+     "gain": [
+      "no_pair",
+      []
+     ],
+     "spread": [
+      "no_pair",
+      []
+     ]
+    }
+   },
+   {
+    "normal": [
+     -3,
+     -2
+    ],
+    "distance": "3/32",
+    "numH": 10,
+    "numUseful": 0,
+    "signatures": {
+     "near": [
+      "no_pair",
+      []
+     ],
+     "peak": [
+      "no_pair",
+      []
+     ],
+     "gain": [
+      "no_pair",
+      []
+     ],
+     "spread": [
+      "no_pair",
+      []
+     ]
+    }
+   },
+   {
+    "normal": [
+     -3,
+     -2
+    ],
+    "distance": "5/32",
+    "numH": 10,
+    "numUseful": 0,
+    "signatures": {
+     "near": [
+      "no_pair",
+      []
+     ],
+     "peak": [
+      "no_pair",
+      []
+     ],
+     "gain": [
+      "no_pair",
+      []
+     ],
+     "spread": [
+      "no_pair",
+      []
+     ]
+    }
+   },
+   {
+    "normal": [
+     -3,
+     -1
+    ],
+    "distance": "1/32",
+    "numH": 10,
+    "numUseful": 0,
+    "signatures": {
+     "near": [
+      "no_pair",
+      []
+     ],
+     "peak": [
+      "no_pair",
+      []
+     ],
+     "gain": [
+      "no_pair",
+      []
+     ],
+     "spread": [
+      "no_pair",
+      []
+     ]
+    }
+   },
+   {
+    "normal": [
+     -3,
+     -1
+    ],
+    "distance": "3/32",
+    "numH": 10,
+    "numUseful": 0,
+    "signatures": {
+     "near": [
+      "no_pair",
+      []
+     ],
+     "peak": [
+      "no_pair",
+      []
+     ],
+     "gain": [
+      "no_pair",
+      []
+     ],
+     "spread": [
+      "no_pair",
+      []
+     ]
+    }
+   },
+   {
+    "normal": [
+     -3,
+     -1
+    ],
+    "distance": "5/32",
+    "numH": 10,
+    "numUseful": 0,
+    "signatures": {
+     "near": [
+      "no_pair",
+      []
+     ],
+     "peak": [
+      "no_pair",
+      []
+     ],
+     "gain": [
+      "no_pair",
+      []
+     ],
+     "spread": [
+      "no_pair",
+      []
+     ]
+    }
+   },
+   {
+    "normal": [
+     -3,
+     0
+    ],
+    "distance": "1/32",
+    "numH": 16,
+    "numUseful": 0,
+    "signatures": {
+     "near": [
+      "no_pair",
+      []
+     ],
+     "peak": [
+      "no_pair",
+      []
+     ],
+     "gain": [
+      "no_pair",
+      []
+     ],
+     "spread": [
+      "no_pair",
+      []
+     ]
+    }
+   },
+   {
+    "normal": [
+     -3,
+     0
+    ],
+    "distance": "3/32",
+    "numH": 15,
+    "numUseful": 0,
+    "signatures": {
+     "near": [
+      "no_pair",
+      []
+     ],
+     "peak": [
+      "no_pair",
+      []
+     ],
+     "gain": [
+      "no_pair",
+      []
+     ],
+     "spread": [
+      "no_pair",
+      []
+     ]
+    }
+   },
+   {
+    "normal": [
+     -3,
+     0
+    ],
+    "distance": "5/32",
+    "numH": 13,
+    "numUseful": 0,
+    "signatures": {
+     "near": [
+      "no_pair",
+      []
+     ],
+     "peak": [
+      "no_pair",
+      []
+     ],
+     "gain": [
+      "no_pair",
+      []
+     ],
+     "spread": [
+      "no_pair",
+      []
+     ]
+    }
+   },
+   {
+    "normal": [
+     -3,
+     1
+    ],
+    "distance": "1/32",
+    "numH": 19,
+    "numUseful": 0,
+    "signatures": {
+     "near": [
+      "no_pair",
+      []
+     ],
+     "peak": [
+      "no_pair",
+      []
+     ],
+     "gain": [
+      "no_pair",
+      []
+     ],
+     "spread": [
+      "no_pair",
+      []
+     ]
+    }
+   },
+   {
+    "normal": [
+     -3,
+     1
+    ],
+    "distance": "3/32",
+    "numH": 18,
+    "numUseful": 0,
+    "signatures": {
+     "near": [
+      "no_pair",
+      []
+     ],
+     "peak": [
+      "no_pair",
+      []
+     ],
+     "gain": [
+      "no_pair",
+      []
+     ],
+     "spread": [
+      "no_pair",
+      []
+     ]
+    }
+   },
+   {
+    "normal": [
+     -3,
+     1
+    ],
+    "distance": "5/32",
+    "numH": 17,
+    "numUseful": 0,
+    "signatures": {
+     "near": [
+      "no_pair",
+      []
+     ],
+     "peak": [
+      "no_pair",
+      []
+     ],
+     "gain": [
+      "no_pair",
+      []
+     ],
+     "spread": [
+      "no_pair",
+      []
+     ]
+    }
+   },
+   {
+    "normal": [
+     -3,
+     2
+    ],
+    "distance": "1/32",
+    "numH": 23,
+    "numUseful": 0,
+    "signatures": {
+     "near": [
+      "no_pair",
+      []
+     ],
+     "peak": [
+      "no_pair",
+      []
+     ],
+     "gain": [
+      "no_pair",
+      []
+     ],
+     "spread": [
+      "no_pair",
+      []
+     ]
+    }
+   },
+   {
+    "normal": [
+     -3,
+     2
+    ],
+    "distance": "3/32",
+    "numH": 22,
+    "numUseful": 0,
+    "signatures": {
+     "near": [
+      "no_pair",
+      []
+     ],
+     "peak": [
+      "no_pair",
+      []
+     ],
+     "gain": [
+      "no_pair",
+      []
+     ],
+     "spread": [
+      "no_pair",
+      []
+     ]
+    }
+   },
+   {
+    "normal": [
+     -3,
+     2
+    ],
+    "distance": "5/32",
+    "numH": 21,
+    "numUseful": 0,
+    "signatures": {
+     "near": [
+      "no_pair",
+      []
+     ],
+     "peak": [
+      "no_pair",
+      []
+     ],
+     "gain": [
+      "no_pair",
+      []
+     ],
+     "spread": [
+      "no_pair",
+      []
+     ]
+    }
+   },
+   {
+    "normal": [
+     -3,
+     3
+    ],
+    "distance": "1/32",
+    "numH": 30,
+    "numUseful": 0,
+    "signatures": {
+     "near": [
+      "no_pair",
+      []
+     ],
+     "peak": [
+      "no_pair",
+      []
+     ],
+     "gain": [
+      "no_pair",
+      []
+     ],
+     "spread": [
+      "no_pair",
+      []
+     ]
+    }
+   },
+   {
+    "normal": [
+     -3,
+     3
+    ],
+    "distance": "3/32",
+    "numH": 29,
+    "numUseful": 0,
+    "signatures": {
+     "near": [
+      "no_pair",
+      []
+     ],
+     "peak": [
+      "no_pair",
+      []
+     ],
+     "gain": [
+      "no_pair",
+      []
+     ],
+     "spread": [
+      "no_pair",
+      []
+     ]
+    }
+   },
+   {
+    "normal": [
+     -3,
+     3
+    ],
+    "distance": "5/32",
+    "numH": 27,
+    "numUseful": 0,
+    "signatures": {
+     "near": [
+      "no_pair",
+      []
+     ],
+     "peak": [
+      "no_pair",
+      []
+     ],
+     "gain": [
+      "no_pair",
+      []
+     ],
+     "spread": [
+      "no_pair",
+      []
+     ]
+    }
+   },
+   {
+    "normal": [
+     -2,
+     -3
+    ],
+    "distance": "1/32",
+    "numH": 10,
+    "numUseful": 0,
+    "signatures": {
+     "near": [
+      "no_pair",
+      []
+     ],
+     "peak": [
+      "no_pair",
+      []
+     ],
+     "gain": [
+      "no_pair",
+      []
+     ],
+     "spread": [
+      "no_pair",
+      []
+     ]
+    }
+   },
+   {
+    "normal": [
+     -2,
+     -3
+    ],
+    "distance": "3/32",
+    "numH": 10,
+    "numUseful": 0,
+    "signatures": {
+     "near": [
+      "no_pair",
+      []
+     ],
+     "peak": [
+      "no_pair",
+      []
+     ],
+     "gain": [
+      "no_pair",
+      []
+     ],
+     "spread": [
+      "no_pair",
+      []
+     ]
+    }
+   },
+   {
+    "normal": [
+     -2,
+     -3
+    ],
+    "distance": "5/32",
+    "numH": 10,
+    "numUseful": 0,
+    "signatures": {
+     "near": [
+      "no_pair",
+      []
+     ],
+     "peak": [
+      "no_pair",
+      []
+     ],
+     "gain": [
+      "no_pair",
+      []
+     ],
+     "spread": [
+      "no_pair",
+      []
+     ]
+    }
+   },
+   {
+    "normal": [
+     -2,
+     3
+    ],
+    "distance": "1/32",
+    "numH": 31,
+    "numUseful": 0,
+    "signatures": {
+     "near": [
+      "no_pair",
+      []
+     ],
+     "peak": [
+      "no_pair",
+      []
+     ],
+     "gain": [
+      "no_pair",
+      []
+     ],
+     "spread": [
+      "no_pair",
+      []
+     ]
+    }
+   },
+   {
+    "normal": [
+     -2,
+     3
+    ],
+    "distance": "3/32",
+    "numH": 31,
+    "numUseful": 0,
+    "signatures": {
+     "near": [
+      "no_pair",
+      []
+     ],
+     "peak": [
+      "no_pair",
+      []
+     ],
+     "gain": [
+      "no_pair",
+      []
+     ],
+     "spread": [
+      "no_pair",
+      []
+     ]
+    }
+   },
+   {
+    "normal": [
+     -2,
+     3
+    ],
+    "distance": "5/32",
+    "numH": 30,
+    "numUseful": 0,
+    "signatures": {
+     "near": [
+      "no_pair",
+      []
+     ],
+     "peak": [
+      "no_pair",
+      []
+     ],
+     "gain": [
+      "no_pair",
+      []
+     ],
+     "spread": [
+      "no_pair",
+      []
+     ]
+    }
+   },
+   {
+    "normal": [
+     -1,
+     -3
+    ],
+    "distance": "1/32",
+    "numH": 10,
+    "numUseful": 0,
+    "signatures": {
+     "near": [
+      "no_pair",
+      []
+     ],
+     "peak": [
+      "no_pair",
+      []
+     ],
+     "gain": [
+      "no_pair",
+      []
+     ],
+     "spread": [
+      "no_pair",
+      []
+     ]
+    }
+   },
+   {
+    "normal": [
+     -1,
+     -3
+    ],
+    "distance": "3/32",
+    "numH": 10,
+    "numUseful": 0,
+    "signatures": {
+     "near": [
+      "no_pair",
+      []
+     ],
+     "peak": [
+      "no_pair",
+      []
+     ],
+     "gain": [
+      "no_pair",
+      []
+     ],
+     "spread": [
+      "no_pair",
+      []
+     ]
+    }
+   },
+   {
+    "normal": [
+     -1,
+     -3
+    ],
+    "distance": "5/32",
+    "numH": 10,
+    "numUseful": 0,
+    "signatures": {
+     "near": [
+      "no_pair",
+      []
+     ],
+     "peak": [
+      "no_pair",
+      []
+     ],
+     "gain": [
+      "no_pair",
+      []
+     ],
+     "spread": [
+      "no_pair",
+      []
+     ]
+    }
+   },
+   {
+    "normal": [
+     -1,
+     3
+    ],
+    "distance": "1/32",
+    "numH": 31,
+    "numUseful": 0,
+    "signatures": {
+     "near": [
+      "no_pair",
+      []
+     ],
+     "peak": [
+      "no_pair",
+      []
+     ],
+     "gain": [
+      "no_pair",
+      []
+     ],
+     "spread": [
+      "no_pair",
+      []
+     ]
+    }
+   },
+   {
+    "normal": [
+     -1,
+     3
+    ],
+    "distance": "3/32",
+    "numH": 31,
+    "numUseful": 0,
+    "signatures": {
+     "near": [
+      "no_pair",
+      []
+     ],
+     "peak": [
+      "no_pair",
+      []
+     ],
+     "gain": [
+      "no_pair",
+      []
+     ],
+     "spread": [
+      "no_pair",
+      []
+     ]
+    }
+   },
+   {
+    "normal": [
+     -1,
+     3
+    ],
+    "distance": "5/32",
+    "numH": 31,
+    "numUseful": 0,
+    "signatures": {
+     "near": [
+      "no_pair",
+      []
+     ],
+     "peak": [
+      "no_pair",
+      []
+     ],
+     "gain": [
+      "no_pair",
+      []
+     ],
+     "spread": [
+      "no_pair",
+      []
+     ]
+    }
+   },
+   {
+    "normal": [
+     0,
+     -3
+    ],
+    "distance": "1/32",
+    "numH": 10,
+    "numUseful": 0,
+    "signatures": {
+     "near": [
+      "no_pair",
+      []
+     ],
+     "peak": [
+      "no_pair",
+      []
+     ],
+     "gain": [
+      "no_pair",
+      []
+     ],
+     "spread": [
+      "no_pair",
+      []
+     ]
+    }
+   },
+   {
+    "normal": [
+     0,
+     -3
+    ],
+    "distance": "3/32",
+    "numH": 10,
+    "numUseful": 0,
+    "signatures": {
+     "near": [
+      "no_pair",
+      []
+     ],
+     "peak": [
+      "no_pair",
+      []
+     ],
+     "gain": [
+      "no_pair",
+      []
+     ],
+     "spread": [
+      "no_pair",
+      []
+     ]
+    }
+   },
+   {
+    "normal": [
+     0,
+     -3
+    ],
+    "distance": "5/32",
+    "numH": 10,
+    "numUseful": 0,
+    "signatures": {
+     "near": [
+      "no_pair",
+      []
+     ],
+     "peak": [
+      "no_pair",
+      []
+     ],
+     "gain": [
+      "no_pair",
+      []
+     ],
+     "spread": [
+      "no_pair",
+      []
+     ]
+    }
+   },
+   {
+    "normal": [
+     0,
+     3
+    ],
+    "distance": "1/32",
+    "numH": 34,
+    "numUseful": 0,
+    "signatures": {
+     "near": [
+      "no_pair",
+      []
+     ],
+     "peak": [
+      "no_pair",
+      []
+     ],
+     "gain": [
+      "no_pair",
+      []
+     ],
+     "spread": [
+      "no_pair",
+      []
+     ]
+    }
+   },
+   {
+    "normal": [
+     0,
+     3
+    ],
+    "distance": "3/32",
+    "numH": 32,
+    "numUseful": 0,
+    "signatures": {
+     "near": [
+      "no_pair",
+      []
+     ],
+     "peak": [
+      "no_pair",
+      []
+     ],
+     "gain": [
+      "no_pair",
+      []
+     ],
+     "spread": [
+      "no_pair",
+      []
+     ]
+    }
+   },
+   {
+    "normal": [
+     0,
+     3
+    ],
+    "distance": "5/32",
+    "numH": 31,
+    "numUseful": 0,
+    "signatures": {
+     "near": [
+      "no_pair",
+      []
+     ],
+     "peak": [
+      "no_pair",
+      []
+     ],
+     "gain": [
+      "no_pair",
+      []
+     ],
+     "spread": [
+      "no_pair",
+      []
+     ]
+    }
+   },
+   {
+    "normal": [
+     1,
+     -3
+    ],
+    "distance": "1/32",
+    "numH": 11,
+    "numUseful": 0,
+    "signatures": {
+     "near": [
+      "no_pair",
+      []
+     ],
+     "peak": [
+      "no_pair",
+      []
+     ],
+     "gain": [
+      "no_pair",
+      []
+     ],
+     "spread": [
+      "no_pair",
+      []
+     ]
+    }
+   },
+   {
+    "normal": [
+     1,
+     -3
+    ],
+    "distance": "3/32",
+    "numH": 10,
+    "numUseful": 0,
+    "signatures": {
+     "near": [
+      "no_pair",
+      []
+     ],
+     "peak": [
+      "no_pair",
+      []
+     ],
+     "gain": [
+      "no_pair",
+      []
+     ],
+     "spread": [
+      "no_pair",
+      []
+     ]
+    }
+   },
+   {
+    "normal": [
+     1,
+     -3
+    ],
+    "distance": "5/32",
+    "numH": 10,
+    "numUseful": 0,
+    "signatures": {
+     "near": [
+      "no_pair",
+      []
+     ],
+     "peak": [
+      "no_pair",
+      []
+     ],
+     "gain": [
+      "no_pair",
+      []
+     ],
+     "spread": [
+      "no_pair",
+      []
+     ]
+    }
+   },
+   {
+    "normal": [
+     1,
+     3
+    ],
+    "distance": "1/32",
+    "numH": 38,
+    "numUseful": 0,
+    "signatures": {
+     "near": [
+      "no_pair",
+      []
+     ],
+     "peak": [
+      "no_pair",
+      []
+     ],
+     "gain": [
+      "no_pair",
+      []
+     ],
+     "spread": [
+      "no_pair",
+      []
+     ]
+    }
+   },
+   {
+    "normal": [
+     1,
+     3
+    ],
+    "distance": "3/32",
+    "numH": 35,
+    "numUseful": 0,
+    "signatures": {
+     "near": [
+      "no_pair",
+      []
+     ],
+     "peak": [
+      "no_pair",
+      []
+     ],
+     "gain": [
+      "no_pair",
+      []
+     ],
+     "spread": [
+      "no_pair",
+      []
+     ]
+    }
+   },
+   {
+    "normal": [
+     1,
+     3
+    ],
+    "distance": "5/32",
+    "numH": 33,
+    "numUseful": 0,
+    "signatures": {
+     "near": [
+      "no_pair",
+      []
+     ],
+     "peak": [
+      "no_pair",
+      []
+     ],
+     "gain": [
+      "no_pair",
+      []
+     ],
+     "spread": [
+      "no_pair",
+      []
+     ]
+    }
+   },
+   {
+    "normal": [
+     2,
+     -3
+    ],
+    "distance": "1/32",
+    "numH": 17,
+    "numUseful": 0,
+    "signatures": {
+     "near": [
+      "no_pair",
+      []
+     ],
+     "peak": [
+      "no_pair",
+      []
+     ],
+     "gain": [
+      "no_pair",
+      []
+     ],
+     "spread": [
+      "no_pair",
+      []
+     ]
+    }
+   },
+   {
+    "normal": [
+     2,
+     -3
+    ],
+    "distance": "3/32",
+    "numH": 13,
+    "numUseful": 0,
+    "signatures": {
+     "near": [
+      "no_pair",
+      []
+     ],
+     "peak": [
+      "no_pair",
+      []
+     ],
+     "gain": [
+      "no_pair",
+      []
+     ],
+     "spread": [
+      "no_pair",
+      []
+     ]
+    }
+   },
+   {
+    "normal": [
+     2,
+     -3
+    ],
+    "distance": "5/32",
+    "numH": 11,
+    "numUseful": 0,
+    "signatures": {
+     "near": [
+      "no_pair",
+      []
+     ],
+     "peak": [
+      "no_pair",
+      []
+     ],
+     "gain": [
+      "no_pair",
+      []
+     ],
+     "spread": [
+      "no_pair",
+      []
+     ]
+    }
+   },
+   {
+    "normal": [
+     2,
+     3
+    ],
+    "distance": "1/32",
+    "numH": 41,
+    "numUseful": 0,
+    "signatures": {
+     "near": [
+      "no_pair",
+      []
+     ],
+     "peak": [
+      "no_pair",
+      []
+     ],
+     "gain": [
+      "no_pair",
+      []
+     ],
+     "spread": [
+      "no_pair",
+      []
+     ]
+    }
+   },
+   {
+    "normal": [
+     2,
+     3
+    ],
+    "distance": "3/32",
+    "numH": 39,
+    "numUseful": 0,
+    "signatures": {
+     "near": [
+      "no_pair",
+      []
+     ],
+     "peak": [
+      "no_pair",
+      []
+     ],
+     "gain": [
+      "no_pair",
+      []
+     ],
+     "spread": [
+      "no_pair",
+      []
+     ]
+    }
+   },
+   {
+    "normal": [
+     2,
+     3
+    ],
+    "distance": "5/32",
+    "numH": 37,
+    "numUseful": 0,
+    "signatures": {
+     "near": [
+      "no_pair",
+      []
+     ],
+     "peak": [
+      "no_pair",
+      []
+     ],
+     "gain": [
+      "no_pair",
+      []
+     ],
+     "spread": [
+      "no_pair",
+      []
+     ]
+    }
+   },
+   {
+    "normal": [
+     3,
+     -3
+    ],
+    "distance": "1/32",
+    "numH": 21,
+    "numUseful": 0,
+    "signatures": {
+     "near": [
+      "no_pair",
+      []
+     ],
+     "peak": [
+      "no_pair",
+      []
+     ],
+     "gain": [
+      "no_pair",
+      []
+     ],
+     "spread": [
+      "no_pair",
+      []
+     ]
+    }
+   },
+   {
+    "normal": [
+     3,
+     -3
+    ],
+    "distance": "3/32",
+    "numH": 20,
+    "numUseful": 0,
+    "signatures": {
+     "near": [
+      "no_pair",
+      []
+     ],
+     "peak": [
+      "no_pair",
+      []
+     ],
+     "gain": [
+      "no_pair",
+      []
+     ],
+     "spread": [
+      "no_pair",
+      []
+     ]
+    }
+   },
+   {
+    "normal": [
+     3,
+     -3
+    ],
+    "distance": "5/32",
+    "numH": 16,
+    "numUseful": 0,
+    "signatures": {
+     "near": [
+      "no_pair",
+      []
+     ],
+     "peak": [
+      "no_pair",
+      []
+     ],
+     "gain": [
+      "no_pair",
+      []
+     ],
+     "spread": [
+      "no_pair",
+      []
+     ]
+    }
+   },
+   {
+    "normal": [
+     3,
+     -2
+    ],
+    "distance": "1/32",
+    "numH": 21,
+    "numUseful": 0,
+    "signatures": {
+     "near": [
+      "no_pair",
+      []
+     ],
+     "peak": [
+      "no_pair",
+      []
+     ],
+     "gain": [
+      "no_pair",
+      []
+     ],
+     "spread": [
+      "no_pair",
+      []
+     ]
+    }
+   },
+   {
+    "normal": [
+     3,
+     -2
+    ],
+    "distance": "3/32",
+    "numH": 20,
+    "numUseful": 0,
+    "signatures": {
+     "near": [
+      "no_pair",
+      []
+     ],
+     "peak": [
+      "no_pair",
+      []
+     ],
+     "gain": [
+      "no_pair",
+      []
+     ],
+     "spread": [
+      "no_pair",
+      []
+     ]
+    }
+   },
+   {
+    "normal": [
+     3,
+     -2
+    ],
+    "distance": "5/32",
+    "numH": 18,
+    "numUseful": 0,
+    "signatures": {
+     "near": [
+      "no_pair",
+      []
+     ],
+     "peak": [
+      "no_pair",
+      []
+     ],
+     "gain": [
+      "no_pair",
+      []
+     ],
+     "spread": [
+      "no_pair",
+      []
+     ]
+    }
+   },
+   {
+    "normal": [
+     3,
+     -1
+    ],
+    "distance": "1/32",
+    "numH": 27,
+    "numUseful": 0,
+    "signatures": {
+     "near": [
+      "no_pair",
+      []
+     ],
+     "peak": [
+      "no_pair",
+      []
+     ],
+     "gain": [
+      "no_pair",
+      []
+     ],
+     "spread": [
+      "no_pair",
+      []
+     ]
+    }
+   },
+   {
+    "normal": [
+     3,
+     -1
+    ],
+    "distance": "3/32",
+    "numH": 23,
+    "numUseful": 0,
+    "signatures": {
+     "near": [
+      "no_pair",
+      []
+     ],
+     "peak": [
+      "no_pair",
+      []
+     ],
+     "gain": [
+      "no_pair",
+      []
+     ],
+     "spread": [
+      "no_pair",
+      []
+     ]
+    }
+   },
+   {
+    "normal": [
+     3,
+     -1
+    ],
+    "distance": "5/32",
+    "numH": 19,
+    "numUseful": 0,
+    "signatures": {
+     "near": [
+      "no_pair",
+      []
+     ],
+     "peak": [
+      "no_pair",
+      []
+     ],
+     "gain": [
+      "no_pair",
+      []
+     ],
+     "spread": [
+      "no_pair",
+      []
+     ]
+    }
+   },
+   {
+    "normal": [
+     3,
+     0
+    ],
+    "distance": "1/32",
+    "numH": 34,
+    "numUseful": 0,
+    "signatures": {
+     "near": [
+      "no_pair",
+      []
+     ],
+     "peak": [
+      "no_pair",
+      []
+     ],
+     "gain": [
+      "no_pair",
+      []
+     ],
+     "spread": [
+      "no_pair",
+      []
+     ]
+    }
+   },
+   {
+    "normal": [
+     3,
+     0
+    ],
+    "distance": "3/32",
+    "numH": 32,
+    "numUseful": 0,
+    "signatures": {
+     "near": [
+      "no_pair",
+      []
+     ],
+     "peak": [
+      "no_pair",
+      []
+     ],
+     "gain": [
+      "no_pair",
+      []
+     ],
+     "spread": [
+      "no_pair",
+      []
+     ]
+    }
+   },
+   {
+    "normal": [
+     3,
+     0
+    ],
+    "distance": "5/32",
+    "numH": 30,
+    "numUseful": 0,
+    "signatures": {
+     "near": [
+      "no_pair",
+      []
+     ],
+     "peak": [
+      "no_pair",
+      []
+     ],
+     "gain": [
+      "no_pair",
+      []
+     ],
+     "spread": [
+      "no_pair",
+      []
+     ]
+    }
+   },
+   {
+    "normal": [
+     3,
+     1
+    ],
+    "distance": "1/32",
+    "numH": 36,
+    "numUseful": 0,
+    "signatures": {
+     "near": [
+      "no_pair",
+      []
+     ],
+     "peak": [
+      "no_pair",
+      []
+     ],
+     "gain": [
+      "no_pair",
+      []
+     ],
+     "spread": [
+      "no_pair",
+      []
+     ]
+    }
+   },
+   {
+    "normal": [
+     3,
+     1
+    ],
+    "distance": "3/32",
+    "numH": 34,
+    "numUseful": 0,
+    "signatures": {
+     "near": [
+      "no_pair",
+      []
+     ],
+     "peak": [
+      "no_pair",
+      []
+     ],
+     "gain": [
+      "no_pair",
+      []
+     ],
+     "spread": [
+      "no_pair",
+      []
+     ]
+    }
+   },
+   {
+    "normal": [
+     3,
+     1
+    ],
+    "distance": "5/32",
+    "numH": 32,
+    "numUseful": 0,
+    "signatures": {
+     "near": [
+      "no_pair",
+      []
+     ],
+     "peak": [
+      "no_pair",
+      []
+     ],
+     "gain": [
+      "no_pair",
+      []
+     ],
+     "spread": [
+      "no_pair",
+      []
+     ]
+    }
+   },
+   {
+    "normal": [
+     3,
+     2
+    ],
+    "distance": "1/32",
+    "numH": 42,
+    "numUseful": 0,
+    "signatures": {
+     "near": [
+      "no_pair",
+      []
+     ],
+     "peak": [
+      "no_pair",
+      []
+     ],
+     "gain": [
+      "no_pair",
+      []
+     ],
+     "spread": [
+      "no_pair",
+      []
+     ]
+    }
+   },
+   {
+    "normal": [
+     3,
+     2
+    ],
+    "distance": "3/32",
+    "numH": 39,
+    "numUseful": 0,
+    "signatures": {
+     "near": [
+      "no_pair",
+      []
+     ],
+     "peak": [
+      "no_pair",
+      []
+     ],
+     "gain": [
+      "no_pair",
+      []
+     ],
+     "spread": [
+      "no_pair",
+      []
+     ]
+    }
+   },
+   {
+    "normal": [
+     3,
+     2
+    ],
+    "distance": "5/32",
+    "numH": 36,
+    "numUseful": 0,
+    "signatures": {
+     "near": [
+      "no_pair",
+      []
+     ],
+     "peak": [
+      "no_pair",
+      []
+     ],
+     "gain": [
+      "no_pair",
+      []
+     ],
+     "spread": [
+      "no_pair",
+      []
+     ]
+    }
+   },
+   {
+    "normal": [
+     3,
+     3
+    ],
+    "distance": "1/32",
+    "numH": 42,
+    "numUseful": 0,
+    "signatures": {
+     "near": [
+      "no_pair",
+      []
+     ],
+     "peak": [
+      "no_pair",
+      []
+     ],
+     "gain": [
+      "no_pair",
+      []
+     ],
+     "spread": [
+      "no_pair",
+      []
+     ]
+    }
+   },
+   {
+    "normal": [
+     3,
+     3
+    ],
+    "distance": "3/32",
+    "numH": 41,
+    "numUseful": 0,
+    "signatures": {
+     "near": [
+      "no_pair",
+      []
+     ],
+     "peak": [
+      "no_pair",
+      []
+     ],
+     "gain": [
+      "no_pair",
+      []
+     ],
+     "spread": [
+      "no_pair",
+      []
+     ]
+    }
+   },
+   {
+    "normal": [
+     3,
+     3
+    ],
+    "distance": "5/32",
+    "numH": 40,
+    "numUseful": 0,
+    "signatures": {
+     "near": [
+      "no_pair",
+      []
+     ],
+     "peak": [
+      "no_pair",
+      []
+     ],
+     "gain": [
+      "no_pair",
+      []
+     ],
+     "spread": [
+      "no_pair",
+      []
+     ]
+    }
+   }
+  ]
+ }
+]

@@ -1,0 +1,6630 @@
+{
+ "41/100": {
+  "vertices": [
+   [
+    [
+     0,
+     0,
+     0
+    ],
+    {
+     "b": "0",
+     "offset": [
+      "0",
+      "0"
+     ],
+     "eps": [
+      "0",
+      "0",
+      "0"
+     ]
+    }
+   ]
+  ],
+  "states": 64,
+  "serial": {
+   "profiles": [
+    [
+     12
+    ],
+    [
+     5,
+     5,
+     5
+    ]
+   ],
+   "prices": [
+    [
+     "0",
+     "7/2",
+     5,
+     3,
+     [
+      5,
+      5,
+      5
+     ]
+    ],
+    [
+     "7/2",
+     null,
+     12,
+     1,
+     [
+      12
+     ]
+    ]
+   ],
+   "stat": {
+    "partitions": 314
+   },
+   "states": 75,
+   "policies": [
+    {
+     "tail": [
+      12
+     ],
+     "tree": {
+      "buy": [
+       "F"
+      ],
+      "fee": 12,
+      "branches": [
+       [
+        [
+         0
+        ],
+        {
+         "verdict": "pass"
+        }
+       ],
+       [
+        [
+         1
+        ],
+        {
+         "verdict": "pass"
+        }
+       ],
+       [
+        [
+         2
+        ],
+        {
+         "verdict": "pass"
+        }
+       ],
+       [
+        [
+         3
+        ],
+        {
+         "verdict": "pass"
+        }
+       ],
+       [
+        [
+         4
+        ],
+        {
+         "verdict": "pass"
+        }
+       ],
+       [
+        [
+         5
+        ],
+        {
+         "verdict": "pass"
+        }
+       ],
+       [
+        [
+         6
+        ],
+        {
+         "verdict": "pass"
+        }
+       ],
+       [
+        [
+         7
+        ],
+        {
+         "verdict": "pass"
+        }
+       ],
+       [
+        [
+         8
+        ],
+        {
+         "verdict": "reject"
+        }
+       ],
+       [
+        [
+         9
+        ],
+        {
+         "verdict": "reject"
+        }
+       ],
+       [
+        [
+         10
+        ],
+        {
+         "verdict": "reject"
+        }
+       ],
+       [
+        [
+         11
+        ],
+        {
+         "verdict": "reject"
+        }
+       ],
+       [
+        [
+         12
+        ],
+        {
+         "verdict": "reject"
+        }
+       ],
+       [
+        [
+         13
+        ],
+        {
+         "verdict": "reject"
+        }
+       ],
+       [
+        [
+         14
+        ],
+        {
+         "verdict": "reject"
+        }
+       ],
+       [
+        [
+         15
+        ],
+        {
+         "verdict": "reject"
+        }
+       ],
+       [
+        [
+         16
+        ],
+        {
+         "verdict": "pass"
+        }
+       ],
+       [
+        [
+         17
+        ],
+        {
+         "verdict": "pass"
+        }
+       ],
+       [
+        [
+         18
+        ],
+        {
+         "verdict": "pass"
+        }
+       ],
+       [
+        [
+         19
+        ],
+        {
+         "verdict": "reject"
+        }
+       ],
+       [
+        [
+         20
+        ],
+        {
+         "verdict": "pass"
+        }
+       ],
+       [
+        [
+         21
+        ],
+        {
+         "verdict": "pass"
+        }
+       ],
+       [
+        [
+         22
+        ],
+        {
+         "verdict": "pass"
+        }
+       ],
+       [
+        [
+         23
+        ],
+        {
+         "verdict": "reject"
+        }
+       ],
+       [
+        [
+         24
+        ],
+        {
+         "verdict": "reject"
+        }
+       ],
+       [
+        [
+         25
+        ],
+        {
+         "verdict": "reject"
+        }
+       ],
+       [
+        [
+         26
+        ],
+        {
+         "verdict": "reject"
+        }
+       ],
+       [
+        [
+         27
+        ],
+        {
+         "verdict": "reject"
+        }
+       ],
+       [
+        [
+         28
+        ],
+        {
+         "verdict": "reject"
+        }
+       ],
+       [
+        [
+         29
+        ],
+        {
+         "verdict": "reject"
+        }
+       ],
+       [
+        [
+         30
+        ],
+        {
+         "verdict": "reject"
+        }
+       ],
+       [
+        [
+         31
+        ],
+        {
+         "verdict": "reject"
+        }
+       ],
+       [
+        [
+         32
+        ],
+        {
+         "verdict": "pass"
+        }
+       ],
+       [
+        [
+         33
+        ],
+        {
+         "verdict": "pass"
+        }
+       ],
+       [
+        [
+         34
+        ],
+        {
+         "verdict": "reject"
+        }
+       ],
+       [
+        [
+         35
+        ],
+        {
+         "verdict": "reject"
+        }
+       ],
+       [
+        [
+         36
+        ],
+        {
+         "verdict": "pass"
+        }
+       ],
+       [
+        [
+         37
+        ],
+        {
+         "verdict": "pass"
+        }
+       ],
+       [
+        [
+         38
+        ],
+        {
+         "verdict": "reject"
+        }
+       ],
+       [
+        [
+         39
+        ],
+        {
+         "verdict": "reject"
+        }
+       ],
+       [
+        [
+         40
+        ],
+        {
+         "verdict": "pass"
+        }
+       ],
+       [
+        [
+         41
+        ],
+        {
+         "verdict": "pass"
+        }
+       ],
+       [
+        [
+         42
+        ],
+        {
+         "verdict": "reject"
+        }
+       ],
+       [
+        [
+         43
+        ],
+        {
+         "verdict": "reject"
+        }
+       ],
+       [
+        [
+         44
+        ],
+        {
+         "verdict": "reject"
+        }
+       ],
+       [
+        [
+         45
+        ],
+        {
+         "verdict": "reject"
+        }
+       ],
+       [
+        [
+         46
+        ],
+        {
+         "verdict": "reject"
+        }
+       ],
+       [
+        [
+         47
+        ],
+        {
+         "verdict": "reject"
+        }
+       ],
+       [
+        [
+         48
+        ],
+        {
+         "verdict": "pass"
+        }
+       ],
+       [
+        [
+         49
+        ],
+        {
+         "verdict": "pass"
+        }
+       ],
+       [
+        [
+         50
+        ],
+        {
+         "verdict": "reject"
+        }
+       ],
+       [
+        [
+         51
+        ],
+        {
+         "verdict": "reject"
+        }
+       ],
+       [
+        [
+         52
+        ],
+        {
+         "verdict": "pass"
+        }
+       ],
+       [
+        [
+         53
+        ],
+        {
+         "verdict": "pass"
+        }
+       ],
+       [
+        [
+         54
+        ],
+        {
+         "verdict": "reject"
+        }
+       ],
+       [
+        [
+         55
+        ],
+        {
+         "verdict": "reject"
+        }
+       ],
+       [
+        [
+         56
+        ],
+        {
+         "verdict": "pass"
+        }
+       ],
+       [
+        [
+         57
+        ],
+        {
+         "verdict": "pass"
+        }
+       ],
+       [
+        [
+         58
+        ],
+        {
+         "verdict": "reject"
+        }
+       ],
+       [
+        [
+         59
+        ],
+        {
+         "verdict": "reject"
+        }
+       ],
+       [
+        [
+         60
+        ],
+        {
+         "verdict": "pass"
+        }
+       ],
+       [
+        [
+         61
+        ],
+        {
+         "verdict": "pass"
+        }
+       ],
+       [
+        [
+         62
+        ],
+        {
+         "verdict": "reject"
+        }
+       ],
+       [
+        [
+         63
+        ],
+        {
+         "verdict": "reject"
+        }
+       ]
+      ]
+     }
+    },
+    {
+     "tail": [
+      5,
+      5,
+      5
+     ],
+     "tree": {
+      "buy": [
+       "J1"
+      ],
+      "fee": 1,
+      "branches": [
+       [
+        [
+         1
+        ],
+        {
+         "buy": [
+          "X1"
+         ],
+         "fee": 1,
+         "branches": [
+          [
+           [
+            0
+           ],
+           {
+            "buy": [
+             "M4"
+            ],
+            "fee": 2,
+            "branches": [
+             [
+              [
+               "U"
+              ],
+              {
+               "verdict": "pass"
+              }
+             ],
+             [
+              [
+               0
+              ],
+              {
+               "verdict": "pass"
+              }
+             ],
+             [
+              [
+               2
+              ],
+              {
+               "verdict": "pass"
+              }
+             ],
+             [
+              [
+               4
+              ],
+              {
+               "verdict": "pass"
+              }
+             ],
+             [
+              [
+               6
+              ],
+              {
+               "verdict": "reject"
+              }
+             ]
+            ]
+           }
+          ],
+          [
+           [
+            1
+           ],
+           {
+            "verdict": "reject"
+           }
+          ]
+         ]
+        }
+       ],
+       [
+        [
+         0
+        ],
+        {
+         "buy": [
+          "M2"
+         ],
+         "fee": 2,
+         "branches": [
+          [
+           [
+            2
+           ],
+           {
+            "buy": [
+             "M3"
+            ],
+            "fee": 2,
+            "branches": [
+             [
+              [
+               0
+              ],
+              {
+               "verdict": "pass"
+              }
+             ],
+             [
+              [
+               2
+              ],
+              {
+               "verdict": "pass"
+              }
+             ],
+             [
+              [
+               4
+              ],
+              {
+               "verdict": "pass"
+              }
+             ],
+             [
+              [
+               6
+              ],
+              {
+               "verdict": "reject"
+              }
+             ],
+             [
+              [
+               "U"
+              ],
+              {
+               "verdict": "pass"
+              }
+             ]
+            ]
+           }
+          ],
+          [
+           [
+            4
+           ],
+           {
+            "buy": [
+             "M3"
+            ],
+            "fee": 2,
+            "branches": [
+             [
+              [
+               0
+              ],
+              {
+               "verdict": "pass"
+              }
+             ],
+             [
+              [
+               2
+              ],
+              {
+               "verdict": "pass"
+              }
+             ],
+             [
+              [
+               4
+              ],
+              {
+               "verdict": "pass"
+              }
+             ],
+             [
+              [
+               6
+              ],
+              {
+               "verdict": "reject"
+              }
+             ],
+             [
+              [
+               "U"
+              ],
+              {
+               "verdict": "pass"
+              }
+             ]
+            ]
+           }
+          ],
+          [
+           [
+            6
+           ],
+           {
+            "verdict": "reject"
+           }
+          ],
+          [
+           [
+            8
+           ],
+           {
+            "verdict": "reject"
+           }
+          ]
+         ]
+        }
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  "batch": {
+   "profiles": [
+    [
+     6
+    ],
+    [
+     5,
+     5
+    ]
+   ],
+   "prices": [
+    [
+     "0",
+     "1",
+     5,
+     2,
+     [
+      5,
+      5
+     ]
+    ],
+    [
+     "1",
+     null,
+     6,
+     1,
+     [
+      6
+     ]
+    ]
+   ],
+   "stat": {
+    "partitions": 440
+   },
+   "states": 52,
+   "policies": [
+    {
+     "tail": [
+      6
+     ],
+     "tree": {
+      "buy": [
+       "M2",
+       "M4",
+       "X2"
+      ],
+      "fee": 6,
+      "branches": [
+       [
+        [
+         "U",
+         "U",
+         0
+        ],
+        {
+         "verdict": "pass"
+        }
+       ],
+       [
+        [
+         "U",
+         "U",
+         1
+        ],
+        {
+         "verdict": "pass"
+        }
+       ],
+       [
+        [
+         "U",
+         "U",
+         2
+        ],
+        {
+         "verdict": "reject"
+        }
+       ],
+       [
+        [
+         "U",
+         "U",
+         3
+        ],
+        {
+         "verdict": "reject"
+        }
+       ],
+       [
+        [
+         "U",
+         0,
+         0
+        ],
+        {
+         "verdict": "pass"
+        }
+       ],
+       [
+        [
+         "U",
+         0,
+         1
+        ],
+        {
+         "verdict": "pass"
+        }
+       ],
+       [
+        [
+         "U",
+         0,
+         2
+        ],
+        {
+         "verdict": "reject"
+        }
+       ],
+       [
+        [
+         "U",
+         0,
+         3
+        ],
+        {
+         "verdict": "reject"
+        }
+       ],
+       [
+        [
+         "U",
+         2,
+         0
+        ],
+        {
+         "verdict": "pass"
+        }
+       ],
+       [
+        [
+         "U",
+         2,
+         1
+        ],
+        {
+         "verdict": "pass"
+        }
+       ],
+       [
+        [
+         "U",
+         2,
+         2
+        ],
+        {
+         "verdict": "reject"
+        }
+       ],
+       [
+        [
+         "U",
+         2,
+         3
+        ],
+        {
+         "verdict": "reject"
+        }
+       ],
+       [
+        [
+         "U",
+         4,
+         0
+        ],
+        {
+         "verdict": "pass"
+        }
+       ],
+       [
+        [
+         "U",
+         4,
+         1
+        ],
+        {
+         "verdict": "pass"
+        }
+       ],
+       [
+        [
+         "U",
+         4,
+         2
+        ],
+        {
+         "verdict": "reject"
+        }
+       ],
+       [
+        [
+         "U",
+         4,
+         3
+        ],
+        {
+         "verdict": "reject"
+        }
+       ],
+       [
+        [
+         "U",
+         6,
+         0
+        ],
+        {
+         "verdict": "reject"
+        }
+       ],
+       [
+        [
+         "U",
+         6,
+         1
+        ],
+        {
+         "verdict": "reject"
+        }
+       ],
+       [
+        [
+         "U",
+         6,
+         2
+        ],
+        {
+         "verdict": "reject"
+        }
+       ],
+       [
+        [
+         "U",
+         6,
+         3
+        ],
+        {
+         "verdict": "reject"
+        }
+       ],
+       [
+        [
+         2,
+         "U",
+         0
+        ],
+        {
+         "verdict": "pass"
+        }
+       ],
+       [
+        [
+         2,
+         "U",
+         1
+        ],
+        {
+         "verdict": "pass"
+        }
+       ],
+       [
+        [
+         2,
+         "U",
+         2
+        ],
+        {
+         "verdict": "pass"
+        }
+       ],
+       [
+        [
+         2,
+         "U",
+         3
+        ],
+        {
+         "verdict": "reject"
+        }
+       ],
+       [
+        [
+         2,
+         0,
+         0
+        ],
+        {
+         "verdict": "pass"
+        }
+       ],
+       [
+        [
+         2,
+         0,
+         1
+        ],
+        {
+         "verdict": "pass"
+        }
+       ],
+       [
+        [
+         2,
+         0,
+         2
+        ],
+        {
+         "verdict": "pass"
+        }
+       ],
+       [
+        [
+         2,
+         0,
+         3
+        ],
+        {
+         "verdict": "pass"
+        }
+       ],
+       [
+        [
+         4,
+         "U",
+         0
+        ],
+        {
+         "verdict": "pass"
+        }
+       ],
+       [
+        [
+         4,
+         "U",
+         1
+        ],
+        {
+         "verdict": "pass"
+        }
+       ],
+       [
+        [
+         4,
+         "U",
+         2
+        ],
+        {
+         "verdict": "pass"
+        }
+       ],
+       [
+        [
+         4,
+         "U",
+         3
+        ],
+        {
+         "verdict": "reject"
+        }
+       ],
+       [
+        [
+         4,
+         2,
+         0
+        ],
+        {
+         "verdict": "pass"
+        }
+       ],
+       [
+        [
+         4,
+         2,
+         1
+        ],
+        {
+         "verdict": "pass"
+        }
+       ],
+       [
+        [
+         4,
+         2,
+         2
+        ],
+        {
+         "verdict": "pass"
+        }
+       ],
+       [
+        [
+         4,
+         2,
+         3
+        ],
+        {
+         "verdict": "pass"
+        }
+       ],
+       [
+        [
+         6,
+         "U",
+         0
+        ],
+        {
+         "verdict": "reject"
+        }
+       ],
+       [
+        [
+         6,
+         "U",
+         1
+        ],
+        {
+         "verdict": "reject"
+        }
+       ],
+       [
+        [
+         6,
+         "U",
+         2
+        ],
+        {
+         "verdict": "reject"
+        }
+       ],
+       [
+        [
+         6,
+         "U",
+         3
+        ],
+        {
+         "verdict": "reject"
+        }
+       ],
+       [
+        [
+         6,
+         4,
+         0
+        ],
+        {
+         "verdict": "reject"
+        }
+       ],
+       [
+        [
+         6,
+         4,
+         1
+        ],
+        {
+         "verdict": "reject"
+        }
+       ],
+       [
+        [
+         6,
+         4,
+         2
+        ],
+        {
+         "verdict": "reject"
+        }
+       ],
+       [
+        [
+         6,
+         4,
+         3
+        ],
+        {
+         "verdict": "reject"
+        }
+       ],
+       [
+        [
+         8,
+         "U",
+         0
+        ],
+        {
+         "verdict": "reject"
+        }
+       ],
+       [
+        [
+         8,
+         "U",
+         1
+        ],
+        {
+         "verdict": "reject"
+        }
+       ],
+       [
+        [
+         8,
+         "U",
+         2
+        ],
+        {
+         "verdict": "reject"
+        }
+       ],
+       [
+        [
+         8,
+         "U",
+         3
+        ],
+        {
+         "verdict": "reject"
+        }
+       ],
+       [
+        [
+         8,
+         6,
+         0
+        ],
+        {
+         "verdict": "reject"
+        }
+       ],
+       [
+        [
+         8,
+         6,
+         1
+        ],
+        {
+         "verdict": "reject"
+        }
+       ],
+       [
+        [
+         8,
+         6,
+         2
+        ],
+        {
+         "verdict": "reject"
+        }
+       ],
+       [
+        [
+         8,
+         6,
+         3
+        ],
+        {
+         "verdict": "reject"
+        }
+       ]
+      ]
+     }
+    },
+    {
+     "tail": [
+      5,
+      5
+     ],
+     "tree": {
+      "buy": [
+       "J1"
+      ],
+      "fee": 1,
+      "branches": [
+       [
+        [
+         1
+        ],
+        {
+         "buy": [
+          "M4",
+          "X1"
+         ],
+         "fee": 3,
+         "branches": [
+          [
+           [
+            "U",
+            0
+           ],
+           {
+            "verdict": "pass"
+           }
+          ],
+          [
+           [
+            "U",
+            1
+           ],
+           {
+            "verdict": "reject"
+           }
+          ],
+          [
+           [
+            0,
+            0
+           ],
+           {
+            "verdict": "pass"
+           }
+          ],
+          [
+           [
+            0,
+            1
+           ],
+           {
+            "verdict": "reject"
+           }
+          ],
+          [
+           [
+            2,
+            0
+           ],
+           {
+            "verdict": "pass"
+           }
+          ],
+          [
+           [
+            2,
+            1
+           ],
+           {
+            "verdict": "reject"
+           }
+          ],
+          [
+           [
+            4,
+            0
+           ],
+           {
+            "verdict": "pass"
+           }
+          ],
+          [
+           [
+            4,
+            1
+           ],
+           {
+            "verdict": "reject"
+           }
+          ],
+          [
+           [
+            6,
+            0
+           ],
+           {
+            "verdict": "reject"
+           }
+          ],
+          [
+           [
+            6,
+            1
+           ],
+           {
+            "verdict": "reject"
+           }
+          ]
+         ]
+        }
+       ],
+       [
+        [
+         0
+        ],
+        {
+         "buy": [
+          "M2",
+          "M3"
+         ],
+         "fee": 4,
+         "branches": [
+          [
+           [
+            2,
+            0
+           ],
+           {
+            "verdict": "pass"
+           }
+          ],
+          [
+           [
+            2,
+            2
+           ],
+           {
+            "verdict": "pass"
+           }
+          ],
+          [
+           [
+            2,
+            4
+           ],
+           {
+            "verdict": "pass"
+           }
+          ],
+          [
+           [
+            2,
+            6
+           ],
+           {
+            "verdict": "reject"
+           }
+          ],
+          [
+           [
+            2,
+            "U"
+           ],
+           {
+            "verdict": "pass"
+           }
+          ],
+          [
+           [
+            4,
+            0
+           ],
+           {
+            "verdict": "pass"
+           }
+          ],
+          [
+           [
+            4,
+            2
+           ],
+           {
+            "verdict": "pass"
+           }
+          ],
+          [
+           [
+            4,
+            4
+           ],
+           {
+            "verdict": "pass"
+           }
+          ],
+          [
+           [
+            4,
+            6
+           ],
+           {
+            "verdict": "reject"
+           }
+          ],
+          [
+           [
+            4,
+            "U"
+           ],
+           {
+            "verdict": "pass"
+           }
+          ],
+          [
+           [
+            6,
+            0
+           ],
+           {
+            "verdict": "reject"
+           }
+          ],
+          [
+           [
+            6,
+            2
+           ],
+           {
+            "verdict": "reject"
+           }
+          ],
+          [
+           [
+            6,
+            4
+           ],
+           {
+            "verdict": "reject"
+           }
+          ],
+          [
+           [
+            6,
+            6
+           ],
+           {
+            "verdict": "reject"
+           }
+          ],
+          [
+           [
+            6,
+            "U"
+           ],
+           {
+            "verdict": "reject"
+           }
+          ],
+          [
+           [
+            8,
+            0
+           ],
+           {
+            "verdict": "reject"
+           }
+          ],
+          [
+           [
+            8,
+            2
+           ],
+           {
+            "verdict": "reject"
+           }
+          ],
+          [
+           [
+            8,
+            4
+           ],
+           {
+            "verdict": "reject"
+           }
+          ],
+          [
+           [
+            8,
+            6
+           ],
+           {
+            "verdict": "reject"
+           }
+          ],
+          [
+           [
+            8,
+            "U"
+           ],
+           {
+            "verdict": "reject"
+           }
+          ]
+         ]
+        }
+       ]
+      ]
+     }
+    }
+   ]
+  }
+ },
+ "9/20": {
+  "vertices": [
+   [
+    [
+     -1,
+     -1,
+     0
+    ],
+    {
+     "b": "-43/100",
+     "offset": [
+      "-3/100",
+      "-3/100"
+     ],
+     "eps": [
+      "-1/20",
+      "-1/20",
+      "1/20"
+     ]
+    }
+   ],
+   [
+    [
+     -1,
+     0,
+     0
+    ],
+    {
+     "b": "-43/100",
+     "offset": [
+      "-3/100",
+      "-3/100"
+     ],
+     "eps": [
+      "-1/20",
+      "1/20",
+      "1/20"
+     ]
+    }
+   ],
+   [
+    [
+     0,
+     -1,
+     0
+    ],
+    {
+     "b": "-43/100",
+     "offset": [
+      "-3/100",
+      "-3/100"
+     ],
+     "eps": [
+      "1/20",
+      "-1/20",
+      "1/20"
+     ]
+    }
+   ],
+   [
+    [
+     0,
+     0,
+     0
+    ],
+    {
+     "b": "0",
+     "offset": [
+      "0",
+      "0"
+     ],
+     "eps": [
+      "0",
+      "0",
+      "0"
+     ]
+    }
+   ],
+   [
+    [
+     0,
+     1,
+     0
+    ],
+    {
+     "b": "43/100",
+     "offset": [
+      "3/100",
+      "3/100"
+     ],
+     "eps": [
+      "-1/20",
+      "1/20",
+      "-1/20"
+     ]
+    }
+   ],
+   [
+    [
+     1,
+     0,
+     0
+    ],
+    {
+     "b": "43/100",
+     "offset": [
+      "3/100",
+      "3/100"
+     ],
+     "eps": [
+      "1/20",
+      "-1/20",
+      "-1/20"
+     ]
+    }
+   ],
+   [
+    [
+     1,
+     1,
+     0
+    ],
+    {
+     "b": "43/100",
+     "offset": [
+      "3/100",
+      "3/100"
+     ],
+     "eps": [
+      "1/20",
+      "1/20",
+      "-1/20"
+     ]
+    }
+   ]
+  ],
+  "states": 448,
+  "serial": {
+   "profiles": [
+    [
+     12
+    ],
+    [
+     8,
+     8,
+     8,
+     7
+    ]
+   ],
+   "prices": [
+    [
+     "0",
+     "1",
+     8,
+     3,
+     [
+      8,
+      8,
+      8,
+      7
+     ]
+    ],
+    [
+     "1",
+     "5/3",
+     7,
+     4,
+     [
+      8,
+      8,
+      8,
+      7
+     ]
+    ],
+    [
+     "5/3",
+     null,
+     12,
+     1,
+     [
+      12
+     ]
+    ]
+   ],
+   "stat": {
+    "partitions": 964
+   },
+   "states": 251,
+   "policies": [
+    {
+     "tail": [
+      12
+     ],
+     "tree": {
+      "buy": [
+       "F"
+      ],
+      "fee": 12,
+      "branches": [
+       [
+        [
+         0
+        ],
+        {
+         "verdict": "pass"
+        }
+       ],
+       [
+        [
+         1
+        ],
+        {
+         "verdict": "pass"
+        }
+       ],
+       [
+        [
+         2
+        ],
+        {
+         "verdict": "pass"
+        }
+       ],
+       [
+        [
+         3
+        ],
+        {
+         "verdict": "pass"
+        }
+       ],
+       [
+        [
+         4
+        ],
+        {
+         "verdict": "pass"
+        }
+       ],
+       [
+        [
+         5
+        ],
+        {
+         "verdict": "pass"
+        }
+       ],
+       [
+        [
+         6
+        ],
+        {
+         "verdict": "pass"
+        }
+       ],
+       [
+        [
+         7
+        ],
+        {
+         "verdict": "pass"
+        }
+       ],
+       [
+        [
+         8
+        ],
+        {
+         "verdict": "reject"
+        }
+       ],
+       [
+        [
+         9
+        ],
+        {
+         "verdict": "reject"
+        }
+       ],
+       [
+        [
+         10
+        ],
+        {
+         "verdict": "reject"
+        }
+       ],
+       [
+        [
+         11
+        ],
+        {
+         "verdict": "reject"
+        }
+       ],
+       [
+        [
+         12
+        ],
+        {
+         "verdict": "reject"
+        }
+       ],
+       [
+        [
+         13
+        ],
+        {
+         "verdict": "reject"
+        }
+       ],
+       [
+        [
+         14
+        ],
+        {
+         "verdict": "reject"
+        }
+       ],
+       [
+        [
+         15
+        ],
+        {
+         "verdict": "reject"
+        }
+       ],
+       [
+        [
+         16
+        ],
+        {
+         "verdict": "pass"
+        }
+       ],
+       [
+        [
+         17
+        ],
+        {
+         "verdict": "pass"
+        }
+       ],
+       [
+        [
+         18
+        ],
+        {
+         "verdict": "pass"
+        }
+       ],
+       [
+        [
+         19
+        ],
+        {
+         "verdict": "reject"
+        }
+       ],
+       [
+        [
+         20
+        ],
+        {
+         "verdict": "pass"
+        }
+       ],
+       [
+        [
+         21
+        ],
+        {
+         "verdict": "pass"
+        }
+       ],
+       [
+        [
+         22
+        ],
+        {
+         "verdict": "pass"
+        }
+       ],
+       [
+        [
+         23
+        ],
+        {
+         "verdict": "reject"
+        }
+       ],
+       [
+        [
+         24
+        ],
+        {
+         "verdict": "reject"
+        }
+       ],
+       [
+        [
+         25
+        ],
+        {
+         "verdict": "reject"
+        }
+       ],
+       [
+        [
+         26
+        ],
+        {
+         "verdict": "reject"
+        }
+       ],
+       [
+        [
+         27
+        ],
+        {
+         "verdict": "reject"
+        }
+       ],
+       [
+        [
+         28
+        ],
+        {
+         "verdict": "reject"
+        }
+       ],
+       [
+        [
+         29
+        ],
+        {
+         "verdict": "reject"
+        }
+       ],
+       [
+        [
+         30
+        ],
+        {
+         "verdict": "reject"
+        }
+       ],
+       [
+        [
+         31
+        ],
+        {
+         "verdict": "reject"
+        }
+       ],
+       [
+        [
+         32
+        ],
+        {
+         "verdict": "pass"
+        }
+       ],
+       [
+        [
+         33
+        ],
+        {
+         "verdict": "pass"
+        }
+       ],
+       [
+        [
+         34
+        ],
+        {
+         "verdict": "reject"
+        }
+       ],
+       [
+        [
+         35
+        ],
+        {
+         "verdict": "reject"
+        }
+       ],
+       [
+        [
+         36
+        ],
+        {
+         "verdict": "pass"
+        }
+       ],
+       [
+        [
+         37
+        ],
+        {
+         "verdict": "pass"
+        }
+       ],
+       [
+        [
+         38
+        ],
+        {
+         "verdict": "reject"
+        }
+       ],
+       [
+        [
+         39
+        ],
+        {
+         "verdict": "reject"
+        }
+       ],
+       [
+        [
+         40
+        ],
+        {
+         "verdict": "pass"
+        }
+       ],
+       [
+        [
+         41
+        ],
+        {
+         "verdict": "pass"
+        }
+       ],
+       [
+        [
+         42
+        ],
+        {
+         "verdict": "reject"
+        }
+       ],
+       [
+        [
+         43
+        ],
+        {
+         "verdict": "reject"
+        }
+       ],
+       [
+        [
+         44
+        ],
+        {
+         "verdict": "reject"
+        }
+       ],
+       [
+        [
+         45
+        ],
+        {
+         "verdict": "reject"
+        }
+       ],
+       [
+        [
+         46
+        ],
+        {
+         "verdict": "reject"
+        }
+       ],
+       [
+        [
+         47
+        ],
+        {
+         "verdict": "reject"
+        }
+       ],
+       [
+        [
+         48
+        ],
+        {
+         "verdict": "pass"
+        }
+       ],
+       [
+        [
+         49
+        ],
+        {
+         "verdict": "pass"
+        }
+       ],
+       [
+        [
+         50
+        ],
+        {
+         "verdict": "reject"
+        }
+       ],
+       [
+        [
+         51
+        ],
+        {
+         "verdict": "reject"
+        }
+       ],
+       [
+        [
+         52
+        ],
+        {
+         "verdict": "pass"
+        }
+       ],
+       [
+        [
+         53
+        ],
+        {
+         "verdict": "pass"
+        }
+       ],
+       [
+        [
+         54
+        ],
+        {
+         "verdict": "reject"
+        }
+       ],
+       [
+        [
+         55
+        ],
+        {
+         "verdict": "reject"
+        }
+       ],
+       [
+        [
+         56
+        ],
+        {
+         "verdict": "pass"
+        }
+       ],
+       [
+        [
+         57
+        ],
+        {
+         "verdict": "pass"
+        }
+       ],
+       [
+        [
+         58
+        ],
+        {
+         "verdict": "reject"
+        }
+       ],
+       [
+        [
+         59
+        ],
+        {
+         "verdict": "reject"
+        }
+       ],
+       [
+        [
+         60
+        ],
+        {
+         "verdict": "pass"
+        }
+       ],
+       [
+        [
+         61
+        ],
+        {
+         "verdict": "pass"
+        }
+       ],
+       [
+        [
+         62
+        ],
+        {
+         "verdict": "reject"
+        }
+       ],
+       [
+        [
+         63
+        ],
+        {
+         "verdict": "reject"
+        }
+       ]
+      ]
+     }
+    },
+    {
+     "tail": [
+      8,
+      8,
+      8,
+      7
+     ],
+     "tree": {
+      "buy": [
+       "J3"
+      ],
+      "fee": 1,
+      "branches": [
+       [
+        [
+         1
+        ],
+        {
+         "buy": [
+          "J1"
+         ],
+         "fee": 1,
+         "branches": [
+          [
+           [
+            1
+           ],
+           {
+            "buy": [
+             "X1"
+            ],
+            "fee": 1,
+            "branches": [
+             [
+              [
+               0
+              ],
+              {
+               "verdict": "pass"
+              }
+             ],
+             [
+              [
+               1
+              ],
+              {
+               "verdict": "reject"
+              }
+             ]
+            ]
+           }
+          ],
+          [
+           [
+            0
+           ],
+           {
+            "buy": [
+             "X2"
+            ],
+            "fee": 2,
+            "branches": [
+             [
+              [
+               0
+              ],
+              {
+               "buy": [
+                "Y1"
+               ],
+               "fee": 3,
+               "branches": [
+                [
+                 [
+                  0
+                 ],
+                 {
+                  "verdict": "pass"
+                 }
+                ],
+                [
+                 [
+                  1
+                 ],
+                 {
+                  "verdict": "reject"
+                 }
+                ]
+               ]
+              }
+             ],
+             [
+              [
+               1
+              ],
+              {
+               "buy": [
+                "Y1"
+               ],
+               "fee": 3,
+               "branches": [
+                [
+                 [
+                  0
+                 ],
+                 {
+                  "verdict": "pass"
+                 }
+                ],
+                [
+                 [
+                  1
+                 ],
+                 {
+                  "verdict": "reject"
+                 }
+                ]
+               ]
+              }
+             ],
+             [
+              [
+               2
+              ],
+              {
+               "buy": [
+                "Y1"
+               ],
+               "fee": 3,
+               "branches": [
+                [
+                 [
+                  0
+                 ],
+                 {
+                  "verdict": "pass"
+                 }
+                ],
+                [
+                 [
+                  1
+                 ],
+                 {
+                  "verdict": "reject"
+                 }
+                ]
+               ]
+              }
+             ],
+             [
+              [
+               3
+              ],
+              {
+               "verdict": "reject"
+              }
+             ]
+            ]
+           }
+          ]
+         ]
+        }
+       ],
+       [
+        [
+         0
+        ],
+        {
+         "buy": [
+          "M1"
+         ],
+         "fee": 2,
+         "branches": [
+          [
+           [
+            1
+           ],
+           {
+            "buy": [
+             "M4"
+            ],
+            "fee": 2,
+            "branches": [
+             [
+              [
+               -1
+              ],
+              {
+               "verdict": "pass"
+              }
+             ],
+             [
+              [
+               0
+              ],
+              {
+               "verdict": "pass"
+              }
+             ],
+             [
+              [
+               1
+              ],
+              {
+               "verdict": "pass"
+              }
+             ],
+             [
+              [
+               2
+              ],
+              {
+               "verdict": "pass"
+              }
+             ],
+             [
+              [
+               3
+              ],
+              {
+               "verdict": "pass"
+              }
+             ],
+             [
+              [
+               4
+              ],
+              {
+               "verdict": "pass"
+              }
+             ],
+             [
+              [
+               5
+              ],
+              {
+               "verdict": "reject"
+              }
+             ],
+             [
+              [
+               6
+              ],
+              {
+               "verdict": "reject"
+              }
+             ]
+            ]
+           }
+          ],
+          [
+           [
+            2
+           ],
+           {
+            "buy": [
+             "Y2"
+            ],
+            "fee": 5,
+            "branches": [
+             [
+              [
+               0
+              ],
+              {
+               "verdict": "pass"
+              }
+             ],
+             [
+              [
+               1
+              ],
+              {
+               "verdict": "pass"
+              }
+             ],
+             [
+              [
+               2
+              ],
+              {
+               "verdict": "pass"
+              }
+             ],
+             [
+              [
+               3
+              ],
+              {
+               "verdict": "reject"
+              }
+             ]
+            ]
+           }
+          ],
+          [
+           [
+            3
+           ],
+           {
+            "buy": [
+             "Y2"
+            ],
+            "fee": 5,
+            "branches": [
+             [
+              [
+               0
+              ],
+              {
+               "verdict": "pass"
+              }
+             ],
+             [
+              [
+               1
+              ],
+              {
+               "verdict": "pass"
+              }
+             ],
+             [
+              [
+               2
+              ],
+              {
+               "verdict": "pass"
+              }
+             ],
+             [
+              [
+               3
+              ],
+              {
+               "verdict": "reject"
+              }
+             ]
+            ]
+           }
+          ],
+          [
+           [
+            4
+           ],
+           {
+            "buy": [
+             "Y2"
+            ],
+            "fee": 5,
+            "branches": [
+             [
+              [
+               0
+              ],
+              {
+               "verdict": "pass"
+              }
+             ],
+             [
+              [
+               1
+              ],
+              {
+               "verdict": "pass"
+              }
+             ],
+             [
+              [
+               2
+              ],
+              {
+               "verdict": "pass"
+              }
+             ],
+             [
+              [
+               3
+              ],
+              {
+               "verdict": "reject"
+              }
+             ]
+            ]
+           }
+          ],
+          [
+           [
+            5
+           ],
+           {
+            "buy": [
+             "X1"
+            ],
+            "fee": 1,
+            "branches": [
+             [
+              [
+               0
+              ],
+              {
+               "buy": [
+                "M4"
+               ],
+               "fee": 2,
+               "branches": [
+                [
+                 [
+                  0
+                 ],
+                 {
+                  "verdict": "pass"
+                 }
+                ],
+                [
+                 [
+                  1
+                 ],
+                 {
+                  "verdict": "pass"
+                 }
+                ],
+                [
+                 [
+                  2
+                 ],
+                 {
+                  "verdict": "pass"
+                 }
+                ],
+                [
+                 [
+                  3
+                 ],
+                 {
+                  "verdict": "pass"
+                 }
+                ],
+                [
+                 [
+                  4
+                 ],
+                 {
+                  "verdict": "pass"
+                 }
+                ],
+                [
+                 [
+                  5
+                 ],
+                 {
+                  "verdict": "pass"
+                 }
+                ],
+                [
+                 [
+                  6
+                 ],
+                 {
+                  "verdict": "reject"
+                 }
+                ],
+                [
+                 [
+                  7
+                 ],
+                 {
+                  "verdict": "reject"
+                 }
+                ]
+               ]
+              }
+             ],
+             [
+              [
+               1
+              ],
+              {
+               "verdict": "reject"
+              }
+             ]
+            ]
+           }
+          ],
+          [
+           [
+            6
+           ],
+           {
+            "verdict": "reject"
+           }
+          ],
+          [
+           [
+            7
+           ],
+           {
+            "verdict": "reject"
+           }
+          ],
+          [
+           [
+            8
+           ],
+           {
+            "verdict": "reject"
+           }
+          ],
+          [
+           [
+            9
+           ],
+           {
+            "verdict": "reject"
+           }
+          ],
+          [
+           [
+            "U"
+           ],
+           {
+            "buy": [
+             "Y1"
+            ],
+            "fee": 3,
+            "branches": [
+             [
+              [
+               0
+              ],
+              {
+               "verdict": "pass"
+              }
+             ],
+             [
+              [
+               1
+              ],
+              {
+               "verdict": "reject"
+              }
+             ]
+            ]
+           }
+          ]
+         ]
+        }
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  "batch": {
+   "profiles": [
+    [
+     9
+    ],
+    [
+     8,
+     8
+    ]
+   ],
+   "prices": [
+    [
+     "0",
+     "1",
+     8,
+     2,
+     [
+      8,
+      8
+     ]
+    ],
+    [
+     "1",
+     null,
+     9,
+     1,
+     [
+      9
+     ]
+    ]
+   ],
+   "stat": {
+    "partitions": 1732
+   },
+   "states": 217,
+   "policies": [
+    {
+     "tail": [
+      9
+     ],
+     "tree": {
+      "buy": [
+       "J1",
+       "J3",
+       "X2",
+       "Y2"
+      ],
+      "fee": 9,
+      "branches": [
+       [
+        [
+         1,
+         1,
+         0,
+         0
+        ],
+        {
+         "verdict": "pass"
+        }
+       ],
+       [
+        [
+         1,
+         1,
+         0,
+         1
+        ],
+        {
+         "verdict": "pass"
+        }
+       ],
+       [
+        [
+         1,
+         1,
+         0,
+         2
+        ],
+        {
+         "verdict": "pass"
+        }
+       ],
+       [
+        [
+         1,
+         1,
+         0,
+         3
+        ],
+        {
+         "verdict": "pass"
+        }
+       ],
+       [
+        [
+         1,
+         1,
+         1,
+         0
+        ],
+        {
+         "verdict": "pass"
+        }
+       ],
+       [
+        [
+         1,
+         1,
+         1,
+         1
+        ],
+        {
+         "verdict": "pass"
+        }
+       ],
+       [
+        [
+         1,
+         1,
+         1,
+         2
+        ],
+        {
+         "verdict": "pass"
+        }
+       ],
+       [
+        [
+         1,
+         1,
+         1,
+         3
+        ],
+        {
+         "verdict": "pass"
+        }
+       ],
+       [
+        [
+         1,
+         1,
+         2,
+         0
+        ],
+        {
+         "verdict": "reject"
+        }
+       ],
+       [
+        [
+         1,
+         1,
+         2,
+         1
+        ],
+        {
+         "verdict": "reject"
+        }
+       ],
+       [
+        [
+         1,
+         1,
+         2,
+         2
+        ],
+        {
+         "verdict": "reject"
+        }
+       ],
+       [
+        [
+         1,
+         1,
+         2,
+         3
+        ],
+        {
+         "verdict": "reject"
+        }
+       ],
+       [
+        [
+         1,
+         1,
+         3,
+         0
+        ],
+        {
+         "verdict": "reject"
+        }
+       ],
+       [
+        [
+         1,
+         1,
+         3,
+         1
+        ],
+        {
+         "verdict": "reject"
+        }
+       ],
+       [
+        [
+         1,
+         1,
+         3,
+         2
+        ],
+        {
+         "verdict": "reject"
+        }
+       ],
+       [
+        [
+         1,
+         1,
+         3,
+         3
+        ],
+        {
+         "verdict": "reject"
+        }
+       ],
+       [
+        [
+         1,
+         0,
+         0,
+         0
+        ],
+        {
+         "verdict": "pass"
+        }
+       ],
+       [
+        [
+         1,
+         0,
+         0,
+         1
+        ],
+        {
+         "verdict": "pass"
+        }
+       ],
+       [
+        [
+         1,
+         0,
+         0,
+         2
+        ],
+        {
+         "verdict": "pass"
+        }
+       ],
+       [
+        [
+         1,
+         0,
+         0,
+         3
+        ],
+        {
+         "verdict": "reject"
+        }
+       ],
+       [
+        [
+         1,
+         0,
+         1,
+         0
+        ],
+        {
+         "verdict": "pass"
+        }
+       ],
+       [
+        [
+         1,
+         0,
+         1,
+         1
+        ],
+        {
+         "verdict": "pass"
+        }
+       ],
+       [
+        [
+         1,
+         0,
+         1,
+         2
+        ],
+        {
+         "verdict": "pass"
+        }
+       ],
+       [
+        [
+         1,
+         0,
+         1,
+         3
+        ],
+        {
+         "verdict": "reject"
+        }
+       ],
+       [
+        [
+         1,
+         0,
+         2,
+         0
+        ],
+        {
+         "verdict": "reject"
+        }
+       ],
+       [
+        [
+         1,
+         0,
+         2,
+         1
+        ],
+        {
+         "verdict": "reject"
+        }
+       ],
+       [
+        [
+         1,
+         0,
+         2,
+         2
+        ],
+        {
+         "verdict": "reject"
+        }
+       ],
+       [
+        [
+         1,
+         0,
+         2,
+         3
+        ],
+        {
+         "verdict": "reject"
+        }
+       ],
+       [
+        [
+         1,
+         0,
+         3,
+         0
+        ],
+        {
+         "verdict": "reject"
+        }
+       ],
+       [
+        [
+         1,
+         0,
+         3,
+         1
+        ],
+        {
+         "verdict": "reject"
+        }
+       ],
+       [
+        [
+         1,
+         0,
+         3,
+         2
+        ],
+        {
+         "verdict": "reject"
+        }
+       ],
+       [
+        [
+         1,
+         0,
+         3,
+         3
+        ],
+        {
+         "verdict": "reject"
+        }
+       ],
+       [
+        [
+         0,
+         1,
+         0,
+         0
+        ],
+        {
+         "verdict": "pass"
+        }
+       ],
+       [
+        [
+         0,
+         1,
+         0,
+         1
+        ],
+        {
+         "verdict": "pass"
+        }
+       ],
+       [
+        [
+         0,
+         1,
+         0,
+         2
+        ],
+        {
+         "verdict": "reject"
+        }
+       ],
+       [
+        [
+         0,
+         1,
+         0,
+         3
+        ],
+        {
+         "verdict": "reject"
+        }
+       ],
+       [
+        [
+         0,
+         1,
+         1,
+         0
+        ],
+        {
+         "verdict": "pass"
+        }
+       ],
+       [
+        [
+         0,
+         1,
+         1,
+         1
+        ],
+        {
+         "verdict": "pass"
+        }
+       ],
+       [
+        [
+         0,
+         1,
+         1,
+         2
+        ],
+        {
+         "verdict": "reject"
+        }
+       ],
+       [
+        [
+         0,
+         1,
+         1,
+         3
+        ],
+        {
+         "verdict": "reject"
+        }
+       ],
+       [
+        [
+         0,
+         1,
+         2,
+         0
+        ],
+        {
+         "verdict": "pass"
+        }
+       ],
+       [
+        [
+         0,
+         1,
+         2,
+         1
+        ],
+        {
+         "verdict": "pass"
+        }
+       ],
+       [
+        [
+         0,
+         1,
+         2,
+         2
+        ],
+        {
+         "verdict": "reject"
+        }
+       ],
+       [
+        [
+         0,
+         1,
+         2,
+         3
+        ],
+        {
+         "verdict": "reject"
+        }
+       ],
+       [
+        [
+         0,
+         1,
+         3,
+         0
+        ],
+        {
+         "verdict": "reject"
+        }
+       ],
+       [
+        [
+         0,
+         1,
+         3,
+         1
+        ],
+        {
+         "verdict": "reject"
+        }
+       ],
+       [
+        [
+         0,
+         1,
+         3,
+         2
+        ],
+        {
+         "verdict": "reject"
+        }
+       ],
+       [
+        [
+         0,
+         1,
+         3,
+         3
+        ],
+        {
+         "verdict": "reject"
+        }
+       ],
+       [
+        [
+         0,
+         0,
+         0,
+         0
+        ],
+        {
+         "verdict": "pass"
+        }
+       ],
+       [
+        [
+         0,
+         0,
+         0,
+         1
+        ],
+        {
+         "verdict": "pass"
+        }
+       ],
+       [
+        [
+         0,
+         0,
+         0,
+         2
+        ],
+        {
+         "verdict": "reject"
+        }
+       ],
+       [
+        [
+         0,
+         0,
+         0,
+         3
+        ],
+        {
+         "verdict": "reject"
+        }
+       ],
+       [
+        [
+         0,
+         0,
+         1,
+         0
+        ],
+        {
+         "verdict": "pass"
+        }
+       ],
+       [
+        [
+         0,
+         0,
+         1,
+         1
+        ],
+        {
+         "verdict": "pass"
+        }
+       ],
+       [
+        [
+         0,
+         0,
+         1,
+         2
+        ],
+        {
+         "verdict": "reject"
+        }
+       ],
+       [
+        [
+         0,
+         0,
+         1,
+         3
+        ],
+        {
+         "verdict": "reject"
+        }
+       ],
+       [
+        [
+         0,
+         0,
+         2,
+         0
+        ],
+        {
+         "verdict": "pass"
+        }
+       ],
+       [
+        [
+         0,
+         0,
+         2,
+         1
+        ],
+        {
+         "verdict": "pass"
+        }
+       ],
+       [
+        [
+         0,
+         0,
+         2,
+         2
+        ],
+        {
+         "verdict": "reject"
+        }
+       ],
+       [
+        [
+         0,
+         0,
+         2,
+         3
+        ],
+        {
+         "verdict": "reject"
+        }
+       ],
+       [
+        [
+         0,
+         0,
+         3,
+         0
+        ],
+        {
+         "verdict": "pass"
+        }
+       ],
+       [
+        [
+         0,
+         0,
+         3,
+         1
+        ],
+        {
+         "verdict": "pass"
+        }
+       ],
+       [
+        [
+         0,
+         0,
+         3,
+         2
+        ],
+        {
+         "verdict": "reject"
+        }
+       ],
+       [
+        [
+         0,
+         0,
+         3,
+         3
+        ],
+        {
+         "verdict": "reject"
+        }
+       ]
+      ]
+     }
+    },
+    {
+     "tail": [
+      8,
+      8
+     ],
+     "tree": {
+      "buy": [
+       "J1"
+      ],
+      "fee": 1,
+      "branches": [
+       [
+        [
+         1
+        ],
+        {
+         "buy": [
+          "J3",
+          "X1",
+          "Y2"
+         ],
+         "fee": 7,
+         "branches": [
+          [
+           [
+            1,
+            0,
+            0
+           ],
+           {
+            "verdict": "pass"
+           }
+          ],
+          [
+           [
+            1,
+            0,
+            1
+           ],
+           {
+            "verdict": "pass"
+           }
+          ],
+          [
+           [
+            1,
+            0,
+            2
+           ],
+           {
+            "verdict": "pass"
+           }
+          ],
+          [
+           [
+            1,
+            0,
+            3
+           ],
+           {
+            "verdict": "pass"
+           }
+          ],
+          [
+           [
+            1,
+            1,
+            0
+           ],
+           {
+            "verdict": "reject"
+           }
+          ],
+          [
+           [
+            1,
+            1,
+            1
+           ],
+           {
+            "verdict": "reject"
+           }
+          ],
+          [
+           [
+            1,
+            1,
+            2
+           ],
+           {
+            "verdict": "reject"
+           }
+          ],
+          [
+           [
+            1,
+            1,
+            3
+           ],
+           {
+            "verdict": "reject"
+           }
+          ],
+          [
+           [
+            0,
+            0,
+            0
+           ],
+           {
+            "verdict": "pass"
+           }
+          ],
+          [
+           [
+            0,
+            0,
+            1
+           ],
+           {
+            "verdict": "pass"
+           }
+          ],
+          [
+           [
+            0,
+            0,
+            2
+           ],
+           {
+            "verdict": "pass"
+           }
+          ],
+          [
+           [
+            0,
+            0,
+            3
+           ],
+           {
+            "verdict": "reject"
+           }
+          ],
+          [
+           [
+            0,
+            1,
+            0
+           ],
+           {
+            "verdict": "reject"
+           }
+          ],
+          [
+           [
+            0,
+            1,
+            1
+           ],
+           {
+            "verdict": "reject"
+           }
+          ],
+          [
+           [
+            0,
+            1,
+            2
+           ],
+           {
+            "verdict": "reject"
+           }
+          ],
+          [
+           [
+            0,
+            1,
+            3
+           ],
+           {
+            "verdict": "reject"
+           }
+          ]
+         ]
+        }
+       ],
+       [
+        [
+         0
+        ],
+        {
+         "buy": [
+          "J3",
+          "X2",
+          "Y1"
+         ],
+         "fee": 6,
+         "branches": [
+          [
+           [
+            1,
+            0,
+            0
+           ],
+           {
+            "verdict": "pass"
+           }
+          ],
+          [
+           [
+            1,
+            0,
+            1
+           ],
+           {
+            "verdict": "reject"
+           }
+          ],
+          [
+           [
+            1,
+            1,
+            0
+           ],
+           {
+            "verdict": "pass"
+           }
+          ],
+          [
+           [
+            1,
+            1,
+            1
+           ],
+           {
+            "verdict": "reject"
+           }
+          ],
+          [
+           [
+            1,
+            2,
+            0
+           ],
+           {
+            "verdict": "pass"
+           }
+          ],
+          [
+           [
+            1,
+            2,
+            1
+           ],
+           {
+            "verdict": "reject"
+           }
+          ],
+          [
+           [
+            1,
+            3,
+            0
+           ],
+           {
+            "verdict": "reject"
+           }
+          ],
+          [
+           [
+            1,
+            3,
+            1
+           ],
+           {
+            "verdict": "reject"
+           }
+          ],
+          [
+           [
+            0,
+            0,
+            0
+           ],
+           {
+            "verdict": "pass"
+           }
+          ],
+          [
+           [
+            0,
+            0,
+            1
+           ],
+           {
+            "verdict": "reject"
+           }
+          ],
+          [
+           [
+            0,
+            1,
+            0
+           ],
+           {
+            "verdict": "pass"
+           }
+          ],
+          [
+           [
+            0,
+            1,
+            1
+           ],
+           {
+            "verdict": "reject"
+           }
+          ],
+          [
+           [
+            0,
+            2,
+            0
+           ],
+           {
+            "verdict": "pass"
+           }
+          ],
+          [
+           [
+            0,
+            2,
+            1
+           ],
+           {
+            "verdict": "reject"
+           }
+          ],
+          [
+           [
+            0,
+            3,
+            0
+           ],
+           {
+            "verdict": "pass"
+           }
+          ],
+          [
+           [
+            0,
+            3,
+            1
+           ],
+           {
+            "verdict": "reject"
+           }
+          ]
+         ]
+        }
+       ]
+      ]
+     }
+    }
+   ]
+  }
+ },
+ "1": {
+  "vertices": [
+   [
+    [
+     -1,
+     -1,
+     -1
+    ],
+    {
+     "b": "-29/40",
+     "offset": [
+      "0",
+      "0"
+     ],
+     "eps": [
+      "-1/20",
+      "-1/20",
+      "-1/20"
+     ]
+    }
+   ],
+   [
+    [
+     -1,
+     -1,
+     0
+    ],
+    {
+     "b": "-12/25",
+     "offset": [
+      "-1/200",
+      "-1/200"
+     ],
+     "eps": [
+      "-1/20",
+      "-1/20",
+      "1/20"
+     ]
+    }
+   ],
+   [
+    [
+     -1,
+     0,
+     -1
+    ],
+    {
+     "b": "-13/25",
+     "offset": [
+      "1/200",
+      "1/200"
+     ],
+     "eps": [
+      "-1/20",
+      "1/20",
+      "-1/20"
+     ]
+    }
+   ],
+   [
+    [
+     -1,
+     0,
+     0
+    ],
+    {
+     "b": "-12/25",
+     "offset": [
+      "-1/200",
+      "-1/200"
+     ],
+     "eps": [
+      "-1/20",
+      "1/20",
+      "1/20"
+     ]
+    }
+   ],
+   [
+    [
+     0,
+     -1,
+     -1
+    ],
+    {
+     "b": "-13/25",
+     "offset": [
+      "1/200",
+      "1/200"
+     ],
+     "eps": [
+      "1/20",
+      "-1/20",
+      "-1/20"
+     ]
+    }
+   ],
+   [
+    [
+     0,
+     -1,
+     0
+    ],
+    {
+     "b": "-12/25",
+     "offset": [
+      "-1/200",
+      "-1/200"
+     ],
+     "eps": [
+      "1/20",
+      "-1/20",
+      "1/20"
+     ]
+    }
+   ],
+   [
+    [
+     0,
+     0,
+     -1
+    ],
+    {
+     "b": "-13/25",
+     "offset": [
+      "1/200",
+      "1/200"
+     ],
+     "eps": [
+      "1/20",
+      "1/20",
+      "-1/20"
+     ]
+    }
+   ],
+   [
+    [
+     0,
+     0,
+     0
+    ],
+    {
+     "b": "0",
+     "offset": [
+      "0",
+      "0"
+     ],
+     "eps": [
+      "0",
+      "0",
+      "0"
+     ]
+    }
+   ],
+   [
+    [
+     0,
+     0,
+     1
+    ],
+    {
+     "b": "13/25",
+     "offset": [
+      "-1/200",
+      "-1/200"
+     ],
+     "eps": [
+      "-1/20",
+      "-1/20",
+      "1/20"
+     ]
+    }
+   ],
+   [
+    [
+     0,
+     1,
+     0
+    ],
+    {
+     "b": "12/25",
+     "offset": [
+      "1/200",
+      "1/200"
+     ],
+     "eps": [
+      "-1/20",
+      "1/20",
+      "-1/20"
+     ]
+    }
+   ],
+   [
+    [
+     0,
+     1,
+     1
+    ],
+    {
+     "b": "13/25",
+     "offset": [
+      "-1/200",
+      "-1/200"
+     ],
+     "eps": [
+      "-1/20",
+      "1/20",
+      "1/20"
+     ]
+    }
+   ],
+   [
+    [
+     1,
+     0,
+     0
+    ],
+    {
+     "b": "12/25",
+     "offset": [
+      "1/200",
+      "1/200"
+     ],
+     "eps": [
+      "1/20",
+      "-1/20",
+      "-1/20"
+     ]
+    }
+   ],
+   [
+    [
+     1,
+     0,
+     1
+    ],
+    {
+     "b": "13/25",
+     "offset": [
+      "-1/200",
+      "-1/200"
+     ],
+     "eps": [
+      "1/20",
+      "-1/20",
+      "1/20"
+     ]
+    }
+   ],
+   [
+    [
+     1,
+     1,
+     0
+    ],
+    {
+     "b": "12/25",
+     "offset": [
+      "1/200",
+      "1/200"
+     ],
+     "eps": [
+      "1/20",
+      "1/20",
+      "-1/20"
+     ]
+    }
+   ],
+   [
+    [
+     1,
+     1,
+     1
+    ],
+    {
+     "b": "29/40",
+     "offset": [
+      "0",
+      "0"
+     ],
+     "eps": [
+      "1/20",
+      "1/20",
+      "1/20"
+     ]
+    }
+   ]
+  ],
+  "states": 960,
+  "serial": {
+   "profiles": [
+    [
+     12
+    ],
+    [
+     8,
+     8,
+     8,
+     7
+    ]
+   ],
+   "prices": [
+    [
+     "0",
+     "1",
+     8,
+     3,
+     [
+      8,
+      8,
+      8,
+      7
+     ]
+    ],
+    [
+     "1",
+     "5/3",
+     7,
+     4,
+     [
+      8,
+      8,
+      8,
+      7
+     ]
+    ],
+    [
+     "5/3",
+     null,
+     12,
+     1,
+     [
+      12
+     ]
+    ]
+   ],
+   "stat": {
+    "partitions": 2180
+   },
+   "states": 503,
+   "policies": [
+    {
+     "tail": [
+      12
+     ],
+     "tree": {
+      "buy": [
+       "F"
+      ],
+      "fee": 12,
+      "branches": [
+       [
+        [
+         0
+        ],
+        {
+         "verdict": "pass"
+        }
+       ],
+       [
+        [
+         1
+        ],
+        {
+         "verdict": "pass"
+        }
+       ],
+       [
+        [
+         2
+        ],
+        {
+         "verdict": "pass"
+        }
+       ],
+       [
+        [
+         3
+        ],
+        {
+         "verdict": "pass"
+        }
+       ],
+       [
+        [
+         4
+        ],
+        {
+         "verdict": "pass"
+        }
+       ],
+       [
+        [
+         5
+        ],
+        {
+         "verdict": "pass"
+        }
+       ],
+       [
+        [
+         6
+        ],
+        {
+         "verdict": "pass"
+        }
+       ],
+       [
+        [
+         7
+        ],
+        {
+         "verdict": "pass"
+        }
+       ],
+       [
+        [
+         8
+        ],
+        {
+         "verdict": "reject"
+        }
+       ],
+       [
+        [
+         9
+        ],
+        {
+         "verdict": "reject"
+        }
+       ],
+       [
+        [
+         10
+        ],
+        {
+         "verdict": "reject"
+        }
+       ],
+       [
+        [
+         11
+        ],
+        {
+         "verdict": "reject"
+        }
+       ],
+       [
+        [
+         12
+        ],
+        {
+         "verdict": "reject"
+        }
+       ],
+       [
+        [
+         13
+        ],
+        {
+         "verdict": "reject"
+        }
+       ],
+       [
+        [
+         14
+        ],
+        {
+         "verdict": "reject"
+        }
+       ],
+       [
+        [
+         15
+        ],
+        {
+         "verdict": "reject"
+        }
+       ],
+       [
+        [
+         16
+        ],
+        {
+         "verdict": "pass"
+        }
+       ],
+       [
+        [
+         17
+        ],
+        {
+         "verdict": "pass"
+        }
+       ],
+       [
+        [
+         18
+        ],
+        {
+         "verdict": "pass"
+        }
+       ],
+       [
+        [
+         19
+        ],
+        {
+         "verdict": "reject"
+        }
+       ],
+       [
+        [
+         20
+        ],
+        {
+         "verdict": "pass"
+        }
+       ],
+       [
+        [
+         21
+        ],
+        {
+         "verdict": "pass"
+        }
+       ],
+       [
+        [
+         22
+        ],
+        {
+         "verdict": "pass"
+        }
+       ],
+       [
+        [
+         23
+        ],
+        {
+         "verdict": "reject"
+        }
+       ],
+       [
+        [
+         24
+        ],
+        {
+         "verdict": "reject"
+        }
+       ],
+       [
+        [
+         25
+        ],
+        {
+         "verdict": "reject"
+        }
+       ],
+       [
+        [
+         26
+        ],
+        {
+         "verdict": "reject"
+        }
+       ],
+       [
+        [
+         27
+        ],
+        {
+         "verdict": "reject"
+        }
+       ],
+       [
+        [
+         28
+        ],
+        {
+         "verdict": "reject"
+        }
+       ],
+       [
+        [
+         29
+        ],
+        {
+         "verdict": "reject"
+        }
+       ],
+       [
+        [
+         30
+        ],
+        {
+         "verdict": "reject"
+        }
+       ],
+       [
+        [
+         31
+        ],
+        {
+         "verdict": "reject"
+        }
+       ],
+       [
+        [
+         32
+        ],
+        {
+         "verdict": "pass"
+        }
+       ],
+       [
+        [
+         33
+        ],
+        {
+         "verdict": "pass"
+        }
+       ],
+       [
+        [
+         34
+        ],
+        {
+         "verdict": "reject"
+        }
+       ],
+       [
+        [
+         35
+        ],
+        {
+         "verdict": "reject"
+        }
+       ],
+       [
+        [
+         36
+        ],
+        {
+         "verdict": "pass"
+        }
+       ],
+       [
+        [
+         37
+        ],
+        {
+         "verdict": "pass"
+        }
+       ],
+       [
+        [
+         38
+        ],
+        {
+         "verdict": "reject"
+        }
+       ],
+       [
+        [
+         39
+        ],
+        {
+         "verdict": "reject"
+        }
+       ],
+       [
+        [
+         40
+        ],
+        {
+         "verdict": "pass"
+        }
+       ],
+       [
+        [
+         41
+        ],
+        {
+         "verdict": "pass"
+        }
+       ],
+       [
+        [
+         42
+        ],
+        {
+         "verdict": "reject"
+        }
+       ],
+       [
+        [
+         43
+        ],
+        {
+         "verdict": "reject"
+        }
+       ],
+       [
+        [
+         44
+        ],
+        {
+         "verdict": "reject"
+        }
+       ],
+       [
+        [
+         45
+        ],
+        {
+         "verdict": "reject"
+        }
+       ],
+       [
+        [
+         46
+        ],
+        {
+         "verdict": "reject"
+        }
+       ],
+       [
+        [
+         47
+        ],
+        {
+         "verdict": "reject"
+        }
+       ],
+       [
+        [
+         48
+        ],
+        {
+         "verdict": "pass"
+        }
+       ],
+       [
+        [
+         49
+        ],
+        {
+         "verdict": "pass"
+        }
+       ],
+       [
+        [
+         50
+        ],
+        {
+         "verdict": "reject"
+        }
+       ],
+       [
+        [
+         51
+        ],
+        {
+         "verdict": "reject"
+        }
+       ],
+       [
+        [
+         52
+        ],
+        {
+         "verdict": "pass"
+        }
+       ],
+       [
+        [
+         53
+        ],
+        {
+         "verdict": "pass"
+        }
+       ],
+       [
+        [
+         54
+        ],
+        {
+         "verdict": "reject"
+        }
+       ],
+       [
+        [
+         55
+        ],
+        {
+         "verdict": "reject"
+        }
+       ],
+       [
+        [
+         56
+        ],
+        {
+         "verdict": "pass"
+        }
+       ],
+       [
+        [
+         57
+        ],
+        {
+         "verdict": "pass"
+        }
+       ],
+       [
+        [
+         58
+        ],
+        {
+         "verdict": "reject"
+        }
+       ],
+       [
+        [
+         59
+        ],
+        {
+         "verdict": "reject"
+        }
+       ],
+       [
+        [
+         60
+        ],
+        {
+         "verdict": "pass"
+        }
+       ],
+       [
+        [
+         61
+        ],
+        {
+         "verdict": "pass"
+        }
+       ],
+       [
+        [
+         62
+        ],
+        {
+         "verdict": "reject"
+        }
+       ],
+       [
+        [
+         63
+        ],
+        {
+         "verdict": "reject"
+        }
+       ]
+      ]
+     }
+    },
+    {
+     "tail": [
+      8,
+      8,
+      8,
+      7
+     ],
+     "tree": {
+      "buy": [
+       "J3"
+      ],
+      "fee": 1,
+      "branches": [
+       [
+        [
+         1
+        ],
+        {
+         "buy": [
+          "J1"
+         ],
+         "fee": 1,
+         "branches": [
+          [
+           [
+            1
+           ],
+           {
+            "buy": [
+             "X1"
+            ],
+            "fee": 1,
+            "branches": [
+             [
+              [
+               0
+              ],
+              {
+               "verdict": "pass"
+              }
+             ],
+             [
+              [
+               1
+              ],
+              {
+               "verdict": "reject"
+              }
+             ]
+            ]
+           }
+          ],
+          [
+           [
+            0
+           ],
+           {
+            "buy": [
+             "X2"
+            ],
+            "fee": 2,
+            "branches": [
+             [
+              [
+               0
+              ],
+              {
+               "buy": [
+                "Y1"
+               ],
+               "fee": 3,
+               "branches": [
+                [
+                 [
+                  0
+                 ],
+                 {
+                  "verdict": "pass"
+                 }
+                ],
+                [
+                 [
+                  1
+                 ],
+                 {
+                  "verdict": "reject"
+                 }
+                ]
+               ]
+              }
+             ],
+             [
+              [
+               1
+              ],
+              {
+               "buy": [
+                "Y1"
+               ],
+               "fee": 3,
+               "branches": [
+                [
+                 [
+                  0
+                 ],
+                 {
+                  "verdict": "pass"
+                 }
+                ],
+                [
+                 [
+                  1
+                 ],
+                 {
+                  "verdict": "reject"
+                 }
+                ]
+               ]
+              }
+             ],
+             [
+              [
+               2
+              ],
+              {
+               "buy": [
+                "Y1"
+               ],
+               "fee": 3,
+               "branches": [
+                [
+                 [
+                  0
+                 ],
+                 {
+                  "verdict": "pass"
+                 }
+                ],
+                [
+                 [
+                  1
+                 ],
+                 {
+                  "verdict": "reject"
+                 }
+                ]
+               ]
+              }
+             ],
+             [
+              [
+               3
+              ],
+              {
+               "verdict": "reject"
+              }
+             ]
+            ]
+           }
+          ]
+         ]
+        }
+       ],
+       [
+        [
+         0
+        ],
+        {
+         "buy": [
+          "M1"
+         ],
+         "fee": 2,
+         "branches": [
+          [
+           [
+            1
+           ],
+           {
+            "buy": [
+             "M4"
+            ],
+            "fee": 2,
+            "branches": [
+             [
+              [
+               -1
+              ],
+              {
+               "verdict": "pass"
+              }
+             ],
+             [
+              [
+               0
+              ],
+              {
+               "verdict": "pass"
+              }
+             ],
+             [
+              [
+               1
+              ],
+              {
+               "verdict": "pass"
+              }
+             ],
+             [
+              [
+               2
+              ],
+              {
+               "verdict": "pass"
+              }
+             ],
+             [
+              [
+               3
+              ],
+              {
+               "verdict": "pass"
+              }
+             ],
+             [
+              [
+               4
+              ],
+              {
+               "verdict": "pass"
+              }
+             ],
+             [
+              [
+               5
+              ],
+              {
+               "verdict": "reject"
+              }
+             ],
+             [
+              [
+               6
+              ],
+              {
+               "verdict": "reject"
+              }
+             ]
+            ]
+           }
+          ],
+          [
+           [
+            2
+           ],
+           {
+            "buy": [
+             "Y2"
+            ],
+            "fee": 5,
+            "branches": [
+             [
+              [
+               0
+              ],
+              {
+               "verdict": "pass"
+              }
+             ],
+             [
+              [
+               1
+              ],
+              {
+               "verdict": "pass"
+              }
+             ],
+             [
+              [
+               2
+              ],
+              {
+               "verdict": "pass"
+              }
+             ],
+             [
+              [
+               3
+              ],
+              {
+               "verdict": "reject"
+              }
+             ]
+            ]
+           }
+          ],
+          [
+           [
+            3
+           ],
+           {
+            "buy": [
+             "Y2"
+            ],
+            "fee": 5,
+            "branches": [
+             [
+              [
+               0
+              ],
+              {
+               "verdict": "pass"
+              }
+             ],
+             [
+              [
+               1
+              ],
+              {
+               "verdict": "pass"
+              }
+             ],
+             [
+              [
+               2
+              ],
+              {
+               "verdict": "pass"
+              }
+             ],
+             [
+              [
+               3
+              ],
+              {
+               "verdict": "reject"
+              }
+             ]
+            ]
+           }
+          ],
+          [
+           [
+            4
+           ],
+           {
+            "buy": [
+             "Y2"
+            ],
+            "fee": 5,
+            "branches": [
+             [
+              [
+               0
+              ],
+              {
+               "verdict": "pass"
+              }
+             ],
+             [
+              [
+               1
+              ],
+              {
+               "verdict": "pass"
+              }
+             ],
+             [
+              [
+               2
+              ],
+              {
+               "verdict": "pass"
+              }
+             ],
+             [
+              [
+               3
+              ],
+              {
+               "verdict": "reject"
+              }
+             ]
+            ]
+           }
+          ],
+          [
+           [
+            5
+           ],
+           {
+            "buy": [
+             "X1"
+            ],
+            "fee": 1,
+            "branches": [
+             [
+              [
+               0
+              ],
+              {
+               "buy": [
+                "M4"
+               ],
+               "fee": 2,
+               "branches": [
+                [
+                 [
+                  0
+                 ],
+                 {
+                  "verdict": "pass"
+                 }
+                ],
+                [
+                 [
+                  1
+                 ],
+                 {
+                  "verdict": "pass"
+                 }
+                ],
+                [
+                 [
+                  2
+                 ],
+                 {
+                  "verdict": "pass"
+                 }
+                ],
+                [
+                 [
+                  3
+                 ],
+                 {
+                  "verdict": "pass"
+                 }
+                ],
+                [
+                 [
+                  4
+                 ],
+                 {
+                  "verdict": "pass"
+                 }
+                ],
+                [
+                 [
+                  5
+                 ],
+                 {
+                  "verdict": "pass"
+                 }
+                ],
+                [
+                 [
+                  6
+                 ],
+                 {
+                  "verdict": "reject"
+                 }
+                ],
+                [
+                 [
+                  7
+                 ],
+                 {
+                  "verdict": "reject"
+                 }
+                ]
+               ]
+              }
+             ],
+             [
+              [
+               1
+              ],
+              {
+               "verdict": "reject"
+              }
+             ]
+            ]
+           }
+          ],
+          [
+           [
+            6
+           ],
+           {
+            "verdict": "reject"
+           }
+          ],
+          [
+           [
+            7
+           ],
+           {
+            "verdict": "reject"
+           }
+          ],
+          [
+           [
+            8
+           ],
+           {
+            "verdict": "reject"
+           }
+          ],
+          [
+           [
+            9
+           ],
+           {
+            "verdict": "reject"
+           }
+          ],
+          [
+           [
+            "U"
+           ],
+           {
+            "buy": [
+             "Y1"
+            ],
+            "fee": 3,
+            "branches": [
+             [
+              [
+               0
+              ],
+              {
+               "verdict": "pass"
+              }
+             ],
+             [
+              [
+               1
+              ],
+              {
+               "verdict": "reject"
+              }
+             ]
+            ]
+           }
+          ]
+         ]
+        }
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  "batch": {
+   "profiles": [
+    [
+     9
+    ],
+    [
+     8,
+     8
+    ]
+   ],
+   "prices": [
+    [
+     "0",
+     "1",
+     8,
+     2,
+     [
+      8,
+      8
+     ]
+    ],
+    [
+     "1",
+     null,
+     9,
+     1,
+     [
+      9
+     ]
+    ]
+   ],
+   "stat": {
+    "partitions": 4847
+   },
+   "states": 442,
+   "policies": [
+    {
+     "tail": [
+      9
+     ],
+     "tree": {
+      "buy": [
+       "J1",
+       "J3",
+       "X2",
+       "Y2"
+      ],
+      "fee": 9,
+      "branches": [
+       [
+        [
+         1,
+         1,
+         0,
+         0
+        ],
+        {
+         "verdict": "pass"
+        }
+       ],
+       [
+        [
+         1,
+         1,
+         0,
+         1
+        ],
+        {
+         "verdict": "pass"
+        }
+       ],
+       [
+        [
+         1,
+         1,
+         0,
+         2
+        ],
+        {
+         "verdict": "pass"
+        }
+       ],
+       [
+        [
+         1,
+         1,
+         0,
+         3
+        ],
+        {
+         "verdict": "pass"
+        }
+       ],
+       [
+        [
+         1,
+         1,
+         1,
+         0
+        ],
+        {
+         "verdict": "pass"
+        }
+       ],
+       [
+        [
+         1,
+         1,
+         1,
+         1
+        ],
+        {
+         "verdict": "pass"
+        }
+       ],
+       [
+        [
+         1,
+         1,
+         1,
+         2
+        ],
+        {
+         "verdict": "pass"
+        }
+       ],
+       [
+        [
+         1,
+         1,
+         1,
+         3
+        ],
+        {
+         "verdict": "pass"
+        }
+       ],
+       [
+        [
+         1,
+         1,
+         2,
+         0
+        ],
+        {
+         "verdict": "reject"
+        }
+       ],
+       [
+        [
+         1,
+         1,
+         2,
+         1
+        ],
+        {
+         "verdict": "reject"
+        }
+       ],
+       [
+        [
+         1,
+         1,
+         2,
+         2
+        ],
+        {
+         "verdict": "reject"
+        }
+       ],
+       [
+        [
+         1,
+         1,
+         2,
+         3
+        ],
+        {
+         "verdict": "reject"
+        }
+       ],
+       [
+        [
+         1,
+         1,
+         3,
+         0
+        ],
+        {
+         "verdict": "reject"
+        }
+       ],
+       [
+        [
+         1,
+         1,
+         3,
+         1
+        ],
+        {
+         "verdict": "reject"
+        }
+       ],
+       [
+        [
+         1,
+         1,
+         3,
+         2
+        ],
+        {
+         "verdict": "reject"
+        }
+       ],
+       [
+        [
+         1,
+         1,
+         3,
+         3
+        ],
+        {
+         "verdict": "reject"
+        }
+       ],
+       [
+        [
+         1,
+         0,
+         0,
+         0
+        ],
+        {
+         "verdict": "pass"
+        }
+       ],
+       [
+        [
+         1,
+         0,
+         0,
+         1
+        ],
+        {
+         "verdict": "pass"
+        }
+       ],
+       [
+        [
+         1,
+         0,
+         0,
+         2
+        ],
+        {
+         "verdict": "pass"
+        }
+       ],
+       [
+        [
+         1,
+         0,
+         0,
+         3
+        ],
+        {
+         "verdict": "reject"
+        }
+       ],
+       [
+        [
+         1,
+         0,
+         1,
+         0
+        ],
+        {
+         "verdict": "pass"
+        }
+       ],
+       [
+        [
+         1,
+         0,
+         1,
+         1
+        ],
+        {
+         "verdict": "pass"
+        }
+       ],
+       [
+        [
+         1,
+         0,
+         1,
+         2
+        ],
+        {
+         "verdict": "pass"
+        }
+       ],
+       [
+        [
+         1,
+         0,
+         1,
+         3
+        ],
+        {
+         "verdict": "reject"
+        }
+       ],
+       [
+        [
+         1,
+         0,
+         2,
+         0
+        ],
+        {
+         "verdict": "reject"
+        }
+       ],
+       [
+        [
+         1,
+         0,
+         2,
+         1
+        ],
+        {
+         "verdict": "reject"
+        }
+       ],
+       [
+        [
+         1,
+         0,
+         2,
+         2
+        ],
+        {
+         "verdict": "reject"
+        }
+       ],
+       [
+        [
+         1,
+         0,
+         2,
+         3
+        ],
+        {
+         "verdict": "reject"
+        }
+       ],
+       [
+        [
+         1,
+         0,
+         3,
+         0
+        ],
+        {
+         "verdict": "reject"
+        }
+       ],
+       [
+        [
+         1,
+         0,
+         3,
+         1
+        ],
+        {
+         "verdict": "reject"
+        }
+       ],
+       [
+        [
+         1,
+         0,
+         3,
+         2
+        ],
+        {
+         "verdict": "reject"
+        }
+       ],
+       [
+        [
+         1,
+         0,
+         3,
+         3
+        ],
+        {
+         "verdict": "reject"
+        }
+       ],
+       [
+        [
+         0,
+         1,
+         0,
+         0
+        ],
+        {
+         "verdict": "pass"
+        }
+       ],
+       [
+        [
+         0,
+         1,
+         0,
+         1
+        ],
+        {
+         "verdict": "pass"
+        }
+       ],
+       [
+        [
+         0,
+         1,
+         0,
+         2
+        ],
+        {
+         "verdict": "reject"
+        }
+       ],
+       [
+        [
+         0,
+         1,
+         0,
+         3
+        ],
+        {
+         "verdict": "reject"
+        }
+       ],
+       [
+        [
+         0,
+         1,
+         1,
+         0
+        ],
+        {
+         "verdict": "pass"
+        }
+       ],
+       [
+        [
+         0,
+         1,
+         1,
+         1
+        ],
+        {
+         "verdict": "pass"
+        }
+       ],
+       [
+        [
+         0,
+         1,
+         1,
+         2
+        ],
+        {
+         "verdict": "reject"
+        }
+       ],
+       [
+        [
+         0,
+         1,
+         1,
+         3
+        ],
+        {
+         "verdict": "reject"
+        }
+       ],
+       [
+        [
+         0,
+         1,
+         2,
+         0
+        ],
+        {
+         "verdict": "pass"
+        }
+       ],
+       [
+        [
+         0,
+         1,
+         2,
+         1
+        ],
+        {
+         "verdict": "pass"
+        }
+       ],
+       [
+        [
+         0,
+         1,
+         2,
+         2
+        ],
+        {
+         "verdict": "reject"
+        }
+       ],
+       [
+        [
+         0,
+         1,
+         2,
+         3
+        ],
+        {
+         "verdict": "reject"
+        }
+       ],
+       [
+        [
+         0,
+         1,
+         3,
+         0
+        ],
+        {
+         "verdict": "reject"
+        }
+       ],
+       [
+        [
+         0,
+         1,
+         3,
+         1
+        ],
+        {
+         "verdict": "reject"
+        }
+       ],
+       [
+        [
+         0,
+         1,
+         3,
+         2
+        ],
+        {
+         "verdict": "reject"
+        }
+       ],
+       [
+        [
+         0,
+         1,
+         3,
+         3
+        ],
+        {
+         "verdict": "reject"
+        }
+       ],
+       [
+        [
+         0,
+         0,
+         0,
+         0
+        ],
+        {
+         "verdict": "pass"
+        }
+       ],
+       [
+        [
+         0,
+         0,
+         0,
+         1
+        ],
+        {
+         "verdict": "pass"
+        }
+       ],
+       [
+        [
+         0,
+         0,
+         0,
+         2
+        ],
+        {
+         "verdict": "reject"
+        }
+       ],
+       [
+        [
+         0,
+         0,
+         0,
+         3
+        ],
+        {
+         "verdict": "reject"
+        }
+       ],
+       [
+        [
+         0,
+         0,
+         1,
+         0
+        ],
+        {
+         "verdict": "pass"
+        }
+       ],
+       [
+        [
+         0,
+         0,
+         1,
+         1
+        ],
+        {
+         "verdict": "pass"
+        }
+       ],
+       [
+        [
+         0,
+         0,
+         1,
+         2
+        ],
+        {
+         "verdict": "reject"
+        }
+       ],
+       [
+        [
+         0,
+         0,
+         1,
+         3
+        ],
+        {
+         "verdict": "reject"
+        }
+       ],
+       [
+        [
+         0,
+         0,
+         2,
+         0
+        ],
+        {
+         "verdict": "pass"
+        }
+       ],
+       [
+        [
+         0,
+         0,
+         2,
+         1
+        ],
+        {
+         "verdict": "pass"
+        }
+       ],
+       [
+        [
+         0,
+         0,
+         2,
+         2
+        ],
+        {
+         "verdict": "reject"
+        }
+       ],
+       [
+        [
+         0,
+         0,
+         2,
+         3
+        ],
+        {
+         "verdict": "reject"
+        }
+       ],
+       [
+        [
+         0,
+         0,
+         3,
+         0
+        ],
+        {
+         "verdict": "pass"
+        }
+       ],
+       [
+        [
+         0,
+         0,
+         3,
+         1
+        ],
+        {
+         "verdict": "pass"
+        }
+       ],
+       [
+        [
+         0,
+         0,
+         3,
+         2
+        ],
+        {
+         "verdict": "reject"
+        }
+       ],
+       [
+        [
+         0,
+         0,
+         3,
+         3
+        ],
+        {
+         "verdict": "reject"
+        }
+       ]
+      ]
+     }
+    },
+    {
+     "tail": [
+      8,
+      8
+     ],
+     "tree": {
+      "buy": [
+       "J1"
+      ],
+      "fee": 1,
+      "branches": [
+       [
+        [
+         1
+        ],
+        {
+         "buy": [
+          "J3",
+          "X1",
+          "Y2"
+         ],
+         "fee": 7,
+         "branches": [
+          [
+           [
+            1,
+            0,
+            0
+           ],
+           {
+            "verdict": "pass"
+           }
+          ],
+          [
+           [
+            1,
+            0,
+            1
+           ],
+           {
+            "verdict": "pass"
+           }
+          ],
+          [
+           [
+            1,
+            0,
+            2
+           ],
+           {
+            "verdict": "pass"
+           }
+          ],
+          [
+           [
+            1,
+            0,
+            3
+           ],
+           {
+            "verdict": "pass"
+           }
+          ],
+          [
+           [
+            1,
+            1,
+            0
+           ],
+           {
+            "verdict": "reject"
+           }
+          ],
+          [
+           [
+            1,
+            1,
+            1
+           ],
+           {
+            "verdict": "reject"
+           }
+          ],
+          [
+           [
+            1,
+            1,
+            2
+           ],
+           {
+            "verdict": "reject"
+           }
+          ],
+          [
+           [
+            1,
+            1,
+            3
+           ],
+           {
+            "verdict": "reject"
+           }
+          ],
+          [
+           [
+            0,
+            0,
+            0
+           ],
+           {
+            "verdict": "pass"
+           }
+          ],
+          [
+           [
+            0,
+            0,
+            1
+           ],
+           {
+            "verdict": "pass"
+           }
+          ],
+          [
+           [
+            0,
+            0,
+            2
+           ],
+           {
+            "verdict": "pass"
+           }
+          ],
+          [
+           [
+            0,
+            0,
+            3
+           ],
+           {
+            "verdict": "reject"
+           }
+          ],
+          [
+           [
+            0,
+            1,
+            0
+           ],
+           {
+            "verdict": "reject"
+           }
+          ],
+          [
+           [
+            0,
+            1,
+            1
+           ],
+           {
+            "verdict": "reject"
+           }
+          ],
+          [
+           [
+            0,
+            1,
+            2
+           ],
+           {
+            "verdict": "reject"
+           }
+          ],
+          [
+           [
+            0,
+            1,
+            3
+           ],
+           {
+            "verdict": "reject"
+           }
+          ]
+         ]
+        }
+       ],
+       [
+        [
+         0
+        ],
+        {
+         "buy": [
+          "J3",
+          "X2",
+          "Y1"
+         ],
+         "fee": 6,
+         "branches": [
+          [
+           [
+            1,
+            0,
+            0
+           ],
+           {
+            "verdict": "pass"
+           }
+          ],
+          [
+           [
+            1,
+            0,
+            1
+           ],
+           {
+            "verdict": "reject"
+           }
+          ],
+          [
+           [
+            1,
+            1,
+            0
+           ],
+           {
+            "verdict": "pass"
+           }
+          ],
+          [
+           [
+            1,
+            1,
+            1
+           ],
+           {
+            "verdict": "reject"
+           }
+          ],
+          [
+           [
+            1,
+            2,
+            0
+           ],
+           {
+            "verdict": "pass"
+           }
+          ],
+          [
+           [
+            1,
+            2,
+            1
+           ],
+           {
+            "verdict": "reject"
+           }
+          ],
+          [
+           [
+            1,
+            3,
+            0
+           ],
+           {
+            "verdict": "reject"
+           }
+          ],
+          [
+           [
+            1,
+            3,
+            1
+           ],
+           {
+            "verdict": "reject"
+           }
+          ],
+          [
+           [
+            0,
+            0,
+            0
+           ],
+           {
+            "verdict": "pass"
+           }
+          ],
+          [
+           [
+            0,
+            0,
+            1
+           ],
+           {
+            "verdict": "reject"
+           }
+          ],
+          [
+           [
+            0,
+            1,
+            0
+           ],
+           {
+            "verdict": "pass"
+           }
+          ],
+          [
+           [
+            0,
+            1,
+            1
+           ],
+           {
+            "verdict": "reject"
+           }
+          ],
+          [
+           [
+            0,
+            2,
+            0
+           ],
+           {
+            "verdict": "pass"
+           }
+          ],
+          [
+           [
+            0,
+            2,
+            1
+           ],
+           {
+            "verdict": "reject"
+           }
+          ],
+          [
+           [
+            0,
+            3,
+            0
+           ],
+           {
+            "verdict": "pass"
+           }
+          ],
+          [
+           [
+            0,
+            3,
+            1
+           ],
+           {
+            "verdict": "reject"
+           }
+          ]
+         ]
+        }
+       ]
+      ]
+     }
+    }
+   ]
+  }
+ }
+}

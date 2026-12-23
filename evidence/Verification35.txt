@@ -1,0 +1,42 @@
+Lean (version 4.24.0, x86_64-w64-windows-gnu, commit 797c613eb9b6d4ec95db23e3e00af9ac6657f24b, Release)
+Mathlib v4.24.0 f897ebcf72cd16f89ab4577d0c826cd14afaafc7
+Even31.lean SHA256 2993A47516F8F8F45DBED04D528BD5BBB4D0004E624774ECEE9374F2A875E3BB
+'Even31.in_cell' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Even31.edges' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Even31.ordered' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Even31.eval_cell' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Even31.spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Even31.mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Even31.half' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Even31.cut_even' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Even31.cut_odd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Even31.residue' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Even31.no_right_edge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Even31.edge_jump' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS Even31.lean | Lean exit 0 | 12 theorems | 12 axiom reports
+Gap34.lean SHA256 5808EE7EE5AA32F084A7BAA834B7BD2C6379DDE448CF0426C113E036B3754582
+'Gap34.zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gap34.middle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gap34.sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS Gap34.lean | Lean exit 0 | 3 theorems | 3 axiom reports
+Cost34.lean SHA256 C8A7A795489D9564FE3B417E56D43C8C193128D6715210B1E049506562ADBB13
+'Cost34.no_two' does not depend on any axioms
+'Cost34.hard' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cost34.review' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cost34.clash' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS Cost34.lean | Lean exit 0 | 4 theorems | 4 axiom reports
+Cut35.lean SHA256 6B0216425852F6BF944D202D6F6A6D11E957AF4E0AF601CE17CD941F4D1F3645
+'Cut35.collision' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cut35.peak' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cut35.vertex_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cut35.of_nogap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cut35.endpoints' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cut35.strict_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cut35.strict_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS Cut35.lean | Lean exit 0 | 7 theorems | 7 axiom reports
+Ring35.lean SHA256 B3D0ABB2EC2D11441337F2ACDAF0931D5A4069F7BDD244E03DA716217F5E1C84
+'Ring35.sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ring35.puncture' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ring35.keep_strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ring35.gap_origin' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS Ring35.lean | Lean exit 0 | 4 theorems | 4 axiom reports

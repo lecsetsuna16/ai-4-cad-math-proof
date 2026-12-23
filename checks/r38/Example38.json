@@ -1,0 +1,86 @@
+{
+  "actions": [
+    "A",
+    "B",
+    "C"
+  ],
+  "costs": [
+    1,
+    1,
+    1
+  ],
+  "rows": [
+    {
+      "answers": [
+        1,
+        1,
+        1
+      ],
+      "reject": 0
+    },
+    {
+      "answers": [
+        1,
+        5,
+        1
+      ],
+      "reject": 1
+    },
+    {
+      "answers": [
+        1,
+        1,
+        5
+      ],
+      "reject": 1
+    },
+    {
+      "answers": [
+        2,
+        2,
+        2
+      ],
+      "reject": 0
+    },
+    {
+      "answers": [
+        6,
+        2,
+        2
+      ],
+      "reject": 1
+    },
+    {
+      "answers": [
+        2,
+        2,
+        6
+      ],
+      "reject": 1
+    },
+    {
+      "answers": [
+        3,
+        3,
+        3
+      ],
+      "reject": 0
+    },
+    {
+      "answers": [
+        7,
+        3,
+        3
+      ],
+      "reject": 1
+    },
+    {
+      "answers": [
+        3,
+        7,
+        3
+      ],
+      "reject": 1
+    }
+  ]
+}

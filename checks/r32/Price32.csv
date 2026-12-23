@@ -1,0 +1,4 @@
+case,b,p,cached_sites,asks,batches,map,rule,physical_list,explicit_UV,explicit_chart,list_index,synced_replies,explicit_break_even
+hard,3,1,2,2,1,33,68,27,22,16,10,8,6
+review_fixed,4,2,4,4,1,69,248,49,52,40,24,16,6
+review_adaptive,4,2,4,3,3,69,248,49,39,30,18,12,8

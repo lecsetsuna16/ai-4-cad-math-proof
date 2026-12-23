@@ -1,0 +1,64 @@
+Lean (version 4.24.0, x86_64-w64-windows-gnu, commit 797c613eb9b6d4ec95db23e3e00af9ac6657f24b, Release)
+Mathlib v4.24.0 f897ebcf72cd16f89ab4577d0c826cd14afaafc7
+Glued30.lean SHA256 9EECC8CBFC27C6BA96A43A0EBA40216A461652416CE18B9B7E6FBB0C9DB528AF
+'Glued30.carry' does not depend on any axioms
+'Glued30.compress_sites' does not depend on any axioms
+'Glued30.threshold_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Glued30.positive_weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Glued30.clear_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Glued30.monotone_bump' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Glued30.joint_bad' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Glued30.disk_center' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Glued30.disk_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Glued30.prefix_right' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS Glued30.lean | Lean exit 0 | 10 theorems | 10 axiom reports
+Even31.lean SHA256 2993A47516F8F8F45DBED04D528BD5BBB4D0004E624774ECEE9374F2A875E3BB
+'Even31.in_cell' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Even31.edges' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Even31.ordered' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Even31.eval_cell' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Even31.spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Even31.mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Even31.half' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Even31.cut_even' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Even31.cut_odd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Even31.residue' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Even31.no_right_edge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Even31.edge_jump' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS Even31.lean | Lean exit 0 | 12 theorems | 12 axiom reports
+Path31.lean SHA256 01AEF54806A8B88C63B9BB5428F7E17A1FCA0D63A6F06B15526C38C799D32FF0
+'Path31.deterministic' does not depend on any axioms
+'Path31.replay' depends on axioms: [propext]
+'Path31.one_solves' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Path31.obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Path31.ordered_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Path31.right_local' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Path31.left_local' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Path31.constant_both' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Path31.proposition3' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS Path31.lean | Lean exit 0 | 9 theorems | 9 axiom reports
+Robust31.lean SHA256 9CFFD97CD1196C64DC87CD6287847AC0109BD896506C6E83998C2761C34A7ABF
+'Robust31.overlap_obstruction' depends on axioms: [Classical.choice]
+'Robust31.common_code' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Robust31.promised' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Robust31.strict_review' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS Robust31.lean | Lean exit 0 | 4 theorems | 4 axiom reports
+Joint32.lean SHA256 1A147E28FA39AE2FECB1ED7163EF2B77606C94032D60A03C04192F6D086F1141
+'Joint32.same_history' depends on axioms: [Classical.choice]
+'Joint32.common_action' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Joint32.certificates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Joint32.local_overlap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Joint32.shared_separates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Joint32.arbitrary_depth' depends on axioms: [Classical.choice]
+PASS Joint32.lean | Lean exit 0 | 6 theorems | 6 axiom reports
+Opposed32.lean SHA256 B78055BF8EE1BE9FFD563B96CFCA252B0D818CB9E178D5EF1295102BC632DA54
+'Opposed32.noSkip_of_image' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Opposed32.interpolate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Opposed32.endpoints' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS Opposed32.lean | Lean exit 0 | 3 theorems | 3 axiom reports
+Threshold32.lean SHA256 F527BB3A31D2DA95BE01F60DB45C2864A34EF3A9E6EED3CA6CF3A077EBB3B55A
+'Threshold32.two_lower' does not depend on any axioms
+'Threshold32.radius' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Threshold32.closed_hit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Threshold32.micro' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS Threshold32.lean | Lean exit 0 | 4 theorems | 4 axiom reports

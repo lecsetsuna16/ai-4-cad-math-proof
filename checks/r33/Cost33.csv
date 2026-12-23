@@ -1,0 +1,4 @@
+case,nsites,posts,batches,header_bits,rule_bits,list_bits,full_explicit,chart_explicit,cache_index,synced
+nominal,3,3,1,39,5,27,36,24,18,12
+wide_fixed,4,4,1,51,80,35,48,32,24,16
+wide_tree,4,3,2,51,80,35,36,24,18,12

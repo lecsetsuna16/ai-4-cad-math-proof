@@ -1,0 +1,1559 @@
+{
+ "base": {
+  "verified": 6,
+  "rows": [
+   {
+    "index": [
+     "1",
+     "3",
+     "5"
+    ],
+    "sizes": [
+     36,
+     32
+    ],
+    "conflicts": 0,
+    "status": "disjoint",
+    "common": []
+   },
+   {
+    "index": [
+     "1",
+     "3",
+     "7"
+    ],
+    "sizes": [
+     37,
+     32
+    ],
+    "conflicts": 0,
+    "status": "disjoint",
+    "common": []
+   },
+   {
+    "index": [
+     "1",
+     "3",
+     "9"
+    ],
+    "sizes": [
+     34,
+     34
+    ],
+    "conflicts": 15,
+    "status": "conflict",
+    "common": [
+     [
+      1,
+      2,
+      1
+     ]
+    ]
+   },
+   {
+    "index": [
+     "1",
+     "3",
+     "13"
+    ],
+    "sizes": [
+     37,
+     32
+    ],
+    "conflicts": 0,
+    "status": "disjoint",
+    "common": []
+   },
+   {
+    "index": [
+     "1",
+     "5",
+     "7"
+    ],
+    "sizes": [
+     34,
+     37
+    ],
+    "conflicts": 15,
+    "status": "conflict",
+    "common": [
+     [
+      1,
+      2,
+      2
+     ]
+    ]
+   },
+   {
+    "index": [
+     "1",
+     "5",
+     "9"
+    ],
+    "sizes": [
+     34,
+     37
+    ],
+    "conflicts": 15,
+    "status": "conflict",
+    "common": [
+     [
+      1,
+      2,
+      1
+     ]
+    ]
+   },
+   {
+    "index": [
+     "1",
+     "5",
+     "13"
+    ],
+    "sizes": [
+     34,
+     37
+    ],
+    "conflicts": 15,
+    "status": "conflict",
+    "common": [
+     [
+      1,
+      2,
+      2
+     ]
+    ]
+   },
+   {
+    "index": [
+     "1",
+     "7",
+     "9"
+    ],
+    "sizes": [
+     34,
+     35
+    ],
+    "conflicts": 15,
+    "status": "conflict",
+    "common": [
+     [
+      1,
+      2,
+      1
+     ]
+    ]
+   },
+   {
+    "index": [
+     "1",
+     "7",
+     "13"
+    ],
+    "sizes": [
+     34,
+     37
+    ],
+    "conflicts": 15,
+    "status": "conflict",
+    "common": [
+     [
+      1,
+      2,
+      2
+     ]
+    ]
+   },
+   {
+    "index": [
+     "1",
+     "9",
+     "13"
+    ],
+    "sizes": [
+     34,
+     35
+    ],
+    "conflicts": 15,
+    "status": "conflict",
+    "common": [
+     [
+      1,
+      1,
+      2
+     ]
+    ]
+   },
+   {
+    "index": [
+     "3",
+     "5",
+     "7"
+    ],
+    "sizes": [
+     34,
+     34
+    ],
+    "conflicts": 15,
+    "status": "conflict",
+    "common": [
+     [
+      1,
+      2,
+      2
+     ]
+    ]
+   },
+   {
+    "index": [
+     "3",
+     "5",
+     "9"
+    ],
+    "sizes": [
+     34,
+     32
+    ],
+    "conflicts": 0,
+    "status": "disjoint",
+    "common": []
+   },
+   {
+    "index": [
+     "3",
+     "5",
+     "13"
+    ],
+    "sizes": [
+     34,
+     34
+    ],
+    "conflicts": 15,
+    "status": "conflict",
+    "common": [
+     [
+      1,
+      2,
+      2
+     ]
+    ]
+   },
+   {
+    "index": [
+     "3",
+     "7",
+     "9"
+    ],
+    "sizes": [
+     32,
+     31
+    ],
+    "conflicts": 0,
+    "status": "disjoint",
+    "common": []
+   },
+   {
+    "index": [
+     "3",
+     "7",
+     "13"
+    ],
+    "sizes": [
+     34,
+     34
+    ],
+    "conflicts": 15,
+    "status": "conflict",
+    "common": [
+     [
+      1,
+      2,
+      2
+     ]
+    ]
+   },
+   {
+    "index": [
+     "3",
+     "9",
+     "13"
+    ],
+    "sizes": [
+     31,
+     31
+    ],
+    "conflicts": 0,
+    "status": "disjoint",
+    "common": []
+   },
+   {
+    "index": [
+     "5",
+     "7",
+     "9"
+    ],
+    "sizes": [
+     34,
+     35
+    ],
+    "conflicts": 15,
+    "status": "conflict",
+    "common": [
+     [
+      1,
+      1,
+      2
+     ]
+    ]
+   },
+   {
+    "index": [
+     "5",
+     "7",
+     "13"
+    ],
+    "sizes": [
+     22,
+     22
+    ],
+    "conflicts": 15,
+    "status": "conflict",
+    "common": [
+     [
+      1,
+      1,
+      1
+     ]
+    ]
+   },
+   {
+    "index": [
+     "5",
+     "9",
+     "13"
+    ],
+    "sizes": [
+     34,
+     35
+    ],
+    "conflicts": 15,
+    "status": "conflict",
+    "common": [
+     [
+      1,
+      2,
+      1
+     ]
+    ]
+   },
+   {
+    "index": [
+     "7",
+     "9",
+     "13"
+    ],
+    "sizes": [
+     34,
+     34
+    ],
+    "conflicts": 15,
+    "status": "conflict",
+    "common": [
+     [
+      1,
+      2,
+      1
+     ]
+    ]
+   }
+  ],
+  "chosen": [
+   [
+    "1",
+    "8"
+   ],
+   [
+    "3",
+    "8"
+   ],
+   [
+    "5",
+    "8"
+   ]
+  ],
+  "codes": 127
+ },
+ "error": {
+  "verified": 6,
+  "rows": [
+   {
+    "index": [
+     "1",
+     "3",
+     "5"
+    ],
+    "sizes": [
+     38,
+     33
+    ],
+    "conflicts": 0,
+    "status": "disjoint",
+    "common": []
+   },
+   {
+    "index": [
+     "1",
+     "3",
+     "7"
+    ],
+    "sizes": [
+     38,
+     33
+    ],
+    "conflicts": 0,
+    "status": "disjoint",
+    "common": []
+   },
+   {
+    "index": [
+     "1",
+     "3",
+     "9"
+    ],
+    "sizes": [
+     34,
+     35
+    ],
+    "conflicts": 15,
+    "status": "conflict",
+    "common": [
+     [
+      1,
+      2,
+      1
+     ]
+    ]
+   },
+   {
+    "index": [
+     "1",
+     "3",
+     "13"
+    ],
+    "sizes": [
+     38,
+     33
+    ],
+    "conflicts": 0,
+    "status": "disjoint",
+    "common": []
+   },
+   {
+    "index": [
+     "1",
+     "5",
+     "7"
+    ],
+    "sizes": [
+     34,
+     37
+    ],
+    "conflicts": 15,
+    "status": "conflict",
+    "common": [
+     [
+      1,
+      2,
+      2
+     ]
+    ]
+   },
+   {
+    "index": [
+     "1",
+     "5",
+     "9"
+    ],
+    "sizes": [
+     34,
+     37
+    ],
+    "conflicts": 15,
+    "status": "conflict",
+    "common": [
+     [
+      1,
+      2,
+      1
+     ]
+    ]
+   },
+   {
+    "index": [
+     "1",
+     "5",
+     "13"
+    ],
+    "sizes": [
+     34,
+     37
+    ],
+    "conflicts": 15,
+    "status": "conflict",
+    "common": [
+     [
+      1,
+      2,
+      2
+     ]
+    ]
+   },
+   {
+    "index": [
+     "1",
+     "7",
+     "9"
+    ],
+    "sizes": [
+     34,
+     35
+    ],
+    "conflicts": 15,
+    "status": "conflict",
+    "common": [
+     [
+      1,
+      2,
+      1
+     ]
+    ]
+   },
+   {
+    "index": [
+     "1",
+     "7",
+     "13"
+    ],
+    "sizes": [
+     34,
+     37
+    ],
+    "conflicts": 15,
+    "status": "conflict",
+    "common": [
+     [
+      1,
+      2,
+      2
+     ]
+    ]
+   },
+   {
+    "index": [
+     "1",
+     "9",
+     "13"
+    ],
+    "sizes": [
+     34,
+     35
+    ],
+    "conflicts": 15,
+    "status": "conflict",
+    "common": [
+     [
+      1,
+      1,
+      2
+     ]
+    ]
+   },
+   {
+    "index": [
+     "3",
+     "5",
+     "7"
+    ],
+    "sizes": [
+     34,
+     34
+    ],
+    "conflicts": 15,
+    "status": "conflict",
+    "common": [
+     [
+      1,
+      2,
+      2
+     ]
+    ]
+   },
+   {
+    "index": [
+     "3",
+     "5",
+     "9"
+    ],
+    "sizes": [
+     35,
+     32
+    ],
+    "conflicts": 0,
+    "status": "disjoint",
+    "common": []
+   },
+   {
+    "index": [
+     "3",
+     "5",
+     "13"
+    ],
+    "sizes": [
+     34,
+     34
+    ],
+    "conflicts": 15,
+    "status": "conflict",
+    "common": [
+     [
+      1,
+      2,
+      2
+     ]
+    ]
+   },
+   {
+    "index": [
+     "3",
+     "7",
+     "9"
+    ],
+    "sizes": [
+     35,
+     31
+    ],
+    "conflicts": 0,
+    "status": "disjoint",
+    "common": []
+   },
+   {
+    "index": [
+     "3",
+     "7",
+     "13"
+    ],
+    "sizes": [
+     34,
+     34
+    ],
+    "conflicts": 15,
+    "status": "conflict",
+    "common": [
+     [
+      1,
+      2,
+      2
+     ]
+    ]
+   },
+   {
+    "index": [
+     "3",
+     "9",
+     "13"
+    ],
+    "sizes": [
+     35,
+     31
+    ],
+    "conflicts": 0,
+    "status": "disjoint",
+    "common": []
+   },
+   {
+    "index": [
+     "5",
+     "7",
+     "9"
+    ],
+    "sizes": [
+     34,
+     35
+    ],
+    "conflicts": 15,
+    "status": "conflict",
+    "common": [
+     [
+      1,
+      1,
+      2
+     ]
+    ]
+   },
+   {
+    "index": [
+     "5",
+     "7",
+     "13"
+    ],
+    "sizes": [
+     22,
+     22
+    ],
+    "conflicts": 15,
+    "status": "conflict",
+    "common": [
+     [
+      1,
+      1,
+      1
+     ]
+    ]
+   },
+   {
+    "index": [
+     "5",
+     "9",
+     "13"
+    ],
+    "sizes": [
+     34,
+     35
+    ],
+    "conflicts": 15,
+    "status": "conflict",
+    "common": [
+     [
+      1,
+      2,
+      1
+     ]
+    ]
+   },
+   {
+    "index": [
+     "7",
+     "9",
+     "13"
+    ],
+    "sizes": [
+     34,
+     34
+    ],
+    "conflicts": 15,
+    "status": "conflict",
+    "common": [
+     [
+      1,
+      2,
+      1
+     ]
+    ]
+   }
+  ],
+  "chosen": [
+   [
+    "1",
+    "8"
+   ],
+   [
+    "3",
+    "8"
+   ],
+   [
+    "5",
+    "8"
+   ]
+  ],
+  "codes": 130
+ },
+ "scale": {
+  "verified": 6,
+  "rows": [
+   {
+    "index": [
+     "1",
+     "3",
+     "5"
+    ],
+    "sizes": [
+     30,
+     31
+    ],
+    "conflicts": 0,
+    "status": "disjoint",
+    "common": []
+   },
+   {
+    "index": [
+     "1",
+     "3",
+     "7"
+    ],
+    "sizes": [
+     30,
+     31
+    ],
+    "conflicts": 0,
+    "status": "disjoint",
+    "common": []
+   },
+   {
+    "index": [
+     "1",
+     "3",
+     "9"
+    ],
+    "sizes": [
+     34,
+     34
+    ],
+    "conflicts": 15,
+    "status": "conflict",
+    "common": [
+     [
+      1,
+      2,
+      1
+     ]
+    ]
+   },
+   {
+    "index": [
+     "1",
+     "3",
+     "13"
+    ],
+    "sizes": [
+     29,
+     31
+    ],
+    "conflicts": 0,
+    "status": "disjoint",
+    "common": []
+   },
+   {
+    "index": [
+     "1",
+     "5",
+     "7"
+    ],
+    "sizes": [
+     34,
+     34
+    ],
+    "conflicts": 15,
+    "status": "conflict",
+    "common": [
+     [
+      1,
+      2,
+      2
+     ]
+    ]
+   },
+   {
+    "index": [
+     "1",
+     "5",
+     "9"
+    ],
+    "sizes": [
+     34,
+     34
+    ],
+    "conflicts": 15,
+    "status": "conflict",
+    "common": [
+     [
+      1,
+      2,
+      1
+     ]
+    ]
+   },
+   {
+    "index": [
+     "1",
+     "5",
+     "13"
+    ],
+    "sizes": [
+     34,
+     34
+    ],
+    "conflicts": 15,
+    "status": "conflict",
+    "common": [
+     [
+      1,
+      2,
+      2
+     ]
+    ]
+   },
+   {
+    "index": [
+     "1",
+     "7",
+     "9"
+    ],
+    "sizes": [
+     34,
+     34
+    ],
+    "conflicts": 15,
+    "status": "conflict",
+    "common": [
+     [
+      1,
+      2,
+      1
+     ]
+    ]
+   },
+   {
+    "index": [
+     "1",
+     "7",
+     "13"
+    ],
+    "sizes": [
+     34,
+     34
+    ],
+    "conflicts": 15,
+    "status": "conflict",
+    "common": [
+     [
+      1,
+      2,
+      2
+     ]
+    ]
+   },
+   {
+    "index": [
+     "1",
+     "9",
+     "13"
+    ],
+    "sizes": [
+     34,
+     34
+    ],
+    "conflicts": 15,
+    "status": "conflict",
+    "common": [
+     [
+      1,
+      1,
+      2
+     ]
+    ]
+   },
+   {
+    "index": [
+     "3",
+     "5",
+     "7"
+    ],
+    "sizes": [
+     31,
+     34
+    ],
+    "conflicts": 12,
+    "status": "conflict",
+    "common": [
+     [
+      1,
+      2,
+      2
+     ]
+    ]
+   },
+   {
+    "index": [
+     "3",
+     "5",
+     "9"
+    ],
+    "sizes": [
+     30,
+     31
+    ],
+    "conflicts": 0,
+    "status": "disjoint",
+    "common": []
+   },
+   {
+    "index": [
+     "3",
+     "5",
+     "13"
+    ],
+    "sizes": [
+     29,
+     34
+    ],
+    "conflicts": 10,
+    "status": "conflict",
+    "common": [
+     [
+      1,
+      2,
+      2
+     ]
+    ]
+   },
+   {
+    "index": [
+     "3",
+     "7",
+     "9"
+    ],
+    "sizes": [
+     30,
+     31
+    ],
+    "conflicts": 0,
+    "status": "disjoint",
+    "common": []
+   },
+   {
+    "index": [
+     "3",
+     "7",
+     "13"
+    ],
+    "sizes": [
+     29,
+     34
+    ],
+    "conflicts": 10,
+    "status": "conflict",
+    "common": [
+     [
+      1,
+      2,
+      2
+     ]
+    ]
+   },
+   {
+    "index": [
+     "3",
+     "9",
+     "13"
+    ],
+    "sizes": [
+     29,
+     31
+    ],
+    "conflicts": 0,
+    "status": "disjoint",
+    "common": []
+   },
+   {
+    "index": [
+     "5",
+     "7",
+     "9"
+    ],
+    "sizes": [
+     34,
+     34
+    ],
+    "conflicts": 15,
+    "status": "conflict",
+    "common": [
+     [
+      1,
+      1,
+      2
+     ]
+    ]
+   },
+   {
+    "index": [
+     "5",
+     "7",
+     "13"
+    ],
+    "sizes": [
+     22,
+     22
+    ],
+    "conflicts": 15,
+    "status": "conflict",
+    "common": [
+     [
+      1,
+      1,
+      1
+     ]
+    ]
+   },
+   {
+    "index": [
+     "5",
+     "9",
+     "13"
+    ],
+    "sizes": [
+     34,
+     34
+    ],
+    "conflicts": 15,
+    "status": "conflict",
+    "common": [
+     [
+      1,
+      2,
+      1
+     ]
+    ]
+   },
+   {
+    "index": [
+     "7",
+     "9",
+     "13"
+    ],
+    "sizes": [
+     34,
+     34
+    ],
+    "conflicts": 15,
+    "status": "conflict",
+    "common": [
+     [
+      1,
+      2,
+      1
+     ]
+    ]
+   }
+  ],
+  "chosen": [
+   [
+    "1",
+    "8"
+   ],
+   [
+    "3",
+    "8"
+   ],
+   [
+    "5",
+    "8"
+   ]
+  ],
+  "codes": 95
+ },
+ "coarse": {
+  "verified": 0,
+  "rows": [
+   {
+    "index": [
+     "1",
+     "3",
+     "5"
+    ],
+    "sizes": [
+     63,
+     64
+    ],
+    "conflicts": 12,
+    "status": "conflict",
+    "common": [
+     [
+      1,
+      2,
+      3
+     ]
+    ]
+   },
+   {
+    "index": [
+     "1",
+     "3",
+     "7"
+    ],
+    "sizes": [
+     64,
+     64
+    ],
+    "conflicts": 13,
+    "status": "conflict",
+    "common": [
+     [
+      1,
+      2,
+      3
+     ]
+    ]
+   },
+   {
+    "index": [
+     "1",
+     "3",
+     "9"
+    ],
+    "sizes": [
+     40,
+     47
+    ],
+    "conflicts": 19,
+    "status": "conflict",
+    "common": [
+     [
+      1,
+      2,
+      1
+     ]
+    ]
+   },
+   {
+    "index": [
+     "1",
+     "3",
+     "13"
+    ],
+    "sizes": [
+     64,
+     63
+    ],
+    "conflicts": 13,
+    "status": "conflict",
+    "common": [
+     [
+      1,
+      2,
+      3
+     ]
+    ]
+   },
+   {
+    "index": [
+     "1",
+     "5",
+     "7"
+    ],
+    "sizes": [
+     49,
+     56
+    ],
+    "conflicts": 21,
+    "status": "conflict",
+    "common": [
+     [
+      1,
+      1,
+      1
+     ]
+    ]
+   },
+   {
+    "index": [
+     "1",
+     "5",
+     "9"
+    ],
+    "sizes": [
+     47,
+     56
+    ],
+    "conflicts": 21,
+    "status": "conflict",
+    "common": [
+     [
+      1,
+      1,
+      1
+     ]
+    ]
+   },
+   {
+    "index": [
+     "1",
+     "5",
+     "13"
+    ],
+    "sizes": [
+     49,
+     54
+    ],
+    "conflicts": 19,
+    "status": "conflict",
+    "common": [
+     [
+      1,
+      1,
+      2
+     ]
+    ]
+   },
+   {
+    "index": [
+     "1",
+     "7",
+     "9"
+    ],
+    "sizes": [
+     47,
+     56
+    ],
+    "conflicts": 21,
+    "status": "conflict",
+    "common": [
+     [
+      1,
+      1,
+      1
+     ]
+    ]
+   },
+   {
+    "index": [
+     "1",
+     "7",
+     "13"
+    ],
+    "sizes": [
+     49,
+     54
+    ],
+    "conflicts": 19,
+    "status": "conflict",
+    "common": [
+     [
+      1,
+      1,
+      2
+     ]
+    ]
+   },
+   {
+    "index": [
+     "1",
+     "9",
+     "13"
+    ],
+    "sizes": [
+     47,
+     54
+    ],
+    "conflicts": 19,
+    "status": "conflict",
+    "common": [
+     [
+      1,
+      1,
+      2
+     ]
+    ]
+   },
+   {
+    "index": [
+     "3",
+     "5",
+     "7"
+    ],
+    "sizes": [
+     49,
+     49
+    ],
+    "conflicts": 21,
+    "status": "conflict",
+    "common": [
+     [
+      1,
+      1,
+      1
+     ]
+    ]
+   },
+   {
+    "index": [
+     "3",
+     "5",
+     "9"
+    ],
+    "sizes": [
+     62,
+     66
+    ],
+    "conflicts": 11,
+    "status": "conflict",
+    "common": [
+     [
+      1,
+      2,
+      3
+     ]
+    ]
+   },
+   {
+    "index": [
+     "3",
+     "5",
+     "13"
+    ],
+    "sizes": [
+     49,
+     49
+    ],
+    "conflicts": 21,
+    "status": "conflict",
+    "common": [
+     [
+      1,
+      1,
+      1
+     ]
+    ]
+   },
+   {
+    "index": [
+     "3",
+     "7",
+     "9"
+    ],
+    "sizes": [
+     62,
+     66
+    ],
+    "conflicts": 11,
+    "status": "conflict",
+    "common": [
+     [
+      1,
+      2,
+      3
+     ]
+    ]
+   },
+   {
+    "index": [
+     "3",
+     "7",
+     "13"
+    ],
+    "sizes": [
+     49,
+     49
+    ],
+    "conflicts": 21,
+    "status": "conflict",
+    "common": [
+     [
+      1,
+      1,
+      1
+     ]
+    ]
+   },
+   {
+    "index": [
+     "3",
+     "9",
+     "13"
+    ],
+    "sizes": [
+     62,
+     66
+    ],
+    "conflicts": 11,
+    "status": "conflict",
+    "common": [
+     [
+      1,
+      2,
+      3
+     ]
+    ]
+   },
+   {
+    "index": [
+     "5",
+     "7",
+     "9"
+    ],
+    "sizes": [
+     49,
+     56
+    ],
+    "conflicts": 21,
+    "status": "conflict",
+    "common": [
+     [
+      1,
+      1,
+      1
+     ]
+    ]
+   },
+   {
+    "index": [
+     "5",
+     "7",
+     "13"
+    ],
+    "sizes": [
+     29,
+     29
+    ],
+    "conflicts": 15,
+    "status": "conflict",
+    "common": [
+     [
+      1,
+      1,
+      1
+     ]
+    ]
+   },
+   {
+    "index": [
+     "5",
+     "9",
+     "13"
+    ],
+    "sizes": [
+     49,
+     56
+    ],
+    "conflicts": 21,
+    "status": "conflict",
+    "common": [
+     [
+      1,
+      1,
+      1
+     ]
+    ]
+   },
+   {
+    "index": [
+     "7",
+     "9",
+     "13"
+    ],
+    "sizes": [
+     49,
+     56
+    ],
+    "conflicts": 21,
+    "status": "conflict",
+    "common": [
+     [
+      1,
+      1,
+      1
+     ]
+    ]
+   }
+  ]
+ }
+}

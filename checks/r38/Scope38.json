@@ -1,0 +1,129 @@
+{
+ "boundary": {
+  "empty_budget_collision": [
+   "0x3"
+  ],
+  "or_all": 6,
+  "or_minimal": 3,
+  "or_opt": 2
+ },
+ "majority": [
+  {
+   "budget": 3,
+   "counts": {
+    "roots": [
+     "q2",
+     "q3",
+     "q4"
+    ],
+    "sizes": [
+     26,
+     14
+    ],
+    "uncovered": 0,
+    "work": 40
+   },
+   "depth": 4,
+   "n": 4,
+   "pieces": 8,
+   "viable_first": []
+  },
+  {
+   "budget": 4,
+   "counts": {
+    "roots": [
+     "q2",
+     "q3",
+     "q4",
+     "q5"
+    ],
+    "sizes": [
+     52,
+     28
+    ],
+    "uncovered": 0,
+    "work": 80
+   },
+   "depth": 5,
+   "n": 5,
+   "pieces": 16,
+   "viable_first": [
+    "q5"
+   ]
+  },
+  {
+   "budget": 5,
+   "counts": {
+    "roots": [
+     "q2",
+     "q3",
+     "q4",
+     "q5",
+     "q6"
+    ],
+    "sizes": [
+     104,
+     56
+    ],
+    "uncovered": 0,
+    "work": 160
+   },
+   "depth": 6,
+   "n": 6,
+   "pieces": 32,
+   "viable_first": [
+    "q5",
+    "q6"
+   ]
+  },
+  {
+   "budget": 6,
+   "counts": {
+    "roots": [
+     "q2",
+     "q3",
+     "q4",
+     "q5",
+     "q6",
+     "q7"
+    ],
+    "sizes": [
+     208,
+     112
+    ],
+    "uncovered": 0,
+    "work": 320
+   },
+   "depth": 7,
+   "n": 7,
+   "pieces": 64,
+   "viable_first": [
+    "q5",
+    "q6",
+    "q7"
+   ]
+  }
+ ],
+ "signature": {
+  "classifications": [
+   "10",
+   "10",
+   "10",
+   "10",
+   "01",
+   "01",
+   "00",
+   "00"
+  ],
+  "conditional_lower": [
+   2,
+   7
+  ],
+  "first_answer_options_covered": 255,
+  "mask_pair": [
+   15,
+   48
+  ],
+  "note": "Algebra of necessary conditions only. Upper bound needs the continuous projection certificate."
+ }
+}

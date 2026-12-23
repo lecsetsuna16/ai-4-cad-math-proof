@@ -1,0 +1,27 @@
+{
+ "all": {
+  "supports": 28745,
+  "clauses": 30066,
+  "polynomials": 29956,
+  "max_degree": 5,
+  "event_points": 25639,
+  "cells": 51277,
+  "depth": 64,
+  "nonzero_masks": 2281
+ },
+ "filtered": {
+  "supports": 28745,
+  "clauses": 16396,
+  "polynomials": 17137,
+  "max_degree": 5,
+  "event_points": 21007,
+  "cells": 42013,
+  "depth": 64,
+  "nonzero_masks": 2281
+ },
+ "all_s": 33.70591,
+ "filtered_s": 28.17856,
+ "quick_s": 0.11895,
+ "aligned": 21007,
+ "masks": 2281
+}

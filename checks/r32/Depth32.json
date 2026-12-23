@@ -1,0 +1,15 @@
+[
+ {
+  "n": 10,
+  "points": 450,
+  "sources": 84,
+  "signatures": 47,
+  "adaptive": [
+   null,
+   null,
+   0
+  ],
+  "states": 427,
+  "fixed3": null
+ }
+]

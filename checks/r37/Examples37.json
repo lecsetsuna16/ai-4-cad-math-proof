@@ -1,0 +1,110 @@
+[
+ {
+  "steps": [
+   {
+    "buy": [
+     "J1"
+    ],
+    "fee": 1,
+    "receipts": [
+     1
+    ],
+    "prior": 128,
+    "left": 64,
+    "low": 28,
+    "high": 36,
+    "request": "0800",
+    "answer": "80",
+    "request_bits": 9,
+    "answer_bits": 1,
+    "wire_bytes": 3,
+    "measurements": 0,
+    "box_checks": 1,
+    "weight_bits": 0,
+    "fallback": 0
+   },
+   {
+    "buy": [
+     "M4",
+     "X1",
+     "R"
+    ],
+    "fee": 4,
+    "receipts": [
+     5,
+     0,
+     1
+    ],
+    "prior": 64,
+    "left": 2,
+    "low": 2,
+    "high": 0,
+    "request": "1bcf00",
+    "answer": "64",
+    "request_bits": 17,
+    "answer_bits": 7,
+    "wire_bytes": 4,
+    "measurements": 2,
+    "box_checks": 1,
+    "weight_bits": 1,
+    "fallback": 0
+   }
+  ],
+  "classes": 2,
+  "label": "pass"
+ },
+ {
+  "steps": [
+   {
+    "buy": [
+     "J1"
+    ],
+    "fee": 1,
+    "receipts": [
+     1
+    ],
+    "prior": 960,
+    "left": 480,
+    "low": 210,
+    "high": 270,
+    "request": "0800",
+    "answer": "80",
+    "request_bits": 9,
+    "answer_bits": 1,
+    "wire_bytes": 3,
+    "measurements": 0,
+    "box_checks": 1,
+    "weight_bits": 0,
+    "fallback": 0
+   },
+   {
+    "buy": [
+     "J3",
+     "X1",
+     "Y2"
+    ],
+    "fee": 7,
+    "receipts": [
+     0,
+     0,
+     3
+    ],
+    "prior": 480,
+    "left": 30,
+    "low": 0,
+    "high": 30,
+    "request": "1a4e80",
+    "answer": "30",
+    "request_bits": 17,
+    "answer_bits": 4,
+    "wire_bytes": 4,
+    "measurements": 0,
+    "box_checks": 1,
+    "weight_bits": 3,
+    "fallback": 0
+   }
+  ],
+  "classes": 30,
+  "label": "reject"
+ }
+]

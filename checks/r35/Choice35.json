@@ -1,0 +1,937 @@
+{
+ "counts": {
+  "triples": 46944,
+  "signs": 15390,
+  "sum_cert": 99,
+  "singular": 11520,
+  "family_interval": 21699,
+  "family_and_sum": 99,
+  "total_sites": 200,
+  "all_distinct": 1313400,
+  "active_sites": 80,
+  "structural_old": 0
+ },
+ "peak_slack": "21/20",
+ "templates": [
+  {
+   "index": [
+    1,
+    3,
+    5
+   ],
+   "physical": 3375,
+   "rank3": true,
+   "signs": true,
+   "peaks": 2,
+   "shape": {
+    "affine": 146,
+    "monotone": 60,
+    "peak": 2,
+    "convex": 2
+   },
+   "stage": "local",
+   "whole_strip": "unproved",
+   "isolator": null,
+   "qualified": 0,
+   "points": [
+    [
+     1,
+     8
+    ],
+    [
+     3,
+     8
+    ],
+    [
+     5,
+     8
+    ]
+   ],
+   "loss": "5347799/3241080",
+   "margin": "-2775281/20256750",
+   "low": "124315781/20256750",
+   "high": "62664203/10128375",
+   "threshold": "6",
+   "factors": [
+    "2998000/2997999",
+    "2998000/2997999",
+    "2998000/2997999"
+   ]
+  },
+  {
+   "index": [
+    1,
+    3,
+    7
+   ],
+   "physical": 2700,
+   "rank3": true,
+   "signs": true,
+   "peaks": 2,
+   "shape": {
+    "affine": 146,
+    "monotone": 60,
+    "peak": 2,
+    "convex": 2
+   },
+   "stage": "local",
+   "whole_strip": "unproved",
+   "isolator": null,
+   "qualified": 0,
+   "points": [
+    [
+     1,
+     8
+    ],
+    [
+     3,
+     8
+    ],
+    [
+     7,
+     8
+    ]
+   ],
+   "loss": "395737121/239839920",
+   "margin": "-55841647/749499750",
+   "low": "4552840147/749499750",
+   "high": "2341997386/374749875",
+   "threshold": "6",
+   "factors": [
+    "2998000/2997999",
+    "2998000/2997999",
+    "2998000/2997999"
+   ]
+  },
+  {
+   "index": [
+    1,
+    3,
+    9
+   ],
+   "physical": 2700,
+   "rank3": false,
+   "signs": false,
+   "peaks": 2,
+   "shape": {
+    "affine": 82,
+    "monotone": 70,
+    "convex": 2,
+    "peak": 2
+   },
+   "stage": "local",
+   "whole_strip": "unproved",
+   "isolator": null,
+   "qualified": 0,
+   "points": [
+    [
+     1,
+     8
+    ],
+    [
+     3,
+     8
+    ],
+    [
+     9,
+     8
+    ]
+   ],
+   "loss": "24733571/14989995",
+   "margin": "-2324952187/749499750",
+   "low": "6821950687/749499750",
+   "high": "2549794187/749499750",
+   "threshold": "6",
+   "factors": [
+    "2998000/2997999",
+    "2998000/2997999",
+    "2998000/2997999"
+   ]
+  },
+  {
+   "index": [
+    1,
+    3,
+    13
+   ],
+   "physical": 2475,
+   "rank3": true,
+   "signs": true,
+   "peaks": 2,
+   "shape": {
+    "affine": 146,
+    "monotone": 60,
+    "peak": 2,
+    "convex": 2
+   },
+   "stage": "local",
+   "whole_strip": "unproved",
+   "isolator": null,
+   "qualified": 0,
+   "points": [
+    [
+     1,
+     8
+    ],
+    [
+     3,
+     8
+    ],
+    [
+     13,
+     8
+    ]
+   ],
+   "loss": "593605679/359759880",
+   "margin": "-120681191/2248499250",
+   "low": "13611676691/2248499250",
+   "high": "7049414033/1124249625",
+   "threshold": "6",
+   "factors": [
+    "2998000/2997999",
+    "2998000/2997999",
+    "2998000/2997999"
+   ]
+  },
+  {
+   "index": [
+    1,
+    5,
+    7
+   ],
+   "physical": 2700,
+   "rank3": true,
+   "signs": false,
+   "peaks": 2,
+   "shape": {
+    "affine": 162,
+    "monotone": 68,
+    "convex": 2,
+    "peak": 2
+   },
+   "stage": "range",
+   "whole_strip": "unproved",
+   "isolator": null,
+   "qualified": 0,
+   "points": [
+    [
+     1,
+     8
+    ],
+    [
+     5,
+     8
+    ],
+    [
+     7,
+     8
+    ]
+   ],
+   "loss": "131912377/79946640",
+   "margin": "-799342799/249833250",
+   "low": "2298342299/249833250",
+   "high": "390301337/124916625",
+   "threshold": "6",
+   "factors": [
+    "2998000/2997999",
+    "2998000/2997999",
+    "2998000/2997999"
+   ]
+  },
+  {
+   "index": [
+    1,
+    5,
+    9
+   ],
+   "physical": 2700,
+   "rank3": false,
+   "signs": false,
+   "peaks": 2,
+   "shape": {
+    "affine": 100,
+    "monotone": 90,
+    "convex": 2,
+    "peak": 2
+   },
+   "stage": "local",
+   "whole_strip": "unproved",
+   "isolator": null,
+   "qualified": 0,
+   "points": [
+    [
+     1,
+     8
+    ],
+    [
+     5,
+     8
+    ],
+    [
+     9,
+     8
+    ]
+   ],
+   "loss": "21985397/13324440",
+   "margin": "-2136022319/666222000",
+   "low": "6133354319/666222000",
+   "high": "2197085569/666222000",
+   "threshold": "6",
+   "factors": [
+    "2998000/2997999",
+    "2998000/2997999",
+    "2998000/2997999"
+   ]
+  },
+  {
+   "index": [
+    1,
+    5,
+    13
+   ],
+   "physical": 2475,
+   "rank3": true,
+   "signs": false,
+   "peaks": 2,
+   "shape": {
+    "affine": 162,
+    "monotone": 68,
+    "convex": 2,
+    "peak": 2
+   },
+   "stage": "range",
+   "whole_strip": "unproved",
+   "isolator": null,
+   "qualified": 0,
+   "points": [
+    [
+     1,
+     8
+    ],
+    [
+     5,
+     8
+    ],
+    [
+     13,
+     8
+    ]
+   ],
+   "loss": "296802847/179879940",
+   "margin": "-7147241441/2248499250",
+   "low": "20638236941/2248499250",
+   "high": "3536133908/1124249625",
+   "threshold": "6",
+   "factors": [
+    "2998000/2997999",
+    "2998000/2997999",
+    "2998000/2997999"
+   ]
+  },
+  {
+   "index": [
+    1,
+    7,
+    9
+   ],
+   "physical": 2160,
+   "rank3": false,
+   "signs": false,
+   "peaks": 2,
+   "shape": {
+    "affine": 100,
+    "monotone": 90,
+    "convex": 2,
+    "peak": 2
+   },
+   "stage": "local",
+   "whole_strip": "unproved",
+   "isolator": null,
+   "qualified": 0,
+   "points": [
+    [
+     1,
+     8
+    ],
+    [
+     7,
+     8
+    ],
+    [
+     9,
+     8
+    ]
+   ],
+   "loss": "395737141/239839920",
+   "margin": "-37823818367/11991996000",
+   "low": "109775794367/11991996000",
+   "high": "40172123617/11991996000",
+   "threshold": "6",
+   "factors": [
+    "2998000/2997999",
+    "2998000/2997999",
+    "2998000/2997999"
+   ]
+  },
+  {
+   "index": [
+    1,
+    7,
+    13
+   ],
+   "physical": 1980,
+   "rank3": true,
+   "signs": false,
+   "peaks": 2,
+   "shape": {
+    "affine": 162,
+    "monotone": 68,
+    "convex": 2,
+    "peak": 2
+   },
+   "stage": "range",
+   "whole_strip": "unproved",
+   "isolator": null,
+   "qualified": 0,
+   "points": [
+    [
+     1,
+     8
+    ],
+    [
+     7,
+     8
+    ],
+    [
+     13,
+     8
+    ]
+   ],
+   "loss": "1187211373/719519760",
+   "margin": "-7006710191/2248499250",
+   "low": "20497705691/2248499250",
+   "high": "3606399533/1124249625",
+   "threshold": "6",
+   "factors": [
+    "2998000/2997999",
+    "2998000/2997999",
+    "2998000/2997999"
+   ]
+  },
+  {
+   "index": [
+    1,
+    9,
+    13
+   ],
+   "physical": 1980,
+   "rank3": false,
+   "signs": false,
+   "peaks": 2,
+   "shape": {
+    "affine": 100,
+    "monotone": 90,
+    "convex": 2,
+    "peak": 2
+   },
+   "stage": "local",
+   "whole_strip": "unproved",
+   "isolator": null,
+   "qualified": 0,
+   "points": [
+    [
+     1,
+     8
+    ],
+    [
+     9,
+     8
+    ],
+    [
+     13,
+     8
+    ]
+   ],
+   "loss": "593605709/359759880",
+   "margin": "-56423435863/17987994000",
+   "low": "164351399863/17987994000",
+   "high": "60570477113/17987994000",
+   "threshold": "6",
+   "factors": [
+    "2998000/2997999",
+    "2998000/2997999",
+    "2998000/2997999"
+   ]
+  },
+  {
+   "index": [
+    3,
+    5,
+    7
+   ],
+   "physical": 2700,
+   "rank3": true,
+   "signs": false,
+   "peaks": 0,
+   "shape": {
+    "affine": 234
+   },
+   "stage": "shape",
+   "whole_strip": "shape",
+   "isolator": null,
+   "qualified": 0,
+   "points": [
+    [
+     3,
+     8
+    ],
+    [
+     5,
+     8
+    ],
+    [
+     7,
+     8
+    ]
+   ],
+   "loss": "26382473/15989328",
+   "margin": "-30354791/9993330",
+   "low": "90314771/9993330",
+   "high": "29605189/9993330",
+   "threshold": "6",
+   "factors": [
+    "2998000/2997999",
+    "2998000/2997999",
+    "2998000/2997999"
+   ]
+  },
+  {
+   "index": [
+    3,
+    5,
+    9
+   ],
+   "physical": 2700,
+   "rank3": true,
+   "signs": true,
+   "peaks": 0,
+   "shape": {
+    "affine": 146,
+    "monotone": 64
+   },
+   "stage": "shape",
+   "whole_strip": "shape",
+   "isolator": null,
+   "qualified": 0,
+   "points": [
+    [
+     3,
+     8
+    ],
+    [
+     5,
+     8
+    ],
+    [
+     9,
+     8
+    ]
+   ],
+   "loss": "1465693/888296",
+   "margin": "-360899/5551850",
+   "low": "33671999/5551850",
+   "high": "16974767/2775925",
+   "threshold": "6",
+   "factors": [
+    "2998000/2997999",
+    "2998000/2997999",
+    "2998000/2997999"
+   ]
+  },
+  {
+   "index": [
+    3,
+    5,
+    13
+   ],
+   "physical": 2475,
+   "rank3": true,
+   "signs": false,
+   "peaks": 0,
+   "shape": {
+    "affine": 234
+   },
+   "stage": "shape",
+   "whole_strip": "shape",
+   "isolator": null,
+   "qualified": 0,
+   "points": [
+    [
+     3,
+     8
+    ],
+    [
+     5,
+     8
+    ],
+    [
+     13,
+     8
+    ]
+   ],
+   "loss": "14840141/8993997",
+   "margin": "-271319369/89939970",
+   "low": "810959189/89939970",
+   "high": "268320451/89939970",
+   "threshold": "6",
+   "factors": [
+    "2998000/2997999",
+    "2998000/2997999",
+    "2998000/2997999"
+   ]
+  },
+  {
+   "index": [
+    3,
+    7,
+    9
+   ],
+   "physical": 2160,
+   "rank3": true,
+   "signs": true,
+   "peaks": 0,
+   "shape": {
+    "affine": 146,
+    "monotone": 64
+   },
+   "stage": "shape",
+   "whole_strip": "shape",
+   "isolator": null,
+   "qualified": 0,
+   "points": [
+    [
+     3,
+     8
+    ],
+    [
+     7,
+     8
+    ],
+    [
+     9,
+     8
+    ]
+   ],
+   "loss": "79147421/47967984",
+   "margin": "-375523/149899950",
+   "low": "899775223/149899950",
+   "high": "463003084/74949975",
+   "threshold": "6",
+   "factors": [
+    "2998000/2997999",
+    "2998000/2997999",
+    "2998000/2997999"
+   ]
+  },
+  {
+   "index": [
+    3,
+    7,
+    13
+   ],
+   "physical": 1980,
+   "rank3": true,
+   "signs": false,
+   "peaks": 0,
+   "shape": {
+    "affine": 234
+   },
+   "stage": "shape",
+   "whole_strip": "shape",
+   "isolator": null,
+   "qualified": 0,
+   "points": [
+    [
+     3,
+     8
+    ],
+    [
+     7,
+     8
+    ],
+    [
+     13,
+     8
+    ]
+   ],
+   "loss": "237442253/143903952",
+   "margin": "-265698119/89939970",
+   "low": "805337939/89939970",
+   "high": "273941701/89939970",
+   "threshold": "6",
+   "factors": [
+    "2998000/2997999",
+    "2998000/2997999",
+    "2998000/2997999"
+   ]
+  },
+  {
+   "index": [
+    3,
+    9,
+    13
+   ],
+   "physical": 1980,
+   "rank3": true,
+   "signs": true,
+   "peaks": 0,
+   "shape": {
+    "affine": 146,
+    "monotone": 64
+   },
+   "stage": "shape",
+   "whole_strip": "shape",
+   "isolator": null,
+   "qualified": 99,
+   "points": [
+    [
+     3,
+     8
+    ],
+    [
+     9,
+     8
+    ],
+    [
+     13,
+     8
+    ]
+   ],
+   "loss": "118721131/71951976",
+   "margin": "8242181/449699850",
+   "low": "2689956919/449699850",
+   "high": "1393693627/224849925",
+   "threshold": "6",
+   "factors": [
+    "2998000/2997999",
+    "2998000/2997999",
+    "2998000/2997999"
+   ]
+  },
+  {
+   "index": [
+    5,
+    7,
+    9
+   ],
+   "physical": 2160,
+   "rank3": true,
+   "signs": false,
+   "peaks": 0,
+   "shape": {
+    "affine": 162,
+    "monotone": 72
+   },
+   "stage": "shape",
+   "whole_strip": "shape",
+   "isolator": null,
+   "qualified": 0,
+   "points": [
+    [
+     5,
+     8
+    ],
+    [
+     7,
+     8
+    ],
+    [
+     9,
+     8
+    ]
+   ],
+   "loss": "79147423/47967984",
+   "margin": "-468812873/149899950",
+   "low": "1368212573/149899950",
+   "high": "228784409/74949975",
+   "threshold": "6",
+   "factors": [
+    "2998000/2997999",
+    "2998000/2997999",
+    "2998000/2997999"
+   ]
+  },
+  {
+   "index": [
+    5,
+    7,
+    13
+   ],
+   "physical": 1980,
+   "rank3": false,
+   "signs": false,
+   "peaks": 0,
+   "shape": {
+    "affine": 244
+   },
+   "stage": "shape",
+   "whole_strip": "shape",
+   "isolator": null,
+   "qualified": 0,
+   "points": [
+    [
+     5,
+     8
+    ],
+    [
+     7,
+     8
+    ],
+    [
+     13,
+     8
+    ]
+   ],
+   "loss": "237442259/143903952",
+   "margin": "-205925287/44969985",
+   "low": "475745197/44969985",
+   "high": "63894623/44969985",
+   "threshold": "6",
+   "factors": [
+    "2998000/2997999",
+    "2998000/2997999",
+    "2998000/2997999"
+   ]
+  },
+  {
+   "index": [
+    5,
+    9,
+    13
+   ],
+   "physical": 1980,
+   "rank3": true,
+   "signs": false,
+   "peaks": 0,
+   "shape": {
+    "affine": 162,
+    "monotone": 72
+   },
+   "stage": "shape",
+   "whole_strip": "shape",
+   "isolator": null,
+   "qualified": 0,
+   "points": [
+    [
+     5,
+     8
+    ],
+    [
+     9,
+     8
+    ],
+    [
+     13,
+     8
+    ]
+   ],
+   "loss": "59360567/35975988",
+   "margin": "-1397069869/449699850",
+   "low": "4095268969/449699850",
+   "high": "691037602/224849925",
+   "threshold": "6",
+   "factors": [
+    "2998000/2997999",
+    "2998000/2997999",
+    "2998000/2997999"
+   ]
+  },
+  {
+   "index": [
+    7,
+    9,
+    13
+   ],
+   "physical": 1584,
+   "rank3": true,
+   "signs": false,
+   "peaks": 0,
+   "shape": {
+    "affine": 162,
+    "monotone": 72
+   },
+   "stage": "shape",
+   "whole_strip": "shape",
+   "isolator": null,
+   "qualified": 0,
+   "points": [
+    [
+     7,
+     8
+    ],
+    [
+     9,
+     8
+    ],
+    [
+     13,
+     8
+    ]
+   ],
+   "loss": "237442265/143903952",
+   "margin": "-1368963619/449699850",
+   "low": "4067162719/449699850",
+   "high": "705090727/224849925",
+   "threshold": "6",
+   "factors": [
+    "2998000/2997999",
+    "2998000/2997999",
+    "2998000/2997999"
+   ]
+  }
+ ],
+ "choice": {
+  "index": [
+   3,
+   9,
+   13
+  ],
+  "physical": 1980,
+  "rank3": true,
+  "signs": true,
+  "peaks": 0,
+  "shape": {
+   "affine": 146,
+   "monotone": 64
+  },
+  "stage": "shape",
+  "whole_strip": "shape",
+  "isolator": null,
+  "qualified": 99,
+  "points": [
+   [
+    3,
+    8
+   ],
+   [
+    9,
+    8
+   ],
+   [
+    13,
+    8
+   ]
+  ],
+  "loss": "118721131/71951976",
+  "margin": "8242181/449699850",
+  "low": "2689956919/449699850",
+  "high": "1393693627/224849925",
+  "threshold": "6",
+  "factors": [
+   "2998000/2997999",
+   "2998000/2997999",
+   "2998000/2997999"
+  ]
+ },
+ "certified_interval": true
+}

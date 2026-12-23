@@ -1,0 +1,43 @@
+Lean (version 4.24.0, x86_64-w64-windows-gnu, commit 797c613eb9b6d4ec95db23e3e00af9ac6657f24b, Release)
+Mathlib v4.24.0 f897ebcf72cd16f89ab4577d0c826cd14afaafc7
+Even31.lean SHA256 2993A47516F8F8F45DBED04D528BD5BBB4D0004E624774ECEE9374F2A875E3BB
+'Even31.in_cell' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Even31.edges' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Even31.ordered' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Even31.eval_cell' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Even31.spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Even31.mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Even31.half' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Even31.cut_even' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Even31.cut_odd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Even31.residue' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Even31.no_right_edge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Even31.edge_jump' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS Even31.lean | Lean exit 0 | 12 theorems | 12 axiom reports
+Select33.lean SHA256 FC89EE0EBF73C5B13384DE545D719436DD715D5586EDF81881A058E23ABFBE38
+'Select33.mid_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Select33.choose_open' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Select33.joint' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS Select33.lean | Lean exit 0 | 3 theorems | 3 axiom reports
+Group33.lean SHA256 D5F55227A29517631F477D8CBAA7C892A2EFE41A85366FD4E1D3C045B826882D
+'Group33.ends' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Group33.unique_loss' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Group33.diagonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Group33.path_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Group33.box_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Group33.bracket' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Group33.to_blocks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Group33.sandwich' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Group33.ordered_decoder' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Group33.interpolate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Group33.endpoints' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS Group33.lean | Lean exit 0 | 11 theorems | 11 axiom reports
+Image33.lean SHA256 268FB4D04155A3B0AF10FCF52BF6AAAE0C23CFC10ED579E5B5B19B078954BC5C
+'Image33.exact_band' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Image33.continuous_band' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS Image33.lean | Lean exit 0 | 2 theorems | 2 axiom reports
+Cracks33.lean SHA256 E5EE99A7D2AFBEFBFEB83B981FAE4A760B67622117FDE5474AFD425EA38C9509
+'Cracks33.zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cracks33.strip' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cracks33.triple' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS Cracks33.lean | Lean exit 0 | 3 theorems | 3 axiom reports

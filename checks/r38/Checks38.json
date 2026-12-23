@@ -1,0 +1,170 @@
+{
+ "V1": {
+  "V": 6,
+  "cut_check_nodes": 25,
+  "first_missing": 0,
+  "independent_leaf_counts": [
+   248,
+   168,
+   90,
+   78
+  ],
+  "lower_dag_nodes": 133,
+  "one_row_proof_support": 0
+ },
+ "V2": {
+  "V": 7,
+  "cut_check_nodes": 0,
+  "first_missing": 9,
+  "independent_leaf_counts": [
+   2395,
+   1373,
+   1101,
+   910
+  ],
+  "lower_dag_nodes": 302,
+  "one_row_proof_support": 0
+ },
+ "V3": {
+  "V": 5,
+  "cut_check_nodes": 0,
+  "first_missing": 13,
+  "independent_leaf_counts": [
+   1650,
+   1358
+  ],
+  "lower_dag_nodes": 149,
+  "one_row_proof_support": 0
+ },
+ "V4": {
+  "V": 6,
+  "cut_check_nodes": 0,
+  "first_missing": 1,
+  "independent_leaf_counts": [
+   186
+  ],
+  "lower_dag_nodes": 63,
+  "one_row_proof_support": 0
+ },
+ "V5": {
+  "V": 9,
+  "cut_check_nodes": 0,
+  "first_missing": 1,
+  "independent_leaf_counts": [
+   2295
+  ],
+  "lower_dag_nodes": 511,
+  "one_row_proof_support": 0
+ },
+ "bands": {
+  "V": 6,
+  "cut_check_nodes": 0,
+  "first_missing": 3,
+  "independent_leaf_counts": [
+   1274,
+   572
+  ],
+  "lower_dag_nodes": 264,
+  "one_row_proof_support": 3
+ },
+ "base": {
+  "V": 4,
+  "cut_check_nodes": 0,
+  "first_missing": 64,
+  "independent_leaf_counts": [
+   92,
+   32,
+   0
+  ],
+  "lower_dag_nodes": 71,
+  "one_row_proof_support": 4
+ },
+ "high": {
+  "V": 8,
+  "cut_check_nodes": 0,
+  "first_missing": 44,
+  "independent_leaf_counts": [
+   19861,
+   13380
+  ],
+  "lower_dag_nodes": 650,
+  "one_row_proof_support": 5
+ },
+ "low": {
+  "V": 5,
+  "cut_check_nodes": 0,
+  "first_missing": 6,
+  "independent_leaf_counts": [
+   304,
+   76
+  ],
+  "lower_dag_nodes": 85,
+  "one_row_proof_support": 3
+ },
+ "maj4": {
+  "V": 4,
+  "cut_check_nodes": 5,
+  "first_missing": 0,
+  "independent_leaf_counts": [
+   26,
+   14
+  ],
+  "lower_dag_nodes": 23,
+  "one_row_proof_support": 0
+ },
+ "maj5": {
+  "V": 5,
+  "cut_check_nodes": 5,
+  "first_missing": 0,
+  "independent_leaf_counts": [
+   52,
+   28
+  ],
+  "lower_dag_nodes": 53,
+  "one_row_proof_support": 0
+ },
+ "maj6": {
+  "V": 6,
+  "cut_check_nodes": 5,
+  "first_missing": 0,
+  "independent_leaf_counts": [
+   104,
+   56
+  ],
+  "lower_dag_nodes": 116,
+  "one_row_proof_support": 0
+ },
+ "maj7": {
+  "V": 7,
+  "cut_check_nodes": 5,
+  "first_missing": 0,
+  "independent_leaf_counts": [
+   208,
+   112
+  ],
+  "lower_dag_nodes": 252,
+  "one_row_proof_support": 0
+ },
+ "mid": {
+  "V": 8,
+  "cut_check_nodes": 0,
+  "first_missing": 20,
+  "independent_leaf_counts": [
+   12467,
+   8332
+  ],
+  "lower_dag_nodes": 329,
+  "one_row_proof_support": 5
+ },
+ "pure": {
+  "V": 6,
+  "cut_check_nodes": 0,
+  "first_missing": 3,
+  "independent_leaf_counts": [
+   2150,
+   1025
+  ],
+  "lower_dag_nodes": 260,
+  "one_row_proof_support": 3
+ }
+}

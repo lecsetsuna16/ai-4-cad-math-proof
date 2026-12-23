@@ -1,0 +1,356 @@
+{
+ "orig": {
+  "hindsight": [
+   [
+    2,
+    64
+   ]
+  ],
+  "max_shortest": 2,
+  "split_bound": 3,
+  "budgets": [
+   {
+    "price": 2,
+    "blocked_pairs": 1536,
+    "example": [
+     [
+      0,
+      [
+       0,
+       0,
+       0,
+       0
+      ]
+     ],
+     [
+      1,
+      [
+       0,
+       0,
+       0,
+       0
+      ]
+     ]
+    ],
+    "labels": [
+     0,
+     0
+    ],
+    "common_starts": []
+   },
+   {
+    "price": 3,
+    "blocked_pairs": 0,
+    "example": null,
+    "labels": [],
+    "common_starts": [
+     "J1",
+     "J2",
+     "J3",
+     "J4",
+     "H1",
+     "H2"
+    ]
+   },
+   {
+    "price": 4,
+    "blocked_pairs": 0,
+    "example": null,
+    "labels": [],
+    "common_starts": [
+     "J1",
+     "J2",
+     "J3",
+     "J4",
+     "H1",
+     "H2",
+     "M1",
+     "M2",
+     "M3",
+     "M4"
+    ]
+   }
+  ]
+ },
+ "band": {
+  "hindsight": [
+   [
+    2,
+    60
+   ],
+   [
+    3,
+    52
+   ],
+   [
+    4,
+    13
+   ],
+   [
+    5,
+    3
+   ]
+  ],
+  "max_shortest": 5,
+  "split_bound": 5,
+  "budgets": [
+   {
+    "price": 5,
+    "blocked_pairs": 0,
+    "example": null,
+    "labels": [],
+    "common_starts": [
+     "X1",
+     "R"
+    ]
+   },
+   {
+    "price": 6,
+    "blocked_pairs": 0,
+    "example": null,
+    "labels": [],
+    "common_starts": [
+     "J1",
+     "J2",
+     "M2",
+     "J3",
+     "J4",
+     "C3",
+     "X1",
+     "X2",
+     "C4",
+     "R"
+    ]
+   }
+  ]
+ },
+ "small": {
+  "hindsight": [
+   [
+    2,
+    36
+   ],
+   [
+    3,
+    24
+   ],
+   [
+    4,
+    4
+   ]
+  ],
+  "max_shortest": 4,
+  "split_bound": 4,
+  "budgets": [
+   {
+    "price": 4,
+    "blocked_pairs": 0,
+    "example": null,
+    "labels": [],
+    "common_starts": [
+     "X1"
+    ]
+   },
+   {
+    "price": 5,
+    "blocked_pairs": 0,
+    "example": null,
+    "labels": [],
+    "common_starts": [
+     "J1",
+     "J2",
+     "M2",
+     "J3",
+     "J4",
+     "C3",
+     "X1",
+     "X2",
+     "C4",
+     "R"
+    ]
+   }
+  ]
+ },
+ "medium": {
+  "hindsight": [
+   [
+    2,
+    229
+   ],
+   [
+    3,
+    165
+   ],
+   [
+    4,
+    43
+   ],
+   [
+    5,
+    3
+   ],
+   [
+    6,
+    6
+   ],
+   [
+    7,
+    2
+   ]
+  ],
+  "max_shortest": 7,
+  "split_bound": 8,
+  "budgets": [
+   {
+    "price": 7,
+    "blocked_pairs": 6,
+    "example": [
+     [
+      0,
+      0,
+      0,
+      3,
+      [
+       0,
+       -1,
+       0
+      ]
+     ],
+     [
+      0,
+      1,
+      0,
+      2,
+      [
+       0,
+       1,
+       0
+      ]
+     ]
+    ],
+    "labels": [
+     0,
+     0
+    ],
+    "common_starts": [
+     "J1",
+     "J2",
+     "X1",
+     "Y1"
+    ]
+   },
+   {
+    "price": 8,
+    "blocked_pairs": 0,
+    "example": null,
+    "labels": [],
+    "common_starts": [
+     "J1",
+     "M1",
+     "J2",
+     "M2",
+     "J3",
+     "J4",
+     "C3",
+     "X1",
+     "X2",
+     "C4",
+     "Y1",
+     "Y2",
+     "R"
+    ]
+   }
+  ]
+ },
+ "large": {
+  "hindsight": [
+   [
+    2,
+    494
+   ],
+   [
+    3,
+    368
+   ],
+   [
+    4,
+    81
+   ],
+   [
+    5,
+    9
+   ],
+   [
+    6,
+    6
+   ],
+   [
+    7,
+    2
+   ]
+  ],
+  "max_shortest": 7,
+  "split_bound": 8,
+  "budgets": [
+   {
+    "price": 7,
+    "blocked_pairs": 14,
+    "example": [
+     [
+      0,
+      0,
+      0,
+      3,
+      [
+       0,
+       -1,
+       -1
+      ]
+     ],
+     [
+      0,
+      1,
+      0,
+      2,
+      [
+       0,
+       1,
+       0
+      ]
+     ]
+    ],
+    "labels": [
+     0,
+     0
+    ],
+    "common_starts": [
+     "J1",
+     "J2",
+     "X1",
+     "Y1"
+    ]
+   },
+   {
+    "price": 8,
+    "blocked_pairs": 0,
+    "example": null,
+    "labels": [],
+    "common_starts": [
+     "J1",
+     "M1",
+     "J2",
+     "M2",
+     "J3",
+     "J4",
+     "C3",
+     "X1",
+     "X2",
+     "C4",
+     "Y1",
+     "Y2",
+     "R"
+    ]
+   }
+  ]
+ }
+}

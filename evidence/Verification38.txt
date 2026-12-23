@@ -1,0 +1,23 @@
+Lean (version 4.24.0, x86_64-w64-windows-gnu, commit 797c613eb9b6d4ec95db23e3e00af9ac6657f24b, Release)
+Mathlib v4.24.0 f897ebcf72cd16f89ab4577d0c826cd14afaafc7
+First37.lean SHA256 0AA447CE5526A4521CEDEE42AF9D5D69E18CF81478AF333455D16926EF199835
+'First37.replay' depends on axioms: [propext]
+'First37.leafProof' depends on axioms: [propext]
+'First37.fork' depends on axioms: [propext, Classical.choice, Quot.sound]
+'First37.obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS First37.lean | Lean exit 0 | 4 theorems | 4 axiom reports
+Common38.lean SHA256 C179CBC22AA9465AFF358F41163D9BEC67B7C3D4D17B61D4E32020B2056331C1
+'Common38.necessity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Common38.construct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Common38.equivalence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Common38.keep' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS Common38.lean | Lean exit 0 | 4 theorems | 4 axiom reports
+Width38.lean SHA256 523398A73F2F9EAE94B73E1951CEA77D7903FDC2A8BDCAB51BD0866E9A758CF7
+'Width38.pivot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Width38.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Width38.small_groups' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS Width38.lean | Lean exit 0 | 3 theorems | 3 axiom reports
+Ledger38.lean SHA256 DC11B24E145DD0F42EA941EE46F01489055ECADE4095B34F1CA1BCF420A32220
+'Ledger38.joint' does not depend on any axioms
+'Ledger38.adaptive' depends on axioms: [propext]
+PASS Ledger38.lean | Lean exit 0 | 2 theorems | 2 axiom reports

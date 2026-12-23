@@ -1,0 +1,770 @@
+{
+ "bands-5": {
+  "ac": {
+   "sizes": [
+    1274,
+    572
+   ],
+   "uncovered": 3,
+   "work": 1274
+  },
+  "paid_sets": 147,
+  "pairs": {
+   "blocked": 0,
+   "status": "OPEN"
+  },
+  "root": [],
+  "route": {
+   "sizes": [
+    1274,
+    378
+   ],
+   "uncovered": 3,
+   "work": 1274
+  }
+ },
+ "bands-6": {
+  "ac": {
+   "roots": [
+    "J1",
+    "J3",
+    "M2",
+    "R",
+    "X1",
+    "X2"
+   ],
+   "sizes": [
+    3139,
+    2805
+   ],
+   "uncovered": 0,
+   "work": 5944
+  },
+  "paid_sets": 236,
+  "pairs": {
+   "blocked": 0,
+   "status": "OPEN"
+  },
+  "root": [
+   "J1",
+   "J3",
+   "M2",
+   "R",
+   "X1",
+   "X2"
+  ],
+  "route": {
+   "roots": [
+    "J1",
+    "J3",
+    "M2",
+    "R",
+    "X1",
+    "X2"
+   ],
+   "sizes": [
+    3139,
+    2757
+   ],
+   "uncovered": 0,
+   "work": 5896
+  }
+ },
+ "base-3": {
+  "ac": {
+   "sizes": [
+    92,
+    32,
+    0
+   ],
+   "uncovered": 64,
+   "work": 124
+  },
+  "paid_sets": 72,
+  "pairs": {
+   "blocked": 0,
+   "status": "OPEN"
+  },
+  "root": [],
+  "route": {
+   "sizes": [
+    92,
+    32,
+    0
+   ],
+   "uncovered": 64,
+   "work": 124
+  }
+ },
+ "base-4": {
+  "ac": {
+   "roots": [
+    "J1",
+    "J2",
+    "J3",
+    "J4",
+    "H1",
+    "H2",
+    "M1",
+    "M2",
+    "M3",
+    "M4"
+   ],
+   "sizes": [
+    358
+   ],
+   "uncovered": 0,
+   "work": 358
+  },
+  "paid_sets": 165,
+  "pairs": {
+   "blocked": 0,
+   "status": "OPEN"
+  },
+  "root": [
+   "J3",
+   "J4"
+  ],
+  "route": {
+   "roots": [
+    "J1",
+    "J2",
+    "J3",
+    "J4",
+    "H1",
+    "H2",
+    "M1",
+    "M2",
+    "M3",
+    "M4"
+   ],
+   "sizes": [
+    358
+   ],
+   "uncovered": 0,
+   "work": 358
+  }
+ },
+ "high-7": {
+  "ac": {
+   "sizes": [
+    19861,
+    13380
+   ],
+   "uncovered": 44,
+   "work": 19861
+  },
+  "paid_sets": 347,
+  "pairs": {
+   "blocked": 14,
+   "status": "NO"
+  },
+  "root": [],
+  "route": {
+   "sizes": [
+    19861,
+    9533
+   ],
+   "uncovered": 120,
+   "work": 19861
+  }
+ },
+ "high-8": {
+  "ac": {
+   "roots": [
+    "J1",
+    "J3",
+    "M1",
+    "M2",
+    "R",
+    "X1",
+    "X2",
+    "Y1",
+    "Y2"
+   ],
+   "sizes": [
+    35747,
+    33672
+   ],
+   "uncovered": 0,
+   "work": 69419
+  },
+  "paid_sets": 476,
+  "pairs": {
+   "blocked": 0,
+   "status": "OPEN"
+  },
+  "root": [
+   "J1",
+   "J3",
+   "M1",
+   "X1",
+   "Y1"
+  ],
+  "route": {
+   "roots": [
+    "J1",
+    "J3",
+    "M1",
+    "M2",
+    "R",
+    "X1",
+    "X2",
+    "Y1",
+    "Y2"
+   ],
+   "sizes": [
+    35747,
+    33672
+   ],
+   "uncovered": 0,
+   "work": 69419
+  }
+ },
+ "low-4": {
+  "ac": {
+   "sizes": [
+    304,
+    76
+   ],
+   "uncovered": 6,
+   "work": 304
+  },
+  "paid_sets": 82,
+  "pairs": {
+   "blocked": 0,
+   "status": "OPEN"
+  },
+  "root": [],
+  "route": {
+   "sizes": [
+    304,
+    37
+   ],
+   "uncovered": 6,
+   "work": 304
+  }
+ },
+ "low-5": {
+  "ac": {
+   "roots": [
+    "J1",
+    "J3",
+    "M2",
+    "X1",
+    "X2"
+   ],
+   "sizes": [
+    948,
+    747,
+    746
+   ],
+   "uncovered": 0,
+   "work": 2441
+  },
+  "paid_sets": 147,
+  "pairs": {
+   "blocked": 0,
+   "status": "OPEN"
+  },
+  "root": [
+   "J1",
+   "J3",
+   "M2",
+   "X1",
+   "X2"
+  ],
+  "route": {
+   "roots": [
+    "J1",
+    "J3",
+    "M2",
+    "X1",
+    "X2"
+   ],
+   "sizes": [
+    948,
+    735,
+    734
+   ],
+   "uncovered": 0,
+   "work": 2417
+  }
+ },
+ "maj4-3": {
+  "ac": {
+   "roots": [
+    "q2",
+    "q3",
+    "q4"
+   ],
+   "sizes": [
+    26,
+    14
+   ],
+   "uncovered": 0,
+   "work": 40
+  },
+  "paid_sets": 15,
+  "pairs": {
+   "blocked": 0,
+   "status": "OPEN"
+  },
+  "root": [],
+  "route": {
+   "roots": [
+    "q2",
+    "q3",
+    "q4"
+   ],
+   "sizes": [
+    26,
+    14
+   ],
+   "uncovered": 0,
+   "work": 40
+  }
+ },
+ "maj4-4": {
+  "ac": {
+   "roots": [
+    "q1",
+    "q2",
+    "q3",
+    "q4"
+   ],
+   "sizes": [
+    42
+   ],
+   "uncovered": 0,
+   "work": 42
+  },
+  "paid_sets": 16,
+  "pairs": {
+   "blocked": 0,
+   "status": "OPEN"
+  },
+  "root": [
+   "q1",
+   "q2",
+   "q3",
+   "q4"
+  ],
+  "route": {
+   "roots": [
+    "q1",
+    "q2",
+    "q3",
+    "q4"
+   ],
+   "sizes": [
+    42
+   ],
+   "uncovered": 0,
+   "work": 42
+  }
+ },
+ "maj5-4": {
+  "ac": {
+   "roots": [
+    "q2",
+    "q3",
+    "q4",
+    "q5"
+   ],
+   "sizes": [
+    52,
+    28
+   ],
+   "uncovered": 0,
+   "work": 80
+  },
+  "paid_sets": 31,
+  "pairs": {
+   "blocked": 0,
+   "status": "OPEN"
+  },
+  "root": [
+   "q5"
+  ],
+  "route": {
+   "roots": [
+    "q2",
+    "q3",
+    "q4",
+    "q5"
+   ],
+   "sizes": [
+    52,
+    28
+   ],
+   "uncovered": 0,
+   "work": 80
+  }
+ },
+ "maj5-5": {
+  "ac": {
+   "roots": [
+    "q1",
+    "q2",
+    "q3",
+    "q4",
+    "q5"
+   ],
+   "sizes": [
+    84
+   ],
+   "uncovered": 0,
+   "work": 84
+  },
+  "paid_sets": 32,
+  "pairs": {
+   "blocked": 0,
+   "status": "OPEN"
+  },
+  "root": [
+   "q1",
+   "q2",
+   "q3",
+   "q4",
+   "q5"
+  ],
+  "route": {
+   "roots": [
+    "q1",
+    "q2",
+    "q3",
+    "q4",
+    "q5"
+   ],
+   "sizes": [
+    84
+   ],
+   "uncovered": 0,
+   "work": 84
+  }
+ },
+ "maj6-5": {
+  "ac": {
+   "roots": [
+    "q2",
+    "q3",
+    "q4",
+    "q5",
+    "q6"
+   ],
+   "sizes": [
+    104,
+    56
+   ],
+   "uncovered": 0,
+   "work": 160
+  },
+  "paid_sets": 63,
+  "pairs": {
+   "blocked": 0,
+   "status": "OPEN"
+  },
+  "root": [
+   "q5",
+   "q6"
+  ],
+  "route": {
+   "roots": [
+    "q2",
+    "q3",
+    "q4",
+    "q5",
+    "q6"
+   ],
+   "sizes": [
+    104,
+    56
+   ],
+   "uncovered": 0,
+   "work": 160
+  }
+ },
+ "maj6-6": {
+  "ac": {
+   "roots": [
+    "q1",
+    "q2",
+    "q3",
+    "q4",
+    "q5",
+    "q6"
+   ],
+   "sizes": [
+    168
+   ],
+   "uncovered": 0,
+   "work": 168
+  },
+  "paid_sets": 64,
+  "pairs": {
+   "blocked": 0,
+   "status": "OPEN"
+  },
+  "root": [
+   "q1",
+   "q2",
+   "q3",
+   "q4",
+   "q5",
+   "q6"
+  ],
+  "route": {
+   "roots": [
+    "q1",
+    "q2",
+    "q3",
+    "q4",
+    "q5",
+    "q6"
+   ],
+   "sizes": [
+    168
+   ],
+   "uncovered": 0,
+   "work": 168
+  }
+ },
+ "maj7-6": {
+  "ac": {
+   "roots": [
+    "q2",
+    "q3",
+    "q4",
+    "q5",
+    "q6",
+    "q7"
+   ],
+   "sizes": [
+    208,
+    112
+   ],
+   "uncovered": 0,
+   "work": 320
+  },
+  "paid_sets": 127,
+  "pairs": {
+   "blocked": 0,
+   "status": "OPEN"
+  },
+  "root": [
+   "q5",
+   "q6",
+   "q7"
+  ],
+  "route": {
+   "roots": [
+    "q2",
+    "q3",
+    "q4",
+    "q5",
+    "q6",
+    "q7"
+   ],
+   "sizes": [
+    208,
+    112
+   ],
+   "uncovered": 0,
+   "work": 320
+  }
+ },
+ "maj7-7": {
+  "ac": {
+   "roots": [
+    "q1",
+    "q2",
+    "q3",
+    "q4",
+    "q5",
+    "q6",
+    "q7"
+   ],
+   "sizes": [
+    336
+   ],
+   "uncovered": 0,
+   "work": 336
+  },
+  "paid_sets": 128,
+  "pairs": {
+   "blocked": 0,
+   "status": "OPEN"
+  },
+  "root": [
+   "q1",
+   "q2",
+   "q3",
+   "q4",
+   "q5",
+   "q6",
+   "q7"
+  ],
+  "route": {
+   "roots": [
+    "q1",
+    "q2",
+    "q3",
+    "q4",
+    "q5",
+    "q6",
+    "q7"
+   ],
+   "sizes": [
+    336
+   ],
+   "uncovered": 0,
+   "work": 336
+  }
+ },
+ "mid-7": {
+  "ac": {
+   "sizes": [
+    12467,
+    8332
+   ],
+   "uncovered": 20,
+   "work": 12467
+  },
+  "paid_sets": 347,
+  "pairs": {
+   "blocked": 6,
+   "status": "NO"
+  },
+  "root": [],
+  "route": {
+   "sizes": [
+    12467,
+    6079
+   ],
+   "uncovered": 56,
+   "work": 12467
+  }
+ },
+ "mid-8": {
+  "ac": {
+   "roots": [
+    "J1",
+    "J3",
+    "M1",
+    "M2",
+    "X1",
+    "X2",
+    "Y1",
+    "Y2"
+   ],
+   "sizes": [
+    21885,
+    19810
+   ],
+   "uncovered": 0,
+   "work": 41695
+  },
+  "paid_sets": 476,
+  "pairs": {
+   "blocked": 0,
+   "status": "OPEN"
+  },
+  "root": [
+   "J1",
+   "J3",
+   "M1",
+   "X1",
+   "Y1"
+  ],
+  "route": {
+   "roots": [
+    "J1",
+    "J3",
+    "M1",
+    "M2",
+    "X1",
+    "X2",
+    "Y1",
+    "Y2"
+   ],
+   "sizes": [
+    21885,
+    19810
+   ],
+   "uncovered": 0,
+   "work": 41695
+  }
+ },
+ "pure-5": {
+  "ac": {
+   "sizes": [
+    2150,
+    1025
+   ],
+   "uncovered": 3,
+   "work": 2150
+  },
+  "paid_sets": 147,
+  "pairs": {
+   "blocked": 0,
+   "status": "OPEN"
+  },
+  "root": [],
+  "route": {
+   "sizes": [
+    2150,
+    685
+   ],
+   "uncovered": 3,
+   "work": 2150
+  }
+ },
+ "pure-6": {
+  "ac": {
+   "roots": [
+    "J1",
+    "J3",
+    "M2",
+    "R",
+    "X1",
+    "X2"
+   ],
+   "sizes": [
+    5184,
+    4697
+   ],
+   "uncovered": 0,
+   "work": 9881
+  },
+  "paid_sets": 236,
+  "pairs": {
+   "blocked": 0,
+   "status": "OPEN"
+  },
+  "root": [
+   "J1",
+   "J3",
+   "M2",
+   "R",
+   "X1",
+   "X2"
+  ],
+  "route": {
+   "roots": [
+    "J1",
+    "J3",
+    "M2",
+    "R",
+    "X1",
+    "X2"
+   ],
+   "sizes": [
+    5184,
+    4612
+   ],
+   "uncovered": 0,
+   "work": 9796
+  }
+ }
+}

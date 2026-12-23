@@ -1,0 +1,465 @@
+{
+ "start": {
+  "actions_paid": 0,
+  "rounds_consumed": 0,
+  "parsed": [],
+  "previous_total": "0",
+  "remaining_rows": 128,
+  "credit": [
+   0,
+   0
+  ],
+  "status": "ask",
+  "next": [
+   "J1"
+  ],
+  "next_fee": 1,
+  "worst_new": "6",
+  "tail": [
+   6,
+   6
+  ],
+  "offline_states": 250
+ },
+ "front": {
+  "actions_paid": 1,
+  "rounds_consumed": 1,
+  "parsed": [
+   {
+    "batch": 1,
+    "fee": 1,
+    "low": 28,
+    "high": 36
+   }
+  ],
+  "previous_total": "1",
+  "remaining_rows": 64,
+  "credit": [
+   0,
+   0
+  ],
+  "status": "ask",
+  "next": [
+   "M4",
+   "X1",
+   "R"
+  ],
+  "next_fee": 4,
+  "worst_new": "4",
+  "tail": [
+   4
+  ],
+  "offline_states": 22
+ },
+ "alternate": {
+  "actions_paid": 1,
+  "rounds_consumed": 1,
+  "parsed": [
+   {
+    "batch": 1,
+    "fee": 1,
+    "low": 28,
+    "high": 36
+   }
+  ],
+  "previous_total": "1",
+  "remaining_rows": 64,
+  "credit": [
+   0,
+   0
+  ],
+  "status": "ask",
+  "next": [
+   "M2",
+   "M3",
+   "R"
+  ],
+  "next_fee": 5,
+  "worst_new": "5",
+  "tail": [
+   5
+  ],
+  "offline_states": 61
+ },
+ "peek": {
+  "actions_paid": 4,
+  "rounds_consumed": 2,
+  "parsed": [
+   {
+    "batch": 1,
+    "fee": 1,
+    "low": 28,
+    "high": 36
+   },
+   {
+    "batch": 2,
+    "fee": 3,
+    "low": 2,
+    "high": 2
+   }
+  ],
+  "previous_total": "4",
+  "remaining_rows": 4,
+  "credit": [
+   1,
+   0
+  ],
+  "status": "ask",
+  "next": [
+   "R"
+  ],
+  "next_fee": 1,
+  "worst_new": "1",
+  "tail": [
+   1
+  ],
+  "offline_states": 1
+ },
+ "done": {
+  "actions_paid": 5,
+  "rounds_consumed": 2,
+  "parsed": [
+   {
+    "batch": 1,
+    "fee": 1,
+    "low": 28,
+    "high": 36
+   },
+   {
+    "batch": 2,
+    "fee": 4,
+    "low": 2,
+    "high": 0
+   }
+  ],
+  "previous_total": "5",
+  "remaining_rows": 2,
+  "credit": [
+   1,
+   0
+  ],
+  "status": "pass",
+  "worst_new": "0"
+ },
+ "joint": {
+  "actions_paid": 4,
+  "rounds_consumed": 1,
+  "parsed": [
+   {
+    "batch": 1,
+    "fee": 4,
+    "low": 0,
+    "high": 1
+   }
+  ],
+  "previous_total": "4",
+  "remaining_rows": 1,
+  "credit": [
+   0,
+   0
+  ],
+  "status": "reject",
+  "worst_new": "0"
+ },
+ "contradiction": {
+  "actions_paid": 2,
+  "rounds_consumed": 2,
+  "parsed": [
+   {
+    "batch": 1,
+    "fee": 1,
+    "low": 44,
+    "high": 20
+   },
+   {
+    "batch": 2,
+    "fee": 1,
+    "low": 0,
+    "high": 0
+   }
+  ],
+  "previous_total": "2",
+  "remaining_rows": 0,
+  "credit": [
+   2,
+   0
+  ],
+  "status": "conflict",
+  "worst_new": "0"
+ },
+ "band_budget": {
+  "actions_paid": 0,
+  "rounds_consumed": 0,
+  "parsed": [],
+  "previous_total": "0",
+  "remaining_rows": 128,
+  "credit": [
+   0,
+   0
+  ],
+  "status": "budget_limit",
+  "required": "6"
+ },
+ "at": {
+  "actions_paid": 0,
+  "rounds_consumed": 0,
+  "parsed": [],
+  "previous_total": "0",
+  "remaining_rows": 64,
+  "credit": [
+   0,
+   0
+  ],
+  "status": "ask",
+  "next": [
+   "J1"
+  ],
+  "next_fee": 1,
+  "worst_new": "5",
+  "tail": [
+   5,
+   5
+  ],
+  "offline_states": 52
+ },
+ "above": {
+  "actions_paid": 0,
+  "rounds_consumed": 0,
+  "parsed": [],
+  "previous_total": "0",
+  "remaining_rows": 448,
+  "credit": [
+   0,
+   0
+  ],
+  "status": "ask",
+  "next": [
+   "J1"
+  ],
+  "next_fee": 1,
+  "worst_new": "8",
+  "tail": [
+   8,
+   8
+  ],
+  "offline_states": 217
+ },
+ "wide": {
+  "actions_paid": 0,
+  "rounds_consumed": 0,
+  "parsed": [],
+  "previous_total": "0",
+  "remaining_rows": 960,
+  "credit": [
+   0,
+   0
+  ],
+  "status": "ask",
+  "next": [
+   "J1"
+  ],
+  "next_fee": 1,
+  "worst_new": "8",
+  "tail": [
+   8,
+   8
+  ],
+  "offline_states": 442
+ },
+ "already_trimmed": {
+  "actions_paid": 2,
+  "rounds_consumed": 1,
+  "parsed": [
+   {
+    "batch": 1,
+    "fee": 2,
+    "low": 56,
+    "high": 72
+   }
+  ],
+  "previous_total": "2",
+  "remaining_rows": 128,
+  "credit": [
+   0,
+   0
+  ],
+  "status": "ask",
+  "next": [
+   "J1"
+  ],
+  "next_fee": 1,
+  "worst_new": "6",
+  "tail": [
+   6,
+   6
+  ],
+  "offline_states": 250
+ },
+ "upgrade": {
+  "actions_paid": 2,
+  "rounds_consumed": 2,
+  "parsed": [
+   {
+    "batch": 1,
+    "fee": 1,
+    "low": 12,
+    "high": 52
+   },
+   {
+    "batch": 2,
+    "fee": 1,
+    "low": 8,
+    "high": 24
+   }
+  ],
+  "previous_total": "2",
+  "remaining_rows": 32,
+  "credit": [
+   2,
+   0
+  ],
+  "status": "ask",
+  "next": [
+   "M2",
+   "R"
+  ],
+  "next_fee": 3,
+  "worst_new": "3",
+  "tail": [
+   3
+  ],
+  "offline_states": 8
+ },
+ "bad_center": {
+  "actions_paid": 1,
+  "rounds_consumed": 1,
+  "parsed": [
+   {
+    "batch": 1,
+    "fee": 1,
+    "low": 0,
+    "high": 0
+   }
+  ],
+  "previous_total": "1",
+  "remaining_rows": 0,
+  "credit": [
+   0,
+   0
+  ],
+  "status": "conflict",
+  "worst_new": "0"
+ },
+ "delete_J1=1": {
+  "actions_paid": 4,
+  "rounds_consumed": 1,
+  "parsed": [
+   {
+    "batch": 1,
+    "fee": 4,
+    "low": 2,
+    "high": 2
+   }
+  ],
+  "previous_total": "4",
+  "remaining_rows": 4,
+  "credit": [
+   1,
+   0
+  ],
+  "status": "ask",
+  "next": [
+   "J1"
+  ],
+  "next_fee": 1,
+  "worst_new": "1",
+  "tail": [
+   1
+  ],
+  "offline_states": 1
+ },
+ "delete_M4=5": {
+  "actions_paid": 3,
+  "rounds_consumed": 1,
+  "parsed": [
+   {
+    "batch": 1,
+    "fee": 3,
+    "low": 14,
+    "high": 2
+   }
+  ],
+  "previous_total": "3",
+  "remaining_rows": 16,
+  "credit": [
+   1,
+   0
+  ],
+  "status": "ask",
+  "next": [
+   "M4"
+  ],
+  "next_fee": 2,
+  "worst_new": "2",
+  "tail": [
+   2
+  ],
+  "offline_states": 1
+ },
+ "delete_X1=0": {
+  "actions_paid": 4,
+  "rounds_consumed": 1,
+  "parsed": [
+   {
+    "batch": 1,
+    "fee": 4,
+    "low": 2,
+    "high": 2
+   }
+  ],
+  "previous_total": "4",
+  "remaining_rows": 4,
+  "credit": [
+   0,
+   0
+  ],
+  "status": "ask",
+  "next": [
+   "X1"
+  ],
+  "next_fee": 1,
+  "worst_new": "1",
+  "tail": [
+   1
+  ],
+  "offline_states": 1
+ },
+ "delete_R=1": {
+  "actions_paid": 4,
+  "rounds_consumed": 1,
+  "parsed": [
+   {
+    "batch": 1,
+    "fee": 4,
+    "low": 2,
+    "high": 2
+   }
+  ],
+  "previous_total": "4",
+  "remaining_rows": 4,
+  "credit": [
+   1,
+   0
+  ],
+  "status": "ask",
+  "next": [
+   "R"
+  ],
+  "next_fee": 1,
+  "worst_new": "1",
+  "tail": [
+   1
+  ],
+  "offline_states": 1
+ }
+}

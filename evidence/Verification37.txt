@@ -1,0 +1,42 @@
+Lean (version 4.24.0, x86_64-w64-windows-gnu, commit 797c613eb9b6d4ec95db23e3e00af9ac6657f24b, Release)
+Mathlib v4.24.0 f897ebcf72cd16f89ab4577d0c826cd14afaafc7
+Even31.lean SHA256 2993A47516F8F8F45DBED04D528BD5BBB4D0004E624774ECEE9374F2A875E3BB
+'Even31.in_cell' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Even31.edges' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Even31.ordered' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Even31.eval_cell' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Even31.spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Even31.mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Even31.half' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Even31.cut_even' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Even31.cut_odd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Even31.residue' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Even31.no_right_edge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Even31.edge_jump' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS Even31.lean | Lean exit 0 | 12 theorems | 12 axiom reports
+Bridge37.lean SHA256 0E75CDFD6906B2C447D1C6DBDB34BDF3E0448C91EF25AC3E612371532BE92208
+'Bridge37.sum_sides' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bridge37.same_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bridge37.narrow_digit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bridge37.at_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bridge37.new_alias' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bridge37.knot_open' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS Bridge37.lean | Lean exit 0 | 6 theorems | 6 axiom reports
+Budget37.lean SHA256 63EB0E8A2D8124EFC110261CADA9B376F850B41E3EB8A482EE96280FE7A01EB1
+'Budget37.lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Budget37.tails' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Budget37.ambiguous' depends on axioms: [Quot.sound]
+'Budget37.quotient' does not depend on any axioms
+PASS Budget37.lean | Lean exit 0 | 4 theorems | 4 axiom reports
+First37.lean SHA256 0AA447CE5526A4521CEDEE42AF9D5D69E18CF81478AF333455D16926EF199835
+'First37.replay' depends on axioms: [propext]
+'First37.leafProof' depends on axioms: [propext]
+'First37.fork' depends on axioms: [propext, Classical.choice, Quot.sound]
+'First37.obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS First37.lean | Lean exit 0 | 4 theorems | 4 axiom reports
+Seven37.lean SHA256 FB26615C2B65E4A55608C9583D476036541AC3F98FB20059EAEC37F6F925FDE7
+'Seven37.need' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Seven37.cpath' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Seven37.apath' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Seven37.seven' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS Seven37.lean | Lean exit 0 | 4 theorems | 4 axiom reports

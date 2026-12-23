@@ -1,0 +1,50 @@
+{
+ "model": "paired",
+ "size_mm": 100,
+ "plateau": "7/200",
+ "support": "3/50",
+ "radius": "1/10",
+ "edge_shift": "1/2000",
+ "side": "1/50",
+ "position": "1/1000",
+ "clearance": "1/100",
+ "noise_um": "1/20",
+ "radius_x": "1/200",
+ "calibration": [
+  [
+   "-43/50",
+   "-37/50"
+  ],
+  [
+   "37/50",
+   "43/50"
+  ]
+ ],
+ "tau": 5,
+ "cross": false,
+ "J": [
+  1,
+  1,
+  1,
+  1
+ ],
+ "M": [
+  2,
+  2,
+  2,
+  2
+ ],
+ "centerJ": 1,
+ "ref": 1,
+ "prefix": [
+  [
+   1,
+   2
+  ],
+  [
+   3,
+   5
+  ]
+ ],
+ "fallback": 12
+}

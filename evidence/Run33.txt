@@ -1,0 +1,27 @@
+PASS hashes, Lean files and cold-start artifacts 3.12.16
+PASS Discover33.py Cases33.json First33.json 26.101 s
+PASS Variants33.py 0.07 s
+PASS Legacy33.py 0.629 s
+PASS Examples33.py 0.077 s
+PASS Discover33.py Dev33.json Choice33.json 8.2 s
+PASS Compare33.py 1.226 s
+PASS Net33.py 0.214 s
+PASS Audit33.py 1.51 s
+PASS Obstacles33.py 0.455 s
+PASS Lower33.py 0.631 s
+PASS Boundary33.py 0.176 s
+PASS Plan33.py 0.304 s
+PASS Chart33.py 0.261 s
+PASS Receive33.py --make 0.074 s
+PASS PolicyCheck33.py 0.241 s
+PASS Wire33.py 2.696 s
+PASS Replay33.py 4.96 s
+PASS Weights33.py 0.168 s
+PASS CheckWeights33.py 0.145 s
+PASS Receive33.py 1 0.064 s
+PASS Receive33.py 1 1 1 0.062 s
+PASS Receive33.py 1 1 1 3 0.064 s
+PASS Receive33.py 1 2 2 2 0.061 s
+PASS Receive33.py 1 4 3 0.062 s
+PASS Receive33.py 0 1 1 1 0.063 s
+PASS full replay with all regenerated data

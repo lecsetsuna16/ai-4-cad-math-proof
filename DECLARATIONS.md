@@ -1,6 +1,6 @@
 # Lean declarations by round
 
-599 names across 66 modules. Links point to the theorem statements. The last column gives the direct local imports at module level. See the [axiom ledger](evidence/axioms.jsonl) for the full per-name dependencies on axioms. R1 has no dedicated Lean module.
+738 names across 93 modules. Links point to the theorem statements. The last column gives the direct local imports at module level. See the [axiom ledger](evidence/axioms.jsonl) for the full per-name dependencies on axioms. R1 has no dedicated Lean module.
 
 | Round | Module | Named theorems | Local imports |
 |---|---|---:|---|
@@ -70,6 +70,33 @@
 | [28](papers/Research-28.md) | [Bands28](#bands28) | 13 | — |
 | [29](papers/Research-29.md) | [Equiv29](#equiv29) | 10 | — |
 | [30](papers/Research-30.md) | [Glued30](#glued30) | 10 | — |
+| [31](papers/Research-31.md) | [Bridge31](#bridge31) | 12 | [Path31](proofs/Path31.lean) |
+| [31](papers/Research-31.md) | [Even31](#even31) | 12 | — |
+| [31](papers/Research-31.md) | [Path31](#path31) | 9 | [Glued30](proofs/Glued30.lean), [Even31](proofs/Even31.lean) |
+| [31](papers/Research-31.md) | [Prices31](#prices31) | 7 | [Bridge31](proofs/Bridge31.lean) |
+| [31](papers/Research-31.md) | [Robust31](#robust31) | 4 | [Path31](proofs/Path31.lean) |
+| [32](papers/Research-32.md) | [Joint32](#joint32) | 6 | [Robust31](proofs/Robust31.lean) |
+| [32](papers/Research-32.md) | [Opposed32](#opposed32) | 3 | [Joint32](proofs/Joint32.lean) |
+| [32](papers/Research-32.md) | [Threshold32](#threshold32) | 4 | [Joint32](proofs/Joint32.lean) |
+| [33](papers/Research-33.md) | [Cracks33](#cracks33) | 3 | [Even31](proofs/Even31.lean) |
+| [33](papers/Research-33.md) | [Group33](#group33) | 11 | [Select33](proofs/Select33.lean) |
+| [33](papers/Research-33.md) | [Image33](#image33) | 2 | [Group33](proofs/Group33.lean), [Even31](proofs/Even31.lean) |
+| [33](papers/Research-33.md) | [Select33](#select33) | 3 | — |
+| [34](papers/Research-34.md) | [Blocks34](#blocks34) | 2 | [Prior34](proofs/Prior34.lean) |
+| [34](papers/Research-34.md) | [Cost34](#cost34) | 4 | — |
+| [34](papers/Research-34.md) | [Gap34](#gap34) | 3 | [Even31](proofs/Even31.lean) |
+| [34](papers/Research-34.md) | [Prior34](#prior34) | 4 | [Group33](proofs/Group33.lean) |
+| [35](papers/Research-35.md) | [Cut35](#cut35) | 7 | — |
+| [35](papers/Research-35.md) | [Ring35](#ring35) | 4 | [Gap34](proofs/Gap34.lean) |
+| [36](papers/Research-36.md) | [Common36](#common36) | 4 | — |
+| [36](papers/Research-36.md) | [Critical36](#critical36) | 8 | [Even31](proofs/Even31.lean) |
+| [37](papers/Research-37.md) | [Bridge37](#bridge37) | 6 | [Even31](proofs/Even31.lean) |
+| [37](papers/Research-37.md) | [Budget37](#budget37) | 4 | — |
+| [37](papers/Research-37.md) | [First37](#first37) | 4 | — |
+| [37](papers/Research-37.md) | [Seven37](#seven37) | 4 | [First37](proofs/First37.lean) |
+| [38](papers/Research-38.md) | [Common38](#common38) | 4 | [First37](proofs/First37.lean) |
+| [38](papers/Research-38.md) | [Ledger38](#ledger38) | 2 | [First37](proofs/First37.lean) |
+| [38](papers/Research-38.md) | [Width38](#width38) | 3 | [Common38](proofs/Common38.lean) |
 
 ## Recovery
 
@@ -999,3 +1026,277 @@
 - [`Glued30.disk_center`](proofs/Glued30.lean#L71)
 - [`Glued30.disk_shift`](proofs/Glued30.lean#L74)
 - [`Glued30.prefix_right`](proofs/Glued30.lean#L81)
+
+## Bridge31
+
+[Source](proofs/Bridge31.lean) · [R31 manuscript](papers/Research-31.md)
+
+- [`Bridge31.ends`](proofs/Bridge31.lean#L10)
+- [`Bridge31.false_tie`](proofs/Bridge31.lean#L14)
+- [`Bridge31.constant_pair`](proofs/Bridge31.lean#L22)
+- [`Bridge31.counterexample`](proofs/Bridge31.lean#L27)
+- [`Bridge31.dpos`](proofs/Bridge31.lean#L40)
+- [`Bridge31.difference`](proofs/Bridge31.lean#L45)
+- [`Bridge31.coeff_bound`](proofs/Bridge31.lean#L52)
+- [`Bridge31.law`](proofs/Bridge31.lean#L58)
+- [`Bridge31.two_levels`](proofs/Bridge31.lean#L93)
+- [`Bridge31.single_cannot_serve_both`](proofs/Bridge31.lean#L102)
+- [`Bridge31.manual_high`](proofs/Bridge31.lean#L120)
+- [`Bridge31.manual_low`](proofs/Bridge31.lean#L129)
+
+## Even31
+
+[Source](proofs/Even31.lean) · [R31 manuscript](papers/Research-31.md)
+
+- [`Even31.in_cell`](proofs/Even31.lean#L20)
+- [`Even31.edges`](proofs/Even31.lean#L37)
+- [`Even31.ordered`](proofs/Even31.lean#L43)
+- [`Even31.eval_cell`](proofs/Even31.lean#L55)
+- [`Even31.spec`](proofs/Even31.lean#L61)
+- [`Even31.mono`](proofs/Even31.lean#L64)
+- [`Even31.half`](proofs/Even31.lean#L68)
+- [`Even31.cut_even`](proofs/Even31.lean#L77)
+- [`Even31.cut_odd`](proofs/Even31.lean#L86)
+- [`Even31.residue`](proofs/Even31.lean#L102)
+- [`Even31.no_right_edge`](proofs/Even31.lean#L115)
+- [`Even31.edge_jump`](proofs/Even31.lean#L120)
+
+## Path31
+
+[Source](proofs/Path31.lean) · [R31 manuscript](papers/Research-31.md)
+
+- [`Path31.deterministic`](proofs/Path31.lean#L19)
+- [`Path31.replay`](proofs/Path31.lean#L38)
+- [`Path31.one_solves`](proofs/Path31.lean#L55)
+- [`Path31.obstruction`](proofs/Path31.lean#L67)
+- [`Path31.ordered_test`](proofs/Path31.lean#L83)
+- [`Path31.right_local`](proofs/Path31.lean#L118)
+- [`Path31.left_local`](proofs/Path31.lean#L133)
+- [`Path31.constant_both`](proofs/Path31.lean#L164)
+- [`Path31.proposition3`](proofs/Path31.lean#L173)
+
+## Prices31
+
+[Source](proofs/Prices31.lean) · [R31 manuscript](papers/Research-31.md)
+
+- [`Prices31.reverse_two`](proofs/Prices31.lean#L22)
+- [`Prices31.two_qual`](proofs/Prices31.lean#L26)
+- [`Prices31.qual_height`](proofs/Prices31.lean#L33)
+- [`Prices31.two_fixed_impossible`](proofs/Prices31.lean#L39)
+- [`Prices31.one_impossible`](proofs/Prices31.lean#L55)
+- [`Prices31.adaptive_two`](proofs/Prices31.lean#L66)
+- [`Prices31.fixed_three`](proofs/Prices31.lean#L70)
+
+## Robust31
+
+[Source](proofs/Robust31.lean) · [R31 manuscript](papers/Research-31.md)
+
+- [`Robust31.overlap_obstruction`](proofs/Robust31.lean#L13)
+- [`Robust31.common_code`](proofs/Robust31.lean#L24)
+- [`Robust31.promised`](proofs/Robust31.lean#L33)
+- [`Robust31.strict_review`](proofs/Robust31.lean#L42)
+
+## Joint32
+
+[Source](proofs/Joint32.lean) · [R32 manuscript](papers/Research-32.md)
+
+- [`Joint32.same_history`](proofs/Joint32.lean#L16)
+- [`Joint32.common_action`](proofs/Joint32.lean#L27)
+- [`Joint32.certificates`](proofs/Joint32.lean#L38)
+- [`Joint32.local_overlap`](proofs/Joint32.lean#L62)
+- [`Joint32.shared_separates`](proofs/Joint32.lean#L74)
+- [`Joint32.arbitrary_depth`](proofs/Joint32.lean#L90)
+
+## Opposed32
+
+[Source](proofs/Opposed32.lean) · [R32 manuscript](papers/Research-32.md)
+
+- [`Opposed32.noSkip_of_image`](proofs/Opposed32.lean#L19)
+- [`Opposed32.interpolate`](proofs/Opposed32.lean#L40)
+- [`Opposed32.endpoints`](proofs/Opposed32.lean#L64)
+
+## Threshold32
+
+[Source](proofs/Threshold32.lean) · [R32 manuscript](papers/Research-32.md)
+
+- [`Threshold32.two_lower`](proofs/Threshold32.lean#L9)
+- [`Threshold32.radius`](proofs/Threshold32.lean#L23)
+- [`Threshold32.closed_hit`](proofs/Threshold32.lean#L35)
+- [`Threshold32.micro`](proofs/Threshold32.lean#L39)
+
+## Cracks33
+
+[Source](proofs/Cracks33.lean) · [R33 manuscript](papers/Research-33.md)
+
+- [`Cracks33.zero`](proofs/Cracks33.lean#L5)
+- [`Cracks33.strip`](proofs/Cracks33.lean#L17)
+- [`Cracks33.triple`](proofs/Cracks33.lean#L40)
+
+## Group33
+
+[Source](proofs/Group33.lean) · [R33 manuscript](papers/Research-33.md)
+
+- [`Group33.ends`](proofs/Group33.lean#L17)
+- [`Group33.unique_loss`](proofs/Group33.lean#L35)
+- [`Group33.diagonal`](proofs/Group33.lean#L48)
+- [`Group33.path_order`](proofs/Group33.lean#L57)
+- [`Group33.box_order`](proofs/Group33.lean#L68)
+- [`Group33.bracket`](proofs/Group33.lean#L105)
+- [`Group33.to_blocks`](proofs/Group33.lean#L158)
+- [`Group33.sandwich`](proofs/Group33.lean#L171)
+- [`Group33.interpolate`](proofs/Group33.lean#L198)
+- [`Group33.ordered_decoder`](proofs/Group33.lean#L206)
+- [`Group33.endpoints`](proofs/Group33.lean#L224)
+
+## Image33
+
+[Source](proofs/Image33.lean) · [R33 manuscript](papers/Research-33.md)
+
+- [`Image33.exact_band`](proofs/Image33.lean#L13)
+- [`Image33.continuous_band`](proofs/Image33.lean#L29)
+
+## Select33
+
+[Source](proofs/Select33.lean) · [R33 manuscript](papers/Research-33.md)
+
+- [`Select33.mid_mono`](proofs/Select33.lean#L17)
+- [`Select33.choose_open`](proofs/Select33.lean#L25)
+- [`Select33.joint`](proofs/Select33.lean#L64)
+
+## Blocks34
+
+[Source](proofs/Blocks34.lean) · [R34 manuscript](papers/Research-34.md)
+
+- [`Blocks34.isolate`](proofs/Blocks34.lean#L18)
+- [`Blocks34.swap_block`](proofs/Blocks34.lean#L33)
+
+## Cost34
+
+[Source](proofs/Cost34.lean) · [R34 manuscript](papers/Research-34.md)
+
+- [`Cost34.no_two`](proofs/Cost34.lean#L7)
+- [`Cost34.hard`](proofs/Cost34.lean#L18)
+- [`Cost34.review`](proofs/Cost34.lean#L24)
+- [`Cost34.clash`](proofs/Cost34.lean#L33)
+
+## Gap34
+
+[Source](proofs/Gap34.lean) · [R34 manuscript](papers/Research-34.md)
+
+- [`Gap34.zero`](proofs/Gap34.lean#L5)
+- [`Gap34.middle`](proofs/Gap34.lean#L18)
+- [`Gap34.sharp`](proofs/Gap34.lean#L24)
+
+## Prior34
+
+[Source](proofs/Prior34.lean) · [R34 manuscript](papers/Research-34.md)
+
+- [`Prior34.legal`](proofs/Prior34.lean#L22)
+- [`Prior34.sandwichT`](proofs/Prior34.lean#L43)
+- [`Prior34.interval`](proofs/Prior34.lean#L87)
+- [`Prior34.endpointsT`](proofs/Prior34.lean#L95)
+
+## Cut35
+
+[Source](proofs/Cut35.lean) · [R35 manuscript](papers/Research-35.md)
+
+- [`Cut35.collision`](proofs/Cut35.lean#L14)
+- [`Cut35.peak`](proofs/Cut35.lean#L19)
+- [`Cut35.vertex_iff`](proofs/Cut35.lean#L48)
+- [`Cut35.of_nogap`](proofs/Cut35.lean#L64)
+- [`Cut35.endpoints`](proofs/Cut35.lean#L72)
+- [`Cut35.strict_add`](proofs/Cut35.lean#L79)
+- [`Cut35.strict_scale`](proofs/Cut35.lean#L86)
+
+## Ring35
+
+[Source](proofs/Ring35.lean) · [R35 manuscript](papers/Research-35.md)
+
+- [`Ring35.sharp`](proofs/Ring35.lean#L7)
+- [`Ring35.puncture`](proofs/Ring35.lean#L32)
+- [`Ring35.keep_strict`](proofs/Ring35.lean#L37)
+- [`Ring35.gap_origin`](proofs/Ring35.lean#L40)
+
+## Common36
+
+[Source](proofs/Common36.lean) · [R36 manuscript](papers/Research-36.md)
+
+- [`Common36.shared`](proofs/Common36.lean#L9)
+- [`Common36.project`](proofs/Common36.lean#L29)
+- [`Common36.prefix_safe`](proofs/Common36.lean#L42)
+- [`Common36.recoverHole`](proofs/Common36.lean#L49)
+
+## Critical36
+
+[Source](proofs/Critical36.lean) · [R36 manuscript](papers/Research-36.md)
+
+- [`Critical36.one`](proofs/Critical36.lean#L10)
+- [`Critical36.zero`](proofs/Critical36.lean#L24)
+- [`Critical36.high100`](proofs/Critical36.lean#L43)
+- [`Critical36.endpoint100`](proofs/Critical36.lean#L46)
+- [`Critical36.all100`](proofs/Critical36.lean#L54)
+- [`Critical36.high111`](proofs/Critical36.lean#L66)
+- [`Critical36.slit111`](proofs/Critical36.lean#L74)
+- [`Critical36.dualsign`](proofs/Critical36.lean#L86)
+
+## Bridge37
+
+[Source](proofs/Bridge37.lean) · [R37 manuscript](papers/Research-37.md)
+
+- [`Bridge37.sum_sides`](proofs/Bridge37.lean#L9)
+- [`Bridge37.same_zero`](proofs/Bridge37.lean#L25)
+- [`Bridge37.narrow_digit`](proofs/Bridge37.lean#L29)
+- [`Bridge37.at_cut`](proofs/Bridge37.lean#L45)
+- [`Bridge37.new_alias`](proofs/Bridge37.lean#L55)
+- [`Bridge37.knot_open`](proofs/Bridge37.lean#L61)
+
+## Budget37
+
+[Source](proofs/Budget37.lean) · [R37 manuscript](papers/Research-37.md)
+
+- [`Budget37.lower`](proofs/Budget37.lean#L24)
+- [`Budget37.tails`](proofs/Budget37.lean#L38)
+- [`Budget37.ambiguous`](proofs/Budget37.lean#L48)
+- [`Budget37.quotient`](proofs/Budget37.lean#L57)
+
+## First37
+
+[Source](proofs/First37.lean) · [R37 manuscript](papers/Research-37.md)
+
+- [`First37.replay`](proofs/First37.lean#L22)
+- [`First37.leafProof`](proofs/First37.lean#L33)
+- [`First37.fork`](proofs/First37.lean#L38)
+- [`First37.obstruction`](proofs/First37.lean#L62)
+
+## Seven37
+
+[Source](proofs/Seven37.lean) · [R37 manuscript](papers/Research-37.md)
+
+- [`Seven37.need`](proofs/Seven37.lean#L30)
+- [`Seven37.cpath`](proofs/Seven37.lean#L40)
+- [`Seven37.apath`](proofs/Seven37.lean#L59)
+- [`Seven37.seven`](proofs/Seven37.lean#L74)
+
+## Common38
+
+[Source](proofs/Common38.lean) · [R38 manuscript](papers/Research-38.md)
+
+- [`Common38.necessity`](proofs/Common38.lean#L17)
+- [`Common38.construct`](proofs/Common38.lean#L42)
+- [`Common38.equivalence`](proofs/Common38.lean#L85)
+- [`Common38.keep`](proofs/Common38.lean#L101)
+
+## Ledger38
+
+[Source](proofs/Ledger38.lean) · [R38 manuscript](papers/Research-38.md)
+
+- [`Ledger38.joint`](proofs/Ledger38.lean#L12)
+- [`Ledger38.adaptive`](proofs/Ledger38.lean#L23)
+
+## Width38
+
+[Source](proofs/Width38.lean) · [R38 manuscript](papers/Research-38.md)
+
+- [`Width38.pivot`](proofs/Width38.lean#L10)
+- [`Width38.bound`](proofs/Width38.lean#L40)
+- [`Width38.small_groups`](proofs/Width38.lean#L76)

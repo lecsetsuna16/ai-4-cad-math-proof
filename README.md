@@ -2,13 +2,29 @@
 
 **给定一种几何表示，哪些测量和设计依赖必须保留，才能在编辑之后仍然答对指定问题？**
 
-本仓库供独立审计使用，收录三十轮 AI 辅助研究稿、Lean 4 源码和有限算例。论文均为工作稿，未认定首创性，未经过同行评审或工业验证。算例包括解析构造和由公开 CAD 数据派生的曲面记录。
+本仓库供独立审计使用，收录三十八轮 AI 辅助研究稿、Lean 4 源码和有限算例。论文均为工作稿，未认定首创性，未经过同行评审或工业验证。算例包括解析构造和由公开 CAD 数据派生的曲面记录。
 
-[第 24–30 轮导读](papers/Guide-24-30.zh.md) · [第 30 轮先例与复核](papers/Prior-art-30.zh.md) · [第 15–22 轮导读](papers/Guide-15-22.zh.md) · [第 1–14 轮导读与勘误](papers/GUIDE.zh.md) · [English audit guide](AUDIT.md) · [定理索引](DECLARATIONS.md) · [验证记录](evidence/axioms.jsonl)
+[第 31–38 轮导读](papers/Guide-31-38.zh.md) · [第 38 轮先例](papers/Prior-art-38.zh.md) · [第 24–30 轮导读](papers/Guide-24-30.zh.md) · [第 30 轮先例与复核](papers/Prior-art-30.zh.md) · [第 15–22 轮导读](papers/Guide-15-22.zh.md) · [第 1–14 轮导读与勘误](papers/GUIDE.zh.md) · [English audit guide](AUDIT.md) · [定理索引](DECLARATIONS.md) · [验证记录](evidence/axioms.jsonl)
+
+## 第 38 轮 · 每件都能用两问证明，为什么事先要准备三问？
+
+[第 38 轮研究稿](papers/Research-38.md) · [全局充要条件](proofs/Common38.lean) · [反证规模上界](proofs/Width38.lean) · [小型可运行包](checks/r38/Mini-38.zip) · [复算说明](checks/r38/README-38.md)
+
+给每个可能的原件同时选好一组付得起的测试。若任一混合了合格件和超差件的子组都能找到一个大家共同购买、且回答有差异的问题，就可以安排正确的询问顺序。反向也成立。结论限于静态菜单、完整联合回答和单调的集合费用。
+
+每行至多选 $k$ 项时，一套错误分配可由至多 $\max(2,k+1)$ 行反驳。若允许对每个子表重新选分配，反例规模会改变。[待复审补充稿](papers/Global-38.zh.md)给出 10 个位置、72 行和 222 行的两个例子及一般上界。这项补充目前只有手证和独立程序。
+
+~~~sh
+python -B checks/r38/Play38.py checks/r38/Example38.json 1 1
+python -B tools/replay.py 38
+python -B checks/r38/Check-R38-Global.py
+~~~
+
+[第 31–38 轮导读](papers/Guide-31-38.zh.md)按问题连接每轮的手证、Lean 和离线核验。请先核对[第 30 轮命题 3 勘误](papers/Erratum-30-31.md)、[双权重曲面的码和补证](papers/Sum-37.md)和[共同漂移的边界](papers/Drift-38.md)。
 
 ## 第 30 轮 · 每张面都可能合格，为什么整壳一定超差？
 
-[研究稿](papers/Research-30.md) · [离线交互图](checks/r30/Shell30.html) · [单独核验两份输入](checks/r30/Pair30.py) · [复算说明](checks/r30/README-30.md) · [Lean](proofs/Glued30.lean)
+[研究稿](papers/Research-30.md) · [命题 3 正式勘误](papers/Erratum-30-31.md) · [离线交互图](checks/r30/Shell30.html) · [单独核验两份输入](checks/r30/Pair30.py) · [复算说明](checks/r30/README-30.md) · [Lean](proofs/Glued30.lean)
 
 一块 200 × 100 mm 的开壳包含两个支撑面。圆孔居中时，整壳要满足 5 µm 同参位移公差，左右权重之和就不能超过约 2.112。若已知两者之和为 2.4，接收端联合两处位置就能证明整壳必超，单独使用任何一处都不够。这个证明无需新增现场读数。
 
@@ -131,12 +147,20 @@ node checks/DecodeSections.mjs base 2.446,2.567,2.427,2.450,2.559,2.410
 | 28 | [两条测量带共同校正干扰](papers/Research-28.md) | 13 |
 | 29 | [等价改写与舍入顺序](papers/Research-29.md) | 10 |
 | 30 | [带孔开壳的整域联合验收](papers/Research-30.md) · [先例与边界](papers/Prior-art-30.zh.md) | 10 |
+| 31 | [带定位误差的安全测点](papers/Research-31.md) · [重放](checks/r31/README-31.md) | 44 |
+| 32 | [双通道测量与公共干扰](papers/Research-32.md) · [重放](checks/r32/README-32.md) | 13 |
+| 33 | [多干扰的区间投影](papers/Research-33.md) · [重放](checks/r33/README-33.md) | 19 |
+| 34 | [关联先验与分块](papers/Research-34.md) · [重放](checks/r34/README-34.md) | 13 |
+| 35 | [闭环约束与投影缺口](papers/Research-35.md) · [重放](checks/r35/README-35.md) | 11 |
+| 36 | [变矩阵与双权重曲面](papers/Research-36.md) · [重放](checks/r36/README-36.md) | 12 |
+| 37 | [未知修剪与联合选测](papers/Research-37.md) · [重放](checks/r37/README-37.md) | 18 |
+| 38 | [预算相容性与反证规模](papers/Research-38.md) · [重放](checks/r38/README-38.md) | 9 |
 
-共 **66 份 Lean 源文件、599 条具名定理声明**，包含辅助引理和特例。按文件只计一次。各轮旧日志会重编部分依赖，不能相加。每条 Lean 声明只保证在其所列假设下的结论。完整的复杂度归约、连续模型与证书之间的对应仍有手证步骤。
+共 **93 份 Lean 源文件、738 条具名定理声明**，包含辅助引理和特例。按文件只计一次。各轮旧日志会重编部分依赖，不能相加。每条 Lean 声明只保证在其所列假设下的结论。完整的复杂度归约、连续模型与证书之间的对应仍有手证步骤。
 
 ## 外部审计从哪里开始
 
-1. 先看 [AUDIT.md](AUDIT.md)、[第 23 轮复算说明](checks/README-23.md) 和 [此前导读](papers/Guide-15-22.zh.md)，选取一条可证伪的命题。
+1. 先看 [AUDIT.md](AUDIT.md)、[第 31–38 轮导读](papers/Guide-31-38.zh.md) 和[第 38 轮复算说明](checks/r38/README-38.md)，选取一条可证伪的命题。
 2. 对照 [Lean 声明及位置](DECLARATIONS.md) 逐项检查量词、必要假设、手证和形式化之间的连接。
 3. 重点复核第八轮 §5.3 的中心高度漏项和第九轮 §6.4 的嵌套区间问题。保留了原说法与[勘误和手写补证](papers/GUIDE.zh.md)，欢迎检验补证是否充分。
 4. 下载 [交互示例](checks/Pairing-08.html) 后可离线打开。示例仅展示第八轮的精确初始采样模型。
@@ -153,7 +177,7 @@ python -B tools/check-recent.py
 python -B tools/replay.py
 ```
 
-第一项准备 Mathlib 缓存。第二项在新的输出目录逐个编译所有项目模块，检查公理并比对记录。第三项复核第 1–14 轮的存档算例。第四项在临时副本中检查第 15–23 轮的代表性证据。第五项用 Python 标准库从头重放第 24–30 轮的主要计算，运行时间较长。可在命令末尾追加轮次或 `--quick` 选用短版。版本、替代命令和各轮验收范围见[复现说明](AUDIT.md)。
+第一项准备 Mathlib 缓存。第二项在新的输出目录逐个编译所有项目模块，检查公理并比对记录。第三项复核第 1–14 轮的存档算例。第四项在临时副本中检查第 15–23 轮的代表性证据。第五项用 Python 标准库从头重放第 24–38 轮的主要计算，运行时间较长。可在命令末尾追加指定轮次。`--quick` 在有短版的轮次上生效。版本、替代命令和各轮验收范围见[复现说明](AUDIT.md)。
 
 ## 资料范围
 

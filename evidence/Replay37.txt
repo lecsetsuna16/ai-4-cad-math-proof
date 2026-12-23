@@ -1,0 +1,63 @@
+Python 3.12.16 stdlib, assertions enabled
+PASS frozen files
+Sum37 seconds 0.245
+PASS {'pass': 134, 'outside-outer-bound': 175, 'reject': 132} root bounds 98072481656286738784 98072481656286738785 error bound 0.6256625826771653
+Geometry37 seconds 0.111
+Base37.json 64 32 [('J1', 2), ('J2', 2), ('J3', 2), ('J4', 2), ('H1', 2), ('H2', 2), ('H3', 2), ('H4', 2), ('M1', 3), ('M2', 3), ('M3', 3), ('M4', 3)]
+Shell37.json 128 72 [('J1', 2), ('M1', 6), ('J2', 2), ('M2', 6), ('J3', 2), ('M3', 6), ('J4', 2), ('M4', 6), ('C3', 1), ('X1', 2), ('X2', 4), ('C4', 1), ('Y1', 2), ('Y2', 4), ('R', 2), ('F', 64)]
+Policy37 seconds 0.197
+Base True [(4, 4, 4, 4)] [[Fraction(0, 1), None, 4, 4, (4, 4, 4, 4)]] 161 {'partitions': 800} 0.0071
+Base False [(7,), (5, 5), (4, 4, 4)] [[Fraction(0, 1), Fraction(1, 1), 4, 3, (4, 4, 4)], [Fraction(1, 1), Fraction(2, 1), 5, 2, (5, 5)], [Fraction(2, 1), None, 7, 1, (7,)]] 143 {'partitions': 2626} 0.0316
+Shell True [(12,), (6, 6, 6, 6)] [[Fraction(0, 1), Fraction(2, 1), 6, 4, (6, 6, 6, 6)], [Fraction(2, 1), None, 12, 1, (12,)]] 386 {'partitions': 1730} 0.0216
+Shell False [(7,), (6, 6)] [[Fraction(0, 1), Fraction(1, 1), 6, 2, (6, 6)], [Fraction(1, 1), None, 7, 1, (7,)]] 250 {'partitions': 2423} 0.0243
+Variants37 seconds 0.844
+paired [(7,), (6, 6)] [[Fraction(0, 1), Fraction(1, 1), 6, 2, (6, 6)], [Fraction(1, 1), None, 7, 1, (7,)]]
+mirror [(7,), (6, 6)] [[Fraction(0, 1), Fraction(1, 1), 6, 2, (6, 6)], [Fraction(1, 1), None, 7, 1, (7,)]]
+known [(6,), (5, 5)] [[Fraction(0, 1), Fraction(1, 1), 5, 2, (5, 5)], [Fraction(1, 1), None, 6, 1, (6,)]]
+uniform [(6,), (5, 5)] [[Fraction(0, 1), Fraction(1, 1), 5, 2, (5, 5)], [Fraction(1, 1), None, 6, 1, (6,)]]
+pricy [(9,), (6, 6)] [[Fraction(0, 1), Fraction(3, 1), 6, 2, (6, 6)], [Fraction(3, 1), None, 9, 1, (9,)]]
+no_side [(12,)] [[Fraction(0, 1), None, 12, 1, (12,)]]
+tight_fallback [(5,)] [[Fraction(0, 1), None, 5, 1, (5,)]]
+shift [(7,), (6, 6)] [[Fraction(0, 1), Fraction(1, 1), 6, 2, (6, 6)], [Fraction(1, 1), None, 7, 1, (7,)]]
+pricing exception 18 [1, 1, 1, 1] [1, 1, 3, 4] [2, 2, 2, 4] 1/4 11/2 23/4 [(9,), (6, 6), (5, 5, 5), (5, 5, 4, 4)]
+Drift37 seconds 0.273
+41/100 64 True [(12,), (5, 5, 5)] [[Fraction(0, 1), Fraction(7, 2), 5, 3, (5, 5, 5)], [Fraction(7, 2), None, 12, 1, (12,)]] 75 0.0039
+41/100 64 False [(6,), (5, 5)] [[Fraction(0, 1), Fraction(1, 1), 5, 2, (5, 5)], [Fraction(1, 1), None, 6, 1, (6,)]] 52 0.004
+9/20 448 True [(12,), (8, 8, 8, 7)] [[Fraction(0, 1), Fraction(1, 1), 8, 3, (8, 8, 8, 7)], [Fraction(1, 1), Fraction(5, 3), 7, 4, (8, 8, 8, 7)], [Fraction(5, 3), None, 12, 1, (12,)]] 251 0.0139
+9/20 448 False [(9,), (8, 8)] [[Fraction(0, 1), Fraction(1, 1), 8, 2, (8, 8)], [Fraction(1, 1), None, 9, 1, (9,)]] 217 0.0202
+1 960 True [(12,), (8, 8, 8, 7)] [[Fraction(0, 1), Fraction(1, 1), 8, 3, (8, 8, 8, 7)], [Fraction(1, 1), Fraction(5, 3), 7, 4, (8, 8, 8, 7)], [Fraction(5, 3), None, 12, 1, (12,)]] 503 0.0305
+1 960 False [(9,), (8, 8)] [[Fraction(0, 1), Fraction(1, 1), 8, 2, (8, 8)], [Fraction(1, 1), None, 9, 1, (9,)]] 442 0.0561
+Audit37 seconds 0.860
+PASS orig True 64 optimal [(4, 4, 4, 4)] strict-improvement tests [(20, 20, 20)] states 109 0.01
+PASS orig False 64 optimal [(7,), (5, 5), (4, 4, 4)] strict-improvement tests [(6, 4, 3)] states 82 0.017
+PASS tariff False 64 optimal [(9,), (6, 6), (5, 5, 5), (5, 5, 4, 4)] strict-improvement tests [(5, 4, 4, 4), (7, 5, 4), (8, 5, 3)] states 211 0.054
+PASS bands True 128 optimal [(12,), (6, 6, 6, 6)] strict-improvement tests [(8, 7, 6, 5, 5), (11, 9, 7, 5)] states 555 0.027
+PASS bands False 128 optimal [(7,), (6, 6)] strict-improvement tests [(6, 5, 5, 5, 5)] states 284 0.06
+PASS small True 64 optimal [(12,), (5, 5, 5)] strict-improvement tests [(6, 5, 4, 4), (11, 8, 4)] states 97 0.006
+PASS small False 64 optimal [(6,), (5, 5)] strict-improvement tests [(5, 4, 4, 4)] states 79 0.014
+PASS medium True 448 optimal [(12,), (8, 8, 8, 7)] strict-improvement tests [(8, 8, 7, 7, 7, 7, 7), (9, 8, 7, 7, 6, 6), (11, 10, 8, 6, 5)] states 821 0.03
+PASS medium False 448 optimal [(9,), (8, 8)] strict-improvement tests [(8, 7, 7, 7, 7, 7, 7)] states 719 0.143
+PASS large True 960 optimal [(12,), (8, 8, 8, 7)] strict-improvement tests [(8, 8, 7, 7, 7, 7, 7), (9, 8, 7, 7, 6, 6), (11, 10, 8, 6, 5)] states 1274 0.063
+PASS large False 960 optimal [(9,), (8, 8)] strict-improvement tests [(8, 7, 7, 7, 7, 7, 7)] states 1174 0.319
+Meter37 seconds 0.320
+verified 3267 paths for 45 method/condition rows
+CheckShell37 seconds 0.245
+PASS all simultaneous geometric witnesses and decisions {'band': 128, 'even': 64, 'right': 448, 'middle': 448, 'wide': 960}
+Core37 seconds 0.174
+PASS irreducible serial obstruction small 9 bound 5
+PASS irreducible serial obstruction band 13 bound 6
+PASS irreducible serial obstruction right 7 bound 8
+FirstSplit37 seconds 1.424
+Receive37 seconds 0.413
+PASS 18 receiver states and deletion checks
+PASS 15420 wire exchanges decoded
+PASS seven rows against Lean input, including answer recoding and labels
+Ask37 seconds 0.132
+{"actions_paid": 0, "rounds_consumed": 0, "parsed": [], "previous_total": "0", "remaining_rows": 128, "credit": [0, 0], "status": "ask", "next": ["J1"], "next_fee": 1, "worst_new": "6", "tail": [6, 6], "offline_states": 250}
+Ask37 seconds 0.113
+{"actions_paid": 5, "rounds_consumed": 2, "parsed": [{"batch": 1, "fee": 1, "low": 28, "high": 36}, {"batch": 2, "fee": 4, "low": 2, "high": 0}], "previous_total": "5", "remaining_rows": 2, "credit": [1, 0], "status": "pass", "worst_new": "0"}
+Ask37 seconds 0.109
+{"actions_paid": 4, "rounds_consumed": 1, "parsed": [{"batch": 1, "fee": 4, "low": 0, "high": 1}], "previous_total": "4", "remaining_rows": 1, "credit": [0, 0], "status": "reject", "worst_new": "0"}
+Ask37 seconds 0.108
+{"actions_paid": 2, "rounds_consumed": 2, "parsed": [{"batch": 1, "fee": 1, "low": 12, "high": 52}, {"batch": 2, "fee": 1, "low": 0, "high": 0}], "previous_total": "2", "remaining_rows": 0, "credit": [2, 0], "status": "conflict", "worst_new": "0"}
+PASS 14 regenerated results compared. R36 table is a comparison input only.
