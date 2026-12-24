@@ -1,0 +1,13 @@
+task,depth,min_depth_proved,N_low,N_high,reply_bits,explicit_bits,explicit_bytes,synced_bits
+exact,6,1,1,1,6,23,3,10
+band,8,1,1,1,6,27,4,10
+jitter,8,1,1,1,6,27,4,10
+shared,7,1,2,2,12,46,6,16
+large_shared,10,0,2,2,12,58,8,16
+ordered1/256,7,1,2,2,12,46,6,16
+ordered1/128,7,1,2,2,12,46,6,16
+stationary_2d,4,1,1,176,1056,2644,331,1060
+ring_f_second_bound,8,0,9,9,54,211,27,58
+ring_f_second_bound,4,1,9,16,96,244,31,100
+L_chord_real,6,1,154,516,real,,,
+L_chord_quantized,7,1,193,862,5172,18106,2264,5176

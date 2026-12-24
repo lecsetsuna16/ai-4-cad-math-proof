@@ -1,0 +1,1298 @@
+{
+ "traces": [
+  {
+   "case": "exact",
+   "path": [
+    [
+     {
+      "next_uv": [
+       1,
+       35
+      ],
+      "denominator": 64
+     },
+     21
+    ]
+   ],
+   "decision": "pass",
+   "evaluator": {
+    "weight": "37/27",
+    "half_slot": "1/16",
+    "shift": [
+     "0",
+     "0"
+    ],
+    "local_sign": 1
+   }
+  },
+  {
+   "case": "exact",
+   "path": [
+    [
+     {
+      "next_uv": [
+       1,
+       35
+      ],
+      "denominator": 64
+     },
+     21
+    ]
+   ],
+   "decision": "pass",
+   "evaluator": {
+    "weight": "37/27",
+    "half_slot": "1/16",
+    "shift": [
+     "0",
+     "0"
+    ],
+    "local_sign": 1
+   }
+  },
+  {
+   "case": "exact",
+   "path": [
+    [
+     {
+      "next_uv": [
+       1,
+       35
+      ],
+      "denominator": 64
+     },
+     21
+    ]
+   ],
+   "decision": "pass",
+   "evaluator": {
+    "weight": "37/27",
+    "half_slot": "1/16",
+    "shift": [
+     "0",
+     "0"
+    ],
+    "local_sign": 1
+   }
+  },
+  {
+   "case": "exact",
+   "path": [
+    [
+     {
+      "next_uv": [
+       1,
+       35
+      ],
+      "denominator": 64
+     },
+     25
+    ]
+   ],
+   "decision": "reject",
+   "evaluator": {
+    "weight": "259/81",
+    "half_slot": "1/16",
+    "shift": [
+     "0",
+     "0"
+    ],
+    "local_sign": -1
+   }
+  },
+  {
+   "case": "exact",
+   "path": [
+    [
+     {
+      "next_uv": [
+       1,
+       35
+      ],
+      "denominator": 64
+     },
+     25
+    ]
+   ],
+   "decision": "reject",
+   "evaluator": {
+    "weight": "259/81",
+    "half_slot": "1/16",
+    "shift": [
+     "0",
+     "0"
+    ],
+    "local_sign": -1
+   }
+  },
+  {
+   "case": "exact",
+   "path": [
+    [
+     {
+      "next_uv": [
+       1,
+       35
+      ],
+      "denominator": 64
+     },
+     25
+    ]
+   ],
+   "decision": "reject",
+   "evaluator": {
+    "weight": "259/81",
+    "half_slot": "1/16",
+    "shift": [
+     "0",
+     "0"
+    ],
+    "local_sign": -1
+   }
+  },
+  {
+   "case": "band",
+   "path": [
+    [
+     {
+      "next_uv": [
+       0,
+       141
+      ],
+      "denominator": 256
+     },
+     21
+    ]
+   ],
+   "decision": "pass",
+   "evaluator": {
+    "weight": "782307577/291434247",
+    "half_slot": "19/256",
+    "shift": [
+     "0",
+     "0"
+    ],
+    "local_sign": 1
+   }
+  },
+  {
+   "case": "band",
+   "path": [
+    [
+     {
+      "next_uv": [
+       0,
+       141
+      ],
+      "denominator": 256
+     },
+     21
+    ]
+   ],
+   "decision": "pass",
+   "evaluator": {
+    "weight": "782307577/291434247",
+    "half_slot": "19/256",
+    "shift": [
+     "0",
+     "0"
+    ],
+    "local_sign": 1
+   }
+  },
+  {
+   "case": "band",
+   "path": [
+    [
+     {
+      "next_uv": [
+       0,
+       141
+      ],
+      "denominator": 256
+     },
+     21
+    ]
+   ],
+   "decision": "pass",
+   "evaluator": {
+    "weight": "782307577/291434247",
+    "half_slot": "19/256",
+    "shift": [
+     "0",
+     "0"
+    ],
+    "local_sign": 1
+   }
+  },
+  {
+   "case": "band",
+   "path": [
+    [
+     {
+      "next_uv": [
+       0,
+       141
+      ],
+      "denominator": 256
+     },
+     22
+    ]
+   ],
+   "decision": "reject",
+   "evaluator": {
+    "weight": "259/81",
+    "half_slot": "1/16",
+    "shift": [
+     "0",
+     "0"
+    ],
+    "local_sign": -1
+   }
+  },
+  {
+   "case": "band",
+   "path": [
+    [
+     {
+      "next_uv": [
+       0,
+       141
+      ],
+      "denominator": 256
+     },
+     22
+    ]
+   ],
+   "decision": "reject",
+   "evaluator": {
+    "weight": "259/81",
+    "half_slot": "1/16",
+    "shift": [
+     "0",
+     "0"
+    ],
+    "local_sign": -1
+   }
+  },
+  {
+   "case": "band",
+   "path": [
+    [
+     {
+      "next_uv": [
+       0,
+       141
+      ],
+      "denominator": 256
+     },
+     22
+    ]
+   ],
+   "decision": "reject",
+   "evaluator": {
+    "weight": "259/81",
+    "half_slot": "1/16",
+    "shift": [
+     "0",
+     "0"
+    ],
+    "local_sign": -1
+   }
+  },
+  {
+   "case": "jitter",
+   "path": [
+    [
+     {
+      "next_uv": [
+       0,
+       141
+      ],
+      "denominator": 256
+     },
+     19
+    ]
+   ],
+   "decision": "pass",
+   "evaluator": {
+    "weight": "37/27",
+    "half_slot": "1/16",
+    "shift": [
+     "1/256",
+     "-1/256"
+    ],
+    "local_sign": 1
+   }
+  },
+  {
+   "case": "jitter",
+   "path": [
+    [
+     {
+      "next_uv": [
+       0,
+       141
+      ],
+      "denominator": 256
+     },
+     18
+    ]
+   ],
+   "decision": "pass",
+   "evaluator": {
+    "weight": "37/27",
+    "half_slot": "1/16",
+    "shift": [
+     "1/256",
+     "0"
+    ],
+    "local_sign": 1
+   }
+  },
+  {
+   "case": "jitter",
+   "path": [
+    [
+     {
+      "next_uv": [
+       0,
+       141
+      ],
+      "denominator": 256
+     },
+     16
+    ]
+   ],
+   "decision": "pass",
+   "evaluator": {
+    "weight": "37/27",
+    "half_slot": "1/16",
+    "shift": [
+     "1/256",
+     "1/256"
+    ],
+    "local_sign": 1
+   }
+  },
+  {
+   "case": "jitter",
+   "path": [
+    [
+     {
+      "next_uv": [
+       0,
+       141
+      ],
+      "denominator": 256
+     },
+     23
+    ]
+   ],
+   "decision": "reject",
+   "evaluator": {
+    "weight": "259/81",
+    "half_slot": "1/16",
+    "shift": [
+     "1/256",
+     "-1/256"
+    ],
+    "local_sign": -1
+   }
+  },
+  {
+   "case": "jitter",
+   "path": [
+    [
+     {
+      "next_uv": [
+       0,
+       141
+      ],
+      "denominator": 256
+     },
+     22
+    ]
+   ],
+   "decision": "reject",
+   "evaluator": {
+    "weight": "259/81",
+    "half_slot": "1/16",
+    "shift": [
+     "1/256",
+     "0"
+    ],
+    "local_sign": -1
+   }
+  },
+  {
+   "case": "jitter",
+   "path": [
+    [
+     {
+      "next_uv": [
+       0,
+       141
+      ],
+      "denominator": 256
+     },
+     20
+    ]
+   ],
+   "decision": "reject",
+   "evaluator": {
+    "weight": "259/81",
+    "half_slot": "1/16",
+    "shift": [
+     "1/256",
+     "1/256"
+    ],
+    "local_sign": -1
+   }
+  },
+  {
+   "case": "shared",
+   "path": [
+    [
+     {
+      "next_uv": [
+       0,
+       71
+      ],
+      "denominator": 128
+     },
+     14
+    ],
+    [
+     {
+      "next_uv": [
+       0,
+       65
+      ],
+      "denominator": 128
+     },
+     12
+    ]
+   ],
+   "decision": "pass",
+   "evaluator": {
+    "weight": "37/27",
+    "half_slot": "1/16",
+    "shift": [
+     "1/256",
+     "-1/256"
+    ],
+    "local_sign": 1
+   }
+  },
+  {
+   "case": "shared",
+   "path": [
+    [
+     {
+      "next_uv": [
+       0,
+       71
+      ],
+      "denominator": 128
+     },
+     13
+    ],
+    [
+     {
+      "next_uv": [
+       0,
+       65
+      ],
+      "denominator": 128
+     },
+     13
+    ]
+   ],
+   "decision": "pass",
+   "evaluator": {
+    "weight": "37/27",
+    "half_slot": "1/16",
+    "shift": [
+     "1/256",
+     "0"
+    ],
+    "local_sign": 1
+   }
+  },
+  {
+   "case": "shared",
+   "path": [
+    [
+     {
+      "next_uv": [
+       0,
+       71
+      ],
+      "denominator": 128
+     },
+     12
+    ],
+    [
+     {
+      "next_uv": [
+       0,
+       65
+      ],
+      "denominator": 128
+     },
+     14
+    ]
+   ],
+   "decision": "pass",
+   "evaluator": {
+    "weight": "37/27",
+    "half_slot": "1/16",
+    "shift": [
+     "1/256",
+     "1/256"
+    ],
+    "local_sign": 1
+   }
+  },
+  {
+   "case": "shared",
+   "path": [
+    [
+     {
+      "next_uv": [
+       0,
+       71
+      ],
+      "denominator": 128
+     },
+     17
+    ],
+    [
+     {
+      "next_uv": [
+       0,
+       65
+      ],
+      "denominator": 128
+     },
+     14
+    ]
+   ],
+   "decision": "reject",
+   "evaluator": {
+    "weight": "259/81",
+    "half_slot": "1/16",
+    "shift": [
+     "1/256",
+     "-1/256"
+    ],
+    "local_sign": -1
+   }
+  },
+  {
+   "case": "shared",
+   "path": [
+    [
+     {
+      "next_uv": [
+       0,
+       71
+      ],
+      "denominator": 128
+     },
+     15
+    ],
+    [
+     {
+      "next_uv": [
+       0,
+       65
+      ],
+      "denominator": 128
+     },
+     15
+    ]
+   ],
+   "decision": "reject",
+   "evaluator": {
+    "weight": "259/81",
+    "half_slot": "1/16",
+    "shift": [
+     "1/256",
+     "0"
+    ],
+    "local_sign": -1
+   }
+  },
+  {
+   "case": "shared",
+   "path": [
+    [
+     {
+      "next_uv": [
+       0,
+       71
+      ],
+      "denominator": 128
+     },
+     14
+    ],
+    [
+     {
+      "next_uv": [
+       0,
+       65
+      ],
+      "denominator": 128
+     },
+     17
+    ]
+   ],
+   "decision": "reject",
+   "evaluator": {
+    "weight": "259/81",
+    "half_slot": "1/16",
+    "shift": [
+     "1/256",
+     "1/256"
+    ],
+    "local_sign": -1
+   }
+  },
+  {
+   "case": "large_shared",
+   "path": [
+    [
+     {
+      "next_uv": [
+       0,
+       565
+      ],
+      "denominator": 1024
+     },
+     19
+    ],
+    [
+     {
+      "next_uv": [
+       0,
+       523
+      ],
+      "denominator": 1024
+     },
+     14
+    ]
+   ],
+   "decision": "pass",
+   "evaluator": {
+    "weight": "37/27",
+    "half_slot": "1/16",
+    "shift": [
+     "1/128",
+     "-1/128"
+    ],
+    "local_sign": 1
+   }
+  },
+  {
+   "case": "large_shared",
+   "path": [
+    [
+     {
+      "next_uv": [
+       0,
+       565
+      ],
+      "denominator": 1024
+     },
+     16
+    ],
+    [
+     {
+      "next_uv": [
+       0,
+       523
+      ],
+      "denominator": 1024
+     },
+     16
+    ]
+   ],
+   "decision": "pass",
+   "evaluator": {
+    "weight": "37/27",
+    "half_slot": "1/16",
+    "shift": [
+     "1/128",
+     "0"
+    ],
+    "local_sign": 1
+   }
+  },
+  {
+   "case": "large_shared",
+   "path": [
+    [
+     {
+      "next_uv": [
+       0,
+       565
+      ],
+      "denominator": 1024
+     },
+     14
+    ],
+    [
+     {
+      "next_uv": [
+       0,
+       523
+      ],
+      "denominator": 1024
+     },
+     19
+    ]
+   ],
+   "decision": "pass",
+   "evaluator": {
+    "weight": "37/27",
+    "half_slot": "1/16",
+    "shift": [
+     "1/128",
+     "1/128"
+    ],
+    "local_sign": 1
+   }
+  },
+  {
+   "case": "large_shared",
+   "path": [
+    [
+     {
+      "next_uv": [
+       0,
+       565
+      ],
+      "denominator": 1024
+     },
+     23
+    ],
+    [
+     {
+      "next_uv": [
+       0,
+       523
+      ],
+      "denominator": 1024
+     },
+     17
+    ]
+   ],
+   "decision": "reject",
+   "evaluator": {
+    "weight": "259/81",
+    "half_slot": "1/16",
+    "shift": [
+     "1/128",
+     "-1/128"
+    ],
+    "local_sign": -1
+   }
+  },
+  {
+   "case": "large_shared",
+   "path": [
+    [
+     {
+      "next_uv": [
+       0,
+       565
+      ],
+      "denominator": 1024
+     },
+     20
+    ],
+    [
+     {
+      "next_uv": [
+       0,
+       523
+      ],
+      "denominator": 1024
+     },
+     20
+    ]
+   ],
+   "decision": "reject",
+   "evaluator": {
+    "weight": "259/81",
+    "half_slot": "1/16",
+    "shift": [
+     "1/128",
+     "0"
+    ],
+    "local_sign": -1
+   }
+  },
+  {
+   "case": "large_shared",
+   "path": [
+    [
+     {
+      "next_uv": [
+       0,
+       565
+      ],
+      "denominator": 1024
+     },
+     17
+    ],
+    [
+     {
+      "next_uv": [
+       0,
+       523
+      ],
+      "denominator": 1024
+     },
+     23
+    ]
+   ],
+   "decision": "reject",
+   "evaluator": {
+    "weight": "259/81",
+    "half_slot": "1/16",
+    "shift": [
+     "1/128",
+     "1/128"
+    ],
+    "local_sign": -1
+   }
+  },
+  {
+   "case": "ordered1/256",
+   "path": [
+    [
+     {
+      "next_uv": [
+       0,
+       71
+      ],
+      "denominator": 128
+     },
+     14
+    ],
+    [
+     {
+      "next_uv": [
+       0,
+       65
+      ],
+      "denominator": 128
+     },
+     12
+    ]
+   ],
+   "decision": "pass",
+   "evaluator": {
+    "weight": "37/27",
+    "half_slot": "1/16",
+    "shift": [
+     "1/256",
+     "-1/256"
+    ],
+    "local_sign": 1
+   }
+  },
+  {
+   "case": "ordered1/256",
+   "path": [
+    [
+     {
+      "next_uv": [
+       0,
+       71
+      ],
+      "denominator": 128
+     },
+     13
+    ],
+    [
+     {
+      "next_uv": [
+       0,
+       65
+      ],
+      "denominator": 128
+     },
+     13
+    ]
+   ],
+   "decision": "pass",
+   "evaluator": {
+    "weight": "37/27",
+    "half_slot": "1/16",
+    "shift": [
+     "1/256",
+     "0"
+    ],
+    "local_sign": 1
+   }
+  },
+  {
+   "case": "ordered1/256",
+   "path": [
+    [
+     {
+      "next_uv": [
+       0,
+       71
+      ],
+      "denominator": 128
+     },
+     12
+    ],
+    [
+     {
+      "next_uv": [
+       0,
+       65
+      ],
+      "denominator": 128
+     },
+     14
+    ]
+   ],
+   "decision": "pass",
+   "evaluator": {
+    "weight": "37/27",
+    "half_slot": "1/16",
+    "shift": [
+     "1/256",
+     "1/256"
+    ],
+    "local_sign": 1
+   }
+  },
+  {
+   "case": "ordered1/256",
+   "path": [
+    [
+     {
+      "next_uv": [
+       0,
+       71
+      ],
+      "denominator": 128
+     },
+     17
+    ],
+    [
+     {
+      "next_uv": [
+       0,
+       65
+      ],
+      "denominator": 128
+     },
+     14
+    ]
+   ],
+   "decision": "reject",
+   "evaluator": {
+    "weight": "259/81",
+    "half_slot": "1/16",
+    "shift": [
+     "1/256",
+     "-1/256"
+    ],
+    "local_sign": -1
+   }
+  },
+  {
+   "case": "ordered1/256",
+   "path": [
+    [
+     {
+      "next_uv": [
+       0,
+       71
+      ],
+      "denominator": 128
+     },
+     15
+    ],
+    [
+     {
+      "next_uv": [
+       0,
+       65
+      ],
+      "denominator": 128
+     },
+     15
+    ]
+   ],
+   "decision": "reject",
+   "evaluator": {
+    "weight": "259/81",
+    "half_slot": "1/16",
+    "shift": [
+     "1/256",
+     "0"
+    ],
+    "local_sign": -1
+   }
+  },
+  {
+   "case": "ordered1/256",
+   "path": [
+    [
+     {
+      "next_uv": [
+       0,
+       71
+      ],
+      "denominator": 128
+     },
+     14
+    ],
+    [
+     {
+      "next_uv": [
+       0,
+       65
+      ],
+      "denominator": 128
+     },
+     17
+    ]
+   ],
+   "decision": "reject",
+   "evaluator": {
+    "weight": "259/81",
+    "half_slot": "1/16",
+    "shift": [
+     "1/256",
+     "1/256"
+    ],
+    "local_sign": -1
+   }
+  },
+  {
+   "case": "ordered1/128",
+   "path": [
+    [
+     {
+      "next_uv": [
+       0,
+       71
+      ],
+      "denominator": 128
+     },
+     15
+    ],
+    [
+     {
+      "next_uv": [
+       0,
+       65
+      ],
+      "denominator": 128
+     },
+     12
+    ]
+   ],
+   "decision": "pass",
+   "evaluator": {
+    "weight": "37/27",
+    "half_slot": "1/16",
+    "shift": [
+     "1/128",
+     "-1/128"
+    ],
+    "local_sign": 1
+   }
+  },
+  {
+   "case": "ordered1/128",
+   "path": [
+    [
+     {
+      "next_uv": [
+       0,
+       71
+      ],
+      "denominator": 128
+     },
+     13
+    ],
+    [
+     {
+      "next_uv": [
+       0,
+       65
+      ],
+      "denominator": 128
+     },
+     13
+    ]
+   ],
+   "decision": "pass",
+   "evaluator": {
+    "weight": "37/27",
+    "half_slot": "1/16",
+    "shift": [
+     "1/128",
+     "0"
+    ],
+    "local_sign": 1
+   }
+  },
+  {
+   "case": "ordered1/128",
+   "path": [
+    [
+     {
+      "next_uv": [
+       0,
+       71
+      ],
+      "denominator": 128
+     },
+     12
+    ],
+    [
+     {
+      "next_uv": [
+       0,
+       65
+      ],
+      "denominator": 128
+     },
+     15
+    ]
+   ],
+   "decision": "pass",
+   "evaluator": {
+    "weight": "37/27",
+    "half_slot": "1/16",
+    "shift": [
+     "1/128",
+     "1/128"
+    ],
+    "local_sign": 1
+   }
+  },
+  {
+   "case": "ordered1/128",
+   "path": [
+    [
+     {
+      "next_uv": [
+       0,
+       71
+      ],
+      "denominator": 128
+     },
+     18
+    ],
+    [
+     {
+      "next_uv": [
+       0,
+       65
+      ],
+      "denominator": 128
+     },
+     12
+    ]
+   ],
+   "decision": "reject",
+   "evaluator": {
+    "weight": "259/81",
+    "half_slot": "1/16",
+    "shift": [
+     "1/128",
+     "-1/128"
+    ],
+    "local_sign": -1
+   }
+  },
+  {
+   "case": "ordered1/128",
+   "path": [
+    [
+     {
+      "next_uv": [
+       0,
+       71
+      ],
+      "denominator": 128
+     },
+     15
+    ],
+    [
+     {
+      "next_uv": [
+       0,
+       65
+      ],
+      "denominator": 128
+     },
+     15
+    ]
+   ],
+   "decision": "reject",
+   "evaluator": {
+    "weight": "259/81",
+    "half_slot": "1/16",
+    "shift": [
+     "1/128",
+     "0"
+    ],
+    "local_sign": -1
+   }
+  },
+  {
+   "case": "ordered1/128",
+   "path": [
+    [
+     {
+      "next_uv": [
+       0,
+       71
+      ],
+      "denominator": 128
+     },
+     12
+    ],
+    [
+     {
+      "next_uv": [
+       0,
+       65
+      ],
+      "denominator": 128
+     },
+     18
+    ]
+   ],
+   "decision": "reject",
+   "evaluator": {
+    "weight": "259/81",
+    "half_slot": "1/16",
+    "shift": [
+     "1/128",
+     "1/128"
+    ],
+    "local_sign": -1
+   }
+  }
+ ],
+ "disks": {
+  "adaptive": 3,
+  "fixed": 4
+ }
+}

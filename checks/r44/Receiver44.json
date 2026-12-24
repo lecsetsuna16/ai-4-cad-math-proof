@@ -1,0 +1,44 @@
+{
+ "11": [
+  4,
+  {
+   "field": 2,
+   "left": {
+    "field": 2,
+    "left": {
+     "stop": "accept"
+    },
+    "right": {
+     "field": 2,
+     "left": {
+      "stop": "accept"
+     },
+     "right": {
+      "field": 2,
+      "left": {
+       "stop": "accept"
+      },
+      "right": {
+       "stop": "reject"
+      }
+     }
+    }
+   },
+   "right": {
+    "stop": "reject"
+   }
+  }
+ ],
+ "12": [
+  1,
+  {
+   "field": 2,
+   "left": {
+    "stop": "accept"
+   },
+   "right": {
+    "stop": "reject"
+   }
+  }
+ ]
+}

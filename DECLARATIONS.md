@@ -1,6 +1,6 @@
 # Lean declarations by round
 
-738 names across 93 modules. Links point to the theorem statements. The last column gives the direct local imports at module level. See the [axiom ledger](evidence/axioms.jsonl) for the full per-name dependencies on axioms. R1 has no dedicated Lean module.
+789 names across 99 modules. Links point to the theorem statements. The last column gives the direct local imports at module level. See the [axiom ledger](evidence/axioms.jsonl) for the full per-name dependencies on axioms. R1 has no dedicated Lean module.
 
 | Round | Module | Named theorems | Local imports |
 |---|---|---:|---|
@@ -97,6 +97,12 @@
 | [38](papers/Research-38.md) | [Common38](#common38) | 4 | [First37](proofs/First37.lean) |
 | [38](papers/Research-38.md) | [Ledger38](#ledger38) | 2 | [First37](proofs/First37.lean) |
 | [38](papers/Research-38.md) | [Width38](#width38) | 3 | [Common38](proofs/Common38.lean) |
+| [39](papers/Research-39.md) | [Loop39](#loop39) | 5 | — |
+| [40](papers/Research-40.md) | [Cover40](#cover40) | 9 | — |
+| [41](papers/Research-41.md) | [Shell41](#shell41) | 7 | [Cover40](proofs/Cover40.lean) |
+| [42](papers/Research-42.md) | [Surface42](#surface42) | 8 | [Cover40](proofs/Cover40.lean) |
+| [43](papers/Research-43.md) | [Projection43](#projection43) | 12 | — |
+| [44](papers/Research-44.md) | [Summary44](#summary44) | 10 | — |
 
 ## Recovery
 
@@ -1300,3 +1306,84 @@
 - [`Width38.pivot`](proofs/Width38.lean#L10)
 - [`Width38.bound`](proofs/Width38.lean#L40)
 - [`Width38.small_groups`](proofs/Width38.lean#L76)
+
+## Loop39
+
+[Source](proofs/Loop39.lean) · [R39 manuscript](papers/Research-39.md)
+
+- [`Loop39.finiteSites`](proofs/Loop39.lean#L10)
+- [`Loop39.triangle`](proofs/Loop39.lean#L23)
+- [`Loop39.correctionColumns`](proofs/Loop39.lean#L50)
+- [`Loop39.eventWitness`](proofs/Loop39.lean#L71)
+- [`Loop39.sandwich`](proofs/Loop39.lean#L86)
+
+## Cover40
+
+[Source](proofs/Cover40.lean) · [R40 manuscript](papers/Research-40.md)
+
+- [`Cover40.replay`](proofs/Cover40.lean#L15)
+- [`Cover40.forced`](proofs/Cover40.lean#L25)
+- [`Cover40.noiseValid`](proofs/Cover40.lean#L41)
+- [`Cover40.hidden`](proofs/Cover40.lean#L46)
+- [`Cover40.detected`](proofs/Cover40.lean#L69)
+- [`Cover40.pricePath`](proofs/Cover40.lean#L76)
+- [`Cover40.strictCut`](proofs/Cover40.lean#L90)
+- [`Cover40.contractGap`](proofs/Cover40.lean#L103)
+- [`Cover40.cheaper`](proofs/Cover40.lean#L124)
+
+## Shell41
+
+[Source](proofs/Shell41.lean) · [R41 manuscript](papers/Research-41.md)
+
+- [`Shell41.needCover`](proofs/Shell41.lean#L12)
+- [`Shell41.enough`](proofs/Shell41.lean#L37)
+- [`Shell41.radius`](proofs/Shell41.lean#L47)
+- [`Shell41.sameNumber`](proofs/Shell41.lean#L54)
+- [`Shell41.midpoint`](proofs/Shell41.lean#L65)
+- [`Shell41.secondDiff`](proofs/Shell41.lean#L68)
+- [`Shell41.sortedCodes`](proofs/Shell41.lean#L74)
+
+## Surface42
+
+[Source](proofs/Surface42.lean) · [R42 manuscript](papers/Research-42.md)
+
+- [`Surface42.manySites`](proofs/Surface42.lean#L9)
+- [`Surface42.adaptiveLower`](proofs/Surface42.lean#L39)
+- [`Surface42.invisibleSubspace`](proofs/Surface42.lean#L51)
+- [`Surface42.normingExcludes`](proofs/Surface42.lean#L64)
+- [`Surface42.sameBin`](proofs/Surface42.lean#L81)
+- [`Surface42.goodCode`](proofs/Surface42.lean#L89)
+- [`Surface42.coverCode`](proofs/Surface42.lean#L94)
+- [`Surface42.radialStep`](proofs/Surface42.lean#L101)
+
+## Projection43
+
+[Source](proofs/Projection43.lean) · [R43 manuscript](papers/Research-43.md)
+
+- [`Projection43.sameWeight`](proofs/Projection43.lean#L12)
+- [`Projection43.universalReuse`](proofs/Projection43.lean#L22)
+- [`Projection43.endpoints`](proofs/Projection43.lean#L41)
+- [`Projection43.forcedSite`](proofs/Projection43.lean#L63)
+- [`Projection43.gateMix`](proofs/Projection43.lean#L75)
+- [`Projection43.strictDual`](proofs/Projection43.lean#L80)
+- [`Projection43.oneBit`](proofs/Projection43.lean#L85)
+- [`Projection43.chainWeight`](proofs/Projection43.lean#L91)
+- [`Projection43.openWeight`](proofs/Projection43.lean#L100)
+- [`Projection43.twoBatchObstruction`](proofs/Projection43.lean#L106)
+- [`Projection43.dagLower`](proofs/Projection43.lean#L127)
+- [`Projection43.vectorStep`](proofs/Projection43.lean#L141)
+
+## Summary44
+
+[Source](proofs/Summary44.lean) · [R44 manuscript](papers/Research-44.md)
+
+- [`Summary44.completeSquare`](proofs/Summary44.lean#L11)
+- [`Summary44.ratio`](proofs/Summary44.lean#L18)
+- [`Summary44.openDisk`](proofs/Summary44.lean#L24)
+- [`Summary44.stripCrossing`](proofs/Summary44.lean#L29)
+- [`Summary44.strictMix`](proofs/Summary44.lean#L34)
+- [`Summary44.affineHull`](proofs/Summary44.lean#L50)
+- [`Summary44.exactCuts`](proofs/Summary44.lean#L64)
+- [`Summary44.repair`](proofs/Summary44.lean#L94)
+- [`Summary44.triple`](proofs/Summary44.lean#L104)
+- [`Summary44.prefixMerge`](proofs/Summary44.lean#L112)

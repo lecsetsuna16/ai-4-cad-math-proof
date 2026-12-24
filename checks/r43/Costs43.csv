@@ -1,0 +1,15 @@
+family,contract,policy,distinct_mode_sites,meter_sites,answer_bits,rounds_at_most,explicit_request_bits,scope,packed_bytes,shared_bits
+cell,promise,one bit,1,0,1,1,1,all,1,1
+chain,hard,resolve U conflict,0,0,3,3,12,all; terminal may only exclude U,2,3
+chain,hard,weight only batch,0,0,3,1,0,known list,1,3
+vector discrete,hard,adaptive,4,0,8,8,16,all,3,8
+vector discrete,hard,fixed,4,0,8,1,8,all,2,8
+vector discrete,promise,adaptive,2,0,2,2,4,all,1,2
+vector continuous,promise,adaptive,4,0,11,11,22,all; 4 sites allowed,5,11
+vector continuous,promise,three rounds,4,0,11,3,36,all; 3 bits per count per field per frame,6,11
+vector continuous,promise,fixed,4,0,12,1,8,all; 2 bits per depth in 1..4,3,12
+vector continuous,promise,adaptive cap 3,3,0,14,14,28,all,6,14
+vector continuous,promise,fixed cap 3,3,0,16,1,12,all; 3 bits per depth in 0..7,4,16
+vector continuous,promise,center instrument,0,1,6,1,4,additional capability; b=1,2,6
+vector both,hard,max corner transcript,3,0,4,4,8,single source only,2,4
+vector both,promise,max corner transcript,2,0,2,2,4,single source only,1,2

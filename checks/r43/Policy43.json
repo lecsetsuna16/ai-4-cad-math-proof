@@ -1,0 +1,425 @@
+{
+ "field": 0,
+ "next": {
+  "0": {
+   "field": 1,
+   "next": {
+    "0": {
+     "field": 0,
+     "next": {
+      "0": {
+       "stop": "accept",
+       "certificate": 0,
+       "valid": 1
+      },
+      "1": {
+       "field": 1,
+       "next": {
+        "0": {
+         "stop": "accept",
+         "certificate": 2,
+         "valid": 3
+        },
+        "1": {
+         "field": 0,
+         "next": {
+          "0": {
+           "field": 3,
+           "next": {
+            "0": {
+             "field": 3,
+             "next": {
+              "0": {
+               "stop": "accept",
+               "certificate": 4,
+               "valid": 5
+              },
+              "1": {
+               "field": 1,
+               "next": {
+                "0": {
+                 "stop": "accept",
+                 "certificate": 6,
+                 "valid": 7
+                },
+                "1": {
+                 "field": 0,
+                 "next": {
+                  "0": {
+                   "field": 3,
+                   "next": {
+                    "0": {
+                     "stop": "accept",
+                     "certificate": 8,
+                     "valid": 9
+                    },
+                    "1": {
+                     "field": 1,
+                     "next": {
+                      "0": {
+                       "stop": "accept",
+                       "certificate": 10,
+                       "valid": 11
+                      },
+                      "1": {
+                       "stop": "reject",
+                       "certificate": 12,
+                       "valid": 13
+                      }
+                     }
+                    }
+                   }
+                  },
+                  "1": {
+                   "field": 2,
+                   "next": {
+                    "0": {
+                     "field": 2,
+                     "next": {
+                      "0": {
+                       "stop": "accept",
+                       "certificate": 14,
+                       "valid": 15
+                      },
+                      "1": {
+                       "stop": "reject",
+                       "certificate": 16,
+                       "valid": 17
+                      }
+                     }
+                    }
+                   }
+                  }
+                 }
+                }
+               }
+              }
+             }
+            }
+           }
+          },
+          "1": {
+           "field": 2,
+           "next": {
+            "0": {
+             "field": 2,
+             "next": {
+              "0": {
+               "field": 3,
+               "next": {
+                "0": {
+                 "field": 3,
+                 "next": {
+                  "0": {
+                   "stop": "accept",
+                   "certificate": 18,
+                   "valid": 19
+                  },
+                  "1": {
+                   "field": 1,
+                   "next": {
+                    "0": {
+                     "stop": "accept",
+                     "certificate": 20,
+                     "valid": 21
+                    },
+                    "1": {
+                     "field": 2,
+                     "next": {
+                      "0": {
+                       "stop": "accept",
+                       "certificate": 22,
+                       "valid": 23
+                      },
+                      "1": {
+                       "stop": "reject",
+                       "certificate": 24,
+                       "valid": 25
+                      }
+                     }
+                    }
+                   }
+                  }
+                 }
+                }
+               }
+              },
+              "1": {
+               "field": 1,
+               "next": {
+                "0": {
+                 "field": 1,
+                 "next": {
+                  "0": {
+                   "field": 2,
+                   "next": {
+                    "0": {
+                     "stop": "accept",
+                     "certificate": 26,
+                     "valid": 27
+                    },
+                    "1": {
+                     "field": 0,
+                     "next": {
+                      "0": {
+                       "stop": "accept",
+                       "certificate": 28,
+                       "valid": 29
+                      },
+                      "1": {
+                       "stop": "reject",
+                       "certificate": 30,
+                       "valid": 31
+                      }
+                     }
+                    }
+                   }
+                  },
+                  "1": {
+                   "field": 3,
+                   "next": {
+                    "0": {
+                     "field": 3,
+                     "next": {
+                      "0": {
+                       "stop": "accept",
+                       "certificate": 32,
+                       "valid": 33
+                      },
+                      "1": {
+                       "stop": "reject",
+                       "certificate": 34,
+                       "valid": 35
+                      }
+                     }
+                    }
+                   }
+                  }
+                 }
+                },
+                "1": {
+                 "field": 3,
+                 "next": {
+                  "0": {
+                   "field": 3,
+                   "next": {
+                    "0": {
+                     "field": 3,
+                     "next": {
+                      "0": {
+                       "stop": "accept",
+                       "certificate": 36,
+                       "valid": 37
+                      },
+                      "1": {
+                       "stop": "reject",
+                       "certificate": 38,
+                       "valid": 39
+                      }
+                     }
+                    },
+                    "1": {
+                     "stop": "reject",
+                     "certificate": 40,
+                     "valid": 41
+                    }
+                   }
+                  }
+                 }
+                }
+               }
+              }
+             }
+            }
+           }
+          }
+         }
+        }
+       }
+      }
+     }
+    },
+    "1": {
+     "field": 2,
+     "next": {
+      "0": {
+       "field": 3,
+       "next": {
+        "0": {
+         "field": 0,
+         "next": {
+          "0": {
+           "stop": "accept",
+           "certificate": 42,
+           "valid": 43
+          },
+          "1": {
+           "field": 1,
+           "next": {
+            "0": {
+             "field": 2,
+             "next": {
+              "0": {
+               "field": 3,
+               "next": {
+                "0": {
+                 "stop": "accept",
+                 "certificate": 44,
+                 "valid": 45
+                },
+                "1": {
+                 "field": 0,
+                 "next": {
+                  "0": {
+                   "stop": "accept",
+                   "certificate": 46,
+                   "valid": 47
+                  },
+                  "1": {
+                   "stop": "reject",
+                   "certificate": 48,
+                   "valid": 49
+                  }
+                 }
+                }
+               }
+              },
+              "1": {
+               "field": 3,
+               "next": {
+                "0": {
+                 "field": 0,
+                 "next": {
+                  "0": {
+                   "stop": "accept",
+                   "certificate": 50,
+                   "valid": 51
+                  },
+                  "1": {
+                   "stop": "reject",
+                   "certificate": 52,
+                   "valid": 53
+                  }
+                 }
+                },
+                "1": {
+                 "stop": "reject",
+                 "certificate": 54,
+                 "valid": 55
+                }
+               }
+              }
+             }
+            }
+           }
+          }
+         }
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "1": {
+   "field": 1,
+   "next": {
+    "0": {
+     "field": 2,
+     "next": {
+      "0": {
+       "field": 3,
+       "next": {
+        "0": {
+         "field": 0,
+         "next": {
+          "0": {
+           "field": 1,
+           "next": {
+            "0": {
+             "stop": "accept",
+             "certificate": 56,
+             "valid": 57
+            },
+            "1": {
+             "field": 2,
+             "next": {
+              "0": {
+               "field": 3,
+               "next": {
+                "0": {
+                 "stop": "accept",
+                 "certificate": 58,
+                 "valid": 59
+                },
+                "1": {
+                 "field": 0,
+                 "next": {
+                  "0": {
+                   "field": 1,
+                   "next": {
+                    "0": {
+                     "stop": "accept",
+                     "certificate": 60,
+                     "valid": 61
+                    },
+                    "1": {
+                     "stop": "reject",
+                     "certificate": 62,
+                     "valid": 63
+                    }
+                   }
+                  }
+                 }
+                }
+               }
+              },
+              "1": {
+               "field": 3,
+               "next": {
+                "0": {
+                 "field": 0,
+                 "next": {
+                  "0": {
+                   "field": 1,
+                   "next": {
+                    "0": {
+                     "stop": "accept",
+                     "certificate": 64,
+                     "valid": 65
+                    },
+                    "1": {
+                     "stop": "reject",
+                     "certificate": 66,
+                     "valid": 67
+                    }
+                   }
+                  }
+                 }
+                },
+                "1": {
+                 "stop": "reject",
+                 "certificate": 68,
+                 "valid": 69
+                }
+               }
+              }
+             }
+            }
+           }
+          }
+         }
+        }
+       }
+      }
+     }
+    },
+    "1": {
+     "stop": "reject",
+     "certificate": 70,
+     "valid": 71
+    }
+   }
+  }
+ }
+}

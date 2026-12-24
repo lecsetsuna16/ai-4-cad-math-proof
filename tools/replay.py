@@ -1,4 +1,4 @@
-"""Run the R24–38 mathematical checks in temporary directories using Python 3.11+."""
+"""Run the R24–44 mathematical checks in temporary directories using Python 3.11+."""
 import argparse
 import shutil
 from pathlib import Path
@@ -7,7 +7,7 @@ import sys
 import tempfile
 
 ROOT = Path(__file__).resolve().parents[1]
-ROUNDS = range(24, 39)
+ROUNDS = range(24, 45)
 PROOF_FILES = {31: ['Bridge31.lean',
       'Even31.lean',
       'Glued30.lean',
@@ -35,7 +35,55 @@ PROOF_FILES = {31: ['Bridge31.lean',
  38: ['Common38.lean', 'First37.lean', 'Ledger38.lean', 'Width38.lean']}
 
 
+SYNTHETIC = {
+    39: ("Lazy39 LazyCheck39", "Lazy39.json Ordered39.json Table38.py Price38.py Cuts38.py Leaves38.py Geometry37.py"),
+    40: ("Cover40 VerifyCover40 Receiver40 Boundary40", "Jobs40.json Costs40.csv Plans40.json Trace40.json Boundary40.json"),
+    41: ("Nets41 CheckNets41 Atlas41 Spline41 Ring41 AuditRing41 Stop41 Curved41 Strips41 StripCheck41 Cost41", "Surfaces41.json.gz Nets41.json Atlas41.csv Spline41.json Ring41.json Replay41.json Curved41.json.gz Strips41.json Costs41.csv"),
+    42: ("Check-R41-Bridge42 RingGap42 Select42 Dual42 Build42 Replay42 Audit42 Other42 Peak42 Cover42 AuditCover42 Move42 AuditMove42 Status42 Pair42", "Plan42.json RingGap42.json Dual42.json Nets42.json Replay42.json Other42.json Peak42.json Cover42.json Move42.json Costs42.csv Pairs42.json"),
+}
+
+
+def recent(number, quick):
+    """Use only mathematical inputs. Recreate all deterministic outputs in a fresh directory."""
+    import gzip
+    import json
+    origin = ROOT / "checks" / f"r{number}"
+    with tempfile.TemporaryDirectory(prefix=f"r{number}-math-") as tmp:
+        path = Path(tmp)
+        if number >= 43:
+            shutil.copytree(origin, path, dirs_exist_ok=True)
+            entry = "Run44.py" if number == 44 else "Redo43.py"
+            opts = ["--check"] if quick else (["--full"] if number == 44 else [])
+            subprocess.run([sys.executable, "-E", "-B", "-S", "-X", "utf8", entry, *opts],
+                           cwd=path, check=True)
+            if number == 44:
+                subprocess.run([sys.executable, "-E", "-B", "-S", "-X", "utf8",
+                                "Check-R44-Seven.py"], cwd=path, check=True)
+            return
+        sequence, files = SYNTHETIC[number]
+        for item in origin.glob("*.py"):
+            shutil.copy2(item, path)
+        if number == 40:
+            shutil.copy2(origin / "Jobs40.json", path)
+        for name in sequence.split():
+            subprocess.run([sys.executable, "-E", "-B", "-S", "-X", "utf8", name+".py"],
+                           cwd=path, check=True)
+        def content(p):
+            if p.suffix == ".gz":
+                return json.loads(gzip.decompress(p.read_bytes()))
+            if p.suffix == ".json":
+                return json.loads(p.read_bytes())
+            return p.read_text(encoding="utf8")
+        generated = [s for s in files.split() if not s.endswith(".py") and s != "Jobs40.json"]
+        for item in generated:
+            if content(path / item) != content(origin / item):
+                raise ValueError(f"R{number} mismatch in {item}")
+        print("PASS", number, len(generated), "regenerated results", flush=True)
+
+
 def replay(number, quick):
+    if number >= 39:
+        return recent(number, quick)
     if number >= 31:
         folder = ROOT / "checks" / f"r{number}"
         with tempfile.TemporaryDirectory(prefix=f"cad-r{number}-") as tmp:
@@ -71,14 +119,14 @@ def replay(number, quick):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("rounds", nargs="*", type=int, help="default 24 through 38")
+    parser.add_argument("rounds", nargs="*", type=int, help="default 24 through 44")
     parser.add_argument("--quick", action="store_true", help="use each round's short checks")
     args = parser.parse_args()
     if sys.version_info < (3, 11) or not __debug__:
         parser.error("Use Python 3.11 or newer with assertions enabled.")
     selected = args.rounds or list(ROUNDS)
     if any(r not in ROUNDS for r in selected):
-        parser.error("Choose rounds 24 through 38.")
+        parser.error("Choose rounds 24 through 44.")
     for number in selected:
         replay(number, args.quick)
     print("PASS", "short" if args.quick else "full", "replay for rounds", *selected)

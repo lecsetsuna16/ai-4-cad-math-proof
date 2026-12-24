@@ -1,0 +1,56 @@
+{
+ "units": {
+  "xyz": "mm",
+  "displacement": "um",
+  "weight": "1"
+ },
+ "base": "(4u, 2v, 0.08uv) on [0,1]^2",
+ "trim": "interior of listed open circular disks removed; boundary retained",
+ "scalar": {
+  "data": "Input43.json",
+  "encoding": "outer residual 4, centre moment=weight*c; latent variables ordered w first",
+  "coordinates": "local s,t in [0,1]^2, global u=(tile_column+s)/columns and v=(tile_row+t)/rows; holes in tile units",
+  "knots": "piecewise bicubic, clamped, interior multiplicity 3, shared grid",
+  "reports": "local s,t, step, code, additive error radius; nearest-even; boundary value 4",
+  "U": "per selected tile, (1/8,7/8)^2 except quarterU uses (1/8,1/2)^2",
+  "removeCircle": "also remove open disk at (1/2,1/2), squared radius 1/8",
+  "removeSquare": "also remove (1/6,5/6)^2",
+  "fields": "next exact scalar bit of w or of one residual centre height, floor on left-closed right-open initial cells; bit 1 at midpoint"
+ },
+ "vector": {
+  "data": "VectorInput43.json",
+  "knots": "bicubic clamped, 4 by 4, no interior source knots",
+  "weight": "rim w in [31/32,1), four interior weights 1",
+  "unknowns": "the four interior pole displacement coefficients alpha, in the same order as order[]",
+  "branches": [
+   "finite list for each coordinate",
+   "continuous product of closed hulls, independent"
+  ],
+  "continuousBounds": [
+   [
+    0,
+    "31/5"
+   ],
+   [
+    0,
+    "31/5"
+   ],
+   [
+    -2,
+    "22/5"
+   ],
+   [
+    -2,
+    "22/5"
+   ]
+  ],
+  "fields": "one next bit of (alpha_i+2)/16 by floor, same site reused; optional next w bits. Exact w free in lower bounds that hold at one w, not in upper algorithm.",
+  "batch": "answers to fixed addressed depths per round, fields in increasing order, concatenate the added bits",
+  "instrument": "separate optional meter. Norm at a registered retained position, error <=0.1 um then nearest even 0.2 um, one 6-bit reply."
+ },
+ "contracts": {
+  "hard": "pass iff M<=5",
+  "gap": "promise M<=9/2 or M>=11/2"
+ },
+ "abnormal": "Reject conflicted input as an invalid message, never accept by vacuity."
+}

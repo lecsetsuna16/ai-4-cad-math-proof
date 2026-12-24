@@ -1,0 +1,21 @@
+model,meter,b,minimum_b,N_lower,N_upper,address_bits,reply_bits,batch_roundtrips,explicit_bits,explicit_bytes,synced_bits,scope
+old_periodic,real,7,4,9,9,135,,1,,,,b8 is the first depth with nine quantized reads
+old_periodic,quant,7,4,10,10,150,60,1,214,27,64,b8 is the first depth with nine quantized reads
+old_periodic,quant,8,4,9,9,153,54,1,211,27,58,b8 is the first depth with nine quantized reads
+one,real,1,1,9,9,36,,1,,,,minimum adaptive and fixed
+one,quant,1,1,9,9,36,54,1,94,12,58,minimum adaptive and fixed
+smooth_join,real,2,2,16,16,96,,1,,,,minimum adaptive and fixed
+smooth_join,quant,3,3,16,16,128,96,1,228,29,100,minimum adaptive and fixed
+double_knot,real,3,3,25,25,200,,1,,,,minimum adaptive and fixed
+double_knot,quant,3,3,25,25,200,150,1,354,45,154,minimum adaptive and fixed
+smooth_join,quant,2,3,,,,,,,,,impossible at b2 (same 23 codes)
+six_caps,real,3,3,6,6,48,,1,,,,"dimension 5, 6 required"
+six_caps,quant,3,3,6,6,48,36,1,88,11,40,"dimension 5, 6 required"
+stationary_H16,real,3,3,36,79,632,,1,,,,b3 upper and grid packing
+stationary_H16,quant,3,3,79,79,632,474,1,1110,139,478,all surviving sites mandatory
+stationary_H16,quant,5,3,26,55,660,330,1,994,125,334,"55 sufficient, continuous packing 26"
+translation,quant,5,5,121,121,1452,726,1,2182,273,730,required and sufficient at this depth
+translation,quant,6,5,49,49,686,294,1,984,123,298,required and sufficient at this depth
+translation,quant,7,5,36,36,576,216,1,796,100,220,required and sufficient at this depth
+translation,quant,8,5,36,36,648,216,1,868,109,220,required and sufficient at this depth
+independent_shift,quant,all,,,,,,,,,,impossible including continuous locations

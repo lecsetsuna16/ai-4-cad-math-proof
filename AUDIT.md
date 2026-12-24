@@ -2,6 +2,25 @@
 
 This is a collection of AI-assisted working papers. The manuscripts are in Chinese. Equations, Lean modules, named statements, and test programs are linked below. Please record the commit SHA before starting. A passing build verifies statements as encoded. It cannot establish that a formal hypothesis follows from a geometric construction, that a model is suitable for an application, or that a result is novel.
 
+## R39–44 audit priorities
+
+Read the [round guide](papers/Guide-39-44.zh.md), [R44 manuscript](papers/Research-44.md), [related work](papers/Prior-art-44.zh.md) and [seven-site supplement](papers/Seven-44.zh.md). The new rounds use mathematical examples and synthetic data. The model fixes registration, open trim holes with retained rims, ordered binary prefixes, and an earlier quantized observation. The loss is excess over 5 µm among all sources satisfying the retained inequalities.
+
+1. Check R44 §4 by reconstructing the actual source constraints. Distinguish all 56 counterexample nets from the number of sites. The lower bound relaxes admissible addresses to the full plane and replaces open disks by closed disks. Check exhaustion of all six-site candidates under that relaxation.
+2. Recompute the signed distance test for every polytope vertex. Check the strict anchor and the direction of every open endpoint. Seven sites suffice at 10 nm. Two further feasible lists establish seven-site sufficiency at 9.231 and 9 nm. No optimal error among all seven-site lists is claimed.
+3. In §5, verify the activity region, the weight in the integral and the order of the limits. The asymptotic expression alone gives no finite lower bound of seven.
+4. In §§1–2, separate the 46-pair certificate restricted to a fixed library from the 12- and 11-pair optima over continuous sources. Pair counts do not change the 11/12-bit decision problem of R43.
+
+Run the following with Python 3.11+ in the repository root. A full replay uses temporary directories. The quick check for R43 and R44 consumes existing certificates.
+
+~~~sh
+python -B checks/r44/Check-R44-Seven.py
+python -B tools/replay.py 44 --quick
+python -B tools/replay.py 39 40 41 42 43 44
+~~~
+
+The six new Lean modules contain 51 checked statements. They cover parts of the logical and algebraic reductions. The covering limit, original-surface reconstruction and exhaustive searches retain separate mathematical and executable checks.
+
 ## R31–38 audit priorities
 
 Start with the [round guide](papers/Guide-31-38.zh.md). Read the [correction to R30, Proposition 3](papers/Erratum-30-31.md) before relying on the original boundary statement. The R36 sum test at the exact cutoff is proved in [R37](papers/Sum-37.md). The common-drift exception is analyzed in [R38](papers/Drift-38.md).
@@ -50,7 +69,7 @@ For each claim, write down the quantifiers before checking the proof. Identify t
 
 ## Rebuild and reproduce
 
-Use a fresh checkout. The [toolchain](lean-toolchain) is Lean 4.24.0 with Mathlib commit `f897ebcf72cd16f89ab4577d0c826cd14afaafc7`. For R1–19 the numerical checks use Node built-ins and an external Z3 CLI for R9 and R11. R20–38 certificate replay requires Python 3.11+ with assertions enabled. The reference runs used Node 24.24.0 and Z3 4.13.4 on Windows. To select Z3, set the `Z3` environment variable to an executable path or put `z3` on PATH. Use a short checkout path on Windows.
+Use a fresh checkout. The [toolchain](lean-toolchain) is Lean 4.24.0 with Mathlib commit `f897ebcf72cd16f89ab4577d0c826cd14afaafc7`. For R1–19 the numerical checks use Node built-ins and an external Z3 CLI for R9 and R11. R20–44 certificate replay requires Python 3.11+ with assertions enabled. The reference runs used Node 24.24.0 and Z3 4.13.4 on Windows. To select Z3, set the `Z3` environment variable to an executable path or put `z3` on PATH. Use a short checkout path on Windows.
 
 ```sh
 lean --version
@@ -63,7 +82,7 @@ python -B tools/check-recent.py
 python -B tools/replay.py
 ```
 
-- [Lean runner](tools/check-lean.mjs) builds the project modules in dependency order, with warnings as errors. Each invocation uses a fresh directory under `.lake/`. It checks the explicit `#print axioms` reports, allowing only `propext`, `Classical.choice` and `Quot.sound`, and compares the named dependencies and source hashes with [axioms.jsonl](evidence/axioms.jsonl). Expected total: 93 modules, 738 named declarations. Do not pass `--record` during review. That maintainer switch replaces the baseline.
+- [Lean runner](tools/check-lean.mjs) builds the project modules in dependency order, with warnings as errors. Each invocation uses a fresh directory under `.lake/`. It checks the explicit `#print axioms` reports, allowing only `propext`, `Classical.choice` and `Quot.sound`, and compares the named dependencies and source hashes with [axioms.jsonl](evidence/axioms.jsonl). Expected total: 99 modules, 789 named declarations. Do not pass `--record` during review. That maintainer switch replaces the baseline.
 - For an independent compilation path, use `lake build CadAudit`. After the build, an individual module can also be checked with `lake env lean -DwarningAsError=true proofs/CriticalTable.lean`. The standard build and the audit runner have separate project output directories.
 - The [declaration index](DECLARATIONS.md) locates every audited name. Inspect statement types, definitions, imports and assumptions in source. Historical [per-round logs](evidence/legacy/) overlap. Their different counts reflect different dependency closures.
 - [Example runner](tools/check-examples.mjs) checks thirteen JSONL suites, regenerates the R12 plan, the R14 proof data and scale example, and verifies both rational endpoints of the R13 edit threshold. It ignores runtime version strings and checks the R10 floating-point peak against the reported tolerance. Each file below can also be run with `node checks/<file>.mjs`. R9 checks satisfiability of finite encodings. The published costs are computed from the formulas, not independently optimized over arbitrary programs.
@@ -123,8 +142,8 @@ Record the commit, module or manuscript section, precise hypothesis, verdict and
 
 Round 1 was reconstructed from the original derivation. Rounds 2–38 retain their historical setting. Links, runner instructions and review notices have been adapted for this repository. The per-round PowerShell scripts used local toolchain layouts and were replaced by the portable runners above. The R9 program locates Z3 through an argument, environment variable or PATH. R11 accepts Z3_PATH, Z3 or PATH in that order. The original Lean sources are preserved. Bridge22 adds five statements and Width23 adds six. The R22 review fixes endpoint quantization and checks all 90 stored prices. The new R23 supplement documents the larger margin for control queries. R22 Test22 copies the Python dependencies without the two unused Lean files. Project-wide Lean verification runs separately. Citations link to the relevant external work rather than redistributing third-party papers.
 
-## Replaying R24–38
+## Replaying R24–44
 
-Run `python -B tools/replay.py 30 --quick` for a short check or `python -B tools/replay.py 27 28` for specific full suites. Without round numbers, the runner selects R24 through R38. This calls the archived Python entry points in temporary working directories with assertions enabled. It includes the full R29 search by default. For R24, it verifies archived paths and certificates without recomputing the optional floating-point location adviser. R25's optional candidate extraction also uses external numerical packages. The standard checks require no network. Run `node checks/r30/CheckView30.cjs` for the offline illustration's state tests.
+Run `python -B tools/replay.py 30 --quick` for a short check or `python -B tools/replay.py 27 28` for specific full suites. Without round numbers, the runner selects R24 through R44. This calls the archived Python entry points in temporary working directories with assertions enabled. It includes the full R29 search by default. For R24, it verifies archived paths and certificates without recomputing the optional floating-point location adviser. R25's optional candidate extraction also uses external numerical packages. The standard checks require no network. Run `node checks/r30/CheckView30.cjs` for the offline illustration's state tests.
 
 The per-round directories in [checks](checks/) retain isolated variants of the geometry libraries. R24–25 share a directory and use the corrected upstream R22 verifier. The small ZIP snapshots in R28–30 are inputs to integrity checks. Preserve their bytes and the original line endings of the listed frozen files. Publication edits adjust relative links, separate the Lean sources and remove local toolchain instructions and unrelated project comparisons. [Proof ledger](evidence/axioms.jsonl) and [declaration index](DECLARATIONS.md) cover every Lean module. R30 adds a public, standalone regression check of the boundary dependence after the archived run.

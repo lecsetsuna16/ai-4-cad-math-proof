@@ -1,0 +1,17 @@
+{
+ "half_open": "strict > 5",
+ "closed": "equality attainable at w=1",
+ "top_hard": [
+  3,
+  4
+ ],
+ "top_gap": [
+  2,
+  2
+ ],
+ "zero_lower_pair": [
+  4,
+  8
+ ],
+ "scalar_threshold": "20/3"
+}
