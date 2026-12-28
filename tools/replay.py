@@ -1,4 +1,4 @@
-"""Run the R24–44 mathematical checks in temporary directories using Python 3.11+."""
+"""Run the R24–50 mathematical checks in temporary directories using Python 3.11+."""
 import argparse
 import shutil
 from pathlib import Path
@@ -7,7 +7,7 @@ import sys
 import tempfile
 
 ROOT = Path(__file__).resolve().parents[1]
-ROUNDS = range(24, 45)
+ROUNDS = range(24, 51)
 PROOF_FILES = {31: ['Bridge31.lean',
       'Even31.lean',
       'Glued30.lean',
@@ -50,6 +50,17 @@ def recent(number, quick):
     origin = ROOT / "checks" / f"r{number}"
     with tempfile.TemporaryDirectory(prefix=f"r{number}-math-") as tmp:
         path = Path(tmp)
+        if number >= 45:
+            job = f"Run{number}.py" if number <= 47 else f"Replay{number}.py"
+            local = path / "checks" / f"r{number}"
+            shutil.copytree(origin, local)
+            if number == 47:
+                (path / "proofs").mkdir()
+                shutil.copyfile(ROOT / "proofs" / "Exchange47.lean", path / "proofs" / "Exchange47.lean")
+            opts = ["--check" if quick else "--full"] if number <= 47 else []
+            subprocess.run([sys.executable, "-E", "-B", "-S", "-X", "utf8", job, *opts],
+                           cwd=local, check=True)
+            return
         if number >= 43:
             shutil.copytree(origin, path, dirs_exist_ok=True)
             entry = "Run44.py" if number == 44 else "Redo43.py"
@@ -119,14 +130,14 @@ def replay(number, quick):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("rounds", nargs="*", type=int, help="default 24 through 44")
+    parser.add_argument("rounds", nargs="*", type=int, help="default 24 through 50")
     parser.add_argument("--quick", action="store_true", help="use each round's short checks")
     args = parser.parse_args()
     if sys.version_info < (3, 11) or not __debug__:
         parser.error("Use Python 3.11 or newer with assertions enabled.")
     selected = args.rounds or list(ROUNDS)
     if any(r not in ROUNDS for r in selected):
-        parser.error("Choose rounds 24 through 44.")
+        parser.error("Choose rounds 24 through 50.")
     for number in selected:
         replay(number, args.quick)
     print("PASS", "short" if args.quick else "full", "replay for rounds", *selected)

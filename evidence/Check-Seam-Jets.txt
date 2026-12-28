@@ -1,0 +1,4 @@
+k=1, G0 only. slope 243/6400 normal angle (deg) 2.17440463704006
+k=2, G1 only. transverse normal curvature jump (1/mm) 243/8
+k=3, G2 control, all derivatives through second order vanish along seam.
+PASS: all three pass the same three sample-point tests.

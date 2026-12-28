@@ -2,6 +2,27 @@
 
 This is a collection of AI-assisted working papers. The manuscripts are in Chinese. Equations, Lean modules, named statements, and test programs are linked below. Please record the commit SHA before starting. A passing build verifies statements as encoded. It cannot establish that a formal hypothesis follows from a geometric construction, that a model is suitable for an application, or that a result is novel.
 
+## R45–50 audit priorities
+
+Start with the [round guide](papers/Guide-45-50.zh.md), [R50 paper](papers/Research-50.md), [limitations](papers/Open-50.md), [prior work](papers/Prior-art-50.zh.md) and [new seam diagnostic](papers/Seam-50.zh.md). The six additions have 64 named Lean statements, with separate hand proofs and reproducible finite experiments. No CAD kernel, network or model download is needed for the Python replays.
+
+~~~sh
+python -B tools/replay.py 50
+python -B checks/r50/Check-Seam-Jets.py
+python -B tools/replay.py 45 46 47 48 49 50
+node tools/index.mjs
+~~~
+
+Use Python 3.11+ with assertions on. R45–47 support --quick. R48–50 always run the full replay. R45 omits a separate data-dependent axis-length comparison. Public examples are synthetic. The test-only oracle under r49/calibration contains generated control nets. Never provide it as input to a selector.
+
+1. R45–46. Reconstruct the homogeneous nets and joint priors. Try to break the seven-site certificate within the open weight range. Check the limiting edge, composition of the two supporting directions, the remainder of the domain and the difference between a fixed table and reselecting all sites.
+2. R47–48. Check whether every state satisfies the exchange premise. Try a different precision model, charged transformations, nonrectangular feasible sets, dependent factor supports and degenerating changes of basis. Do not transfer an asymptotic coefficient to a finite-bit optimum.
+3. R49. Recompute the nine incompatible sources and eight cell certificates. Four bits measure the incremental worst-case cost given the public family and prior prefixes. The bearing surface, registration and exact rings are separately specified.
+4. R50. Separate same-parameter displacement, spatial set distance, trim membership and engineering acceptance. Verify the necessary lower bound on each forced split using the specified tree. Check the exact rational triangle maps in both directions, the critical hole at radius 3/22, and whether common-edge updates preserve both adjacent surfaces under the stated registration. The 497-segment design is a feasible upper bound, not a proof of minimality.
+5. Recompute the three narrow-strip counterexamples with exact arithmetic. The supplement tests a sampling shortcut. No general G1 or G2 network algorithm is claimed here.
+
+Classify findings by assumption, failing input, first incorrect step, effect on the stated theorem, and a minimal independent reproducer. Report unavailable checks separately from failures. An unchanged local result or a passing test does not establish novelty or industrial performance.
+
 ## R39–44 audit priorities
 
 Read the [round guide](papers/Guide-39-44.zh.md), [R44 manuscript](papers/Research-44.md), [related work](papers/Prior-art-44.zh.md) and [seven-site supplement](papers/Seven-44.zh.md). The new rounds use mathematical examples and synthetic data. The model fixes registration, open trim holes with retained rims, ordered binary prefixes, and an earlier quantized observation. The loss is excess over 5 µm among all sources satisfying the retained inequalities.
@@ -82,7 +103,7 @@ python -B tools/check-recent.py
 python -B tools/replay.py
 ```
 
-- [Lean runner](tools/check-lean.mjs) builds the project modules in dependency order, with warnings as errors. Each invocation uses a fresh directory under `.lake/`. It checks the explicit `#print axioms` reports, allowing only `propext`, `Classical.choice` and `Quot.sound`, and compares the named dependencies and source hashes with [axioms.jsonl](evidence/axioms.jsonl). Expected total: 99 modules, 789 named declarations. Do not pass `--record` during review. That maintainer switch replaces the baseline.
+- [Lean runner](tools/check-lean.mjs) builds the project modules in dependency order, with warnings as errors. Each invocation uses a fresh directory under `.lake/`. It checks the explicit `#print axioms` reports, allowing only `propext`, `Classical.choice` and `Quot.sound`, and compares the named dependencies and source hashes with [axioms.jsonl](evidence/axioms.jsonl). Expected total: 105 modules, 853 named declarations. Do not pass `--record` during review. That maintainer switch replaces the baseline.
 - For an independent compilation path, use `lake build CadAudit`. After the build, an individual module can also be checked with `lake env lean -DwarningAsError=true proofs/CriticalTable.lean`. The standard build and the audit runner have separate project output directories.
 - The [declaration index](DECLARATIONS.md) locates every audited name. Inspect statement types, definitions, imports and assumptions in source. Historical [per-round logs](evidence/legacy/) overlap. Their different counts reflect different dependency closures.
 - [Example runner](tools/check-examples.mjs) checks thirteen JSONL suites, regenerates the R12 plan, the R14 proof data and scale example, and verifies both rational endpoints of the R13 edit threshold. It ignores runtime version strings and checks the R10 floating-point peak against the reported tolerance. Each file below can also be run with `node checks/<file>.mjs`. R9 checks satisfiability of finite encodings. The published costs are computed from the formulas, not independently optimized over arbitrary programs.
@@ -142,8 +163,8 @@ Record the commit, module or manuscript section, precise hypothesis, verdict and
 
 Round 1 was reconstructed from the original derivation. Rounds 2–38 retain their historical setting. Links, runner instructions and review notices have been adapted for this repository. The per-round PowerShell scripts used local toolchain layouts and were replaced by the portable runners above. The R9 program locates Z3 through an argument, environment variable or PATH. R11 accepts Z3_PATH, Z3 or PATH in that order. The original Lean sources are preserved. Bridge22 adds five statements and Width23 adds six. The R22 review fixes endpoint quantization and checks all 90 stored prices. The new R23 supplement documents the larger margin for control queries. R22 Test22 copies the Python dependencies without the two unused Lean files. Project-wide Lean verification runs separately. Citations link to the relevant external work rather than redistributing third-party papers.
 
-## Replaying R24–44
+## Replaying R24–50
 
-Run `python -B tools/replay.py 30 --quick` for a short check or `python -B tools/replay.py 27 28` for specific full suites. Without round numbers, the runner selects R24 through R44. This calls the archived Python entry points in temporary working directories with assertions enabled. It includes the full R29 search by default. For R24, it verifies archived paths and certificates without recomputing the optional floating-point location adviser. R25's optional candidate extraction also uses external numerical packages. The standard checks require no network. Run `node checks/r30/CheckView30.cjs` for the offline illustration's state tests.
+Run `python -B tools/replay.py 30 --quick` for a short check or `python -B tools/replay.py 27 28` for specific full suites. Without round numbers, the runner selects R24 through R50. This calls the archived Python entry points in temporary working directories with assertions enabled. It includes the full R29 search by default. For R24, it verifies archived paths and certificates without recomputing the optional floating-point location adviser. R25's optional candidate extraction also uses external numerical packages. The standard checks require no network. Run `node checks/r30/CheckView30.cjs` for the offline illustration's state tests.
 
 The per-round directories in [checks](checks/) retain isolated variants of the geometry libraries. R24–25 share a directory and use the corrected upstream R22 verifier. The small ZIP snapshots in R28–30 are inputs to integrity checks. Preserve their bytes and the original line endings of the listed frozen files. Publication edits adjust relative links, separate the Lean sources and remove local toolchain instructions and unrelated project comparisons. [Proof ledger](evidence/axioms.jsonl) and [declaration index](DECLARATIONS.md) cover every Lean module. R30 adds a public, standalone regression check of the boundary dependence after the archived run.

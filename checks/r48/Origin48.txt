@@ -1,0 +1,4 @@
+Exact plate checks (gamma, promised test points) [('3/32', 13375), ('3/64', 14275), ('3/128', 15175), ('3/256', 15175), ('3/512', 15175), ('3/1024', 15175)]
+Reject endpoints, passing midpoint: 1/3 1/3 -2/3
+Independent sets 9 support counts Counter({(2, 3, 3): 2, (3, 2, 3): 2, (3, 3, 2): 2, (2, 2, 4): 1, (2, 4, 2): 1, (4, 2, 2): 1})
+PASS: three isolated zero witnesses, directional tests, basis enumeration.

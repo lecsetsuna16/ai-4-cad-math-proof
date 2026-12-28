@@ -1,0 +1,150 @@
+Python 3.12.16 --full
+Tables45 1.071 s original nominal 0 22 9947646562 9947646562 (Fraction(471, 10304), Fraction(6563, 20608), Fraction(1907, 20608))
+original uniform 1/4096 22 10202158854 10641200981
+original local 1/4096 22 10121935242 10560980489
+original uniform 1/256 22 14368514063 18277804707
+original local 1/256 22 13359970908 17269262163
+original uniform 1/32 22 46596634796 78038949389
+original local 1/32 22 38836011964 70278620916
+A nominal 0 22 9230995303 9230995303 (Fraction(47, 160), Fraction(67, 160), Fraction(1, 4))
+A uniform 1/4096 22 9500040522 9939109963
+A local 1/4096 22 9449431793 9888503204
+A uniform 1/256 22 13548530539 17457821680
+A local 1/256 22 12735292555 16644584189
+A uniform 1/32 22 44508477630 75950871338
+A local 1/32 22 37809469343 69252117299
+B nominal 0 22 8965323260 8965323260 (Fraction(67401, 1289216), Fraction(400815, 1289216), Fraction(14429, 161152))
+B uniform 1/4096 22 9235214857 9674294603
+B local 1/4096 22 9168889660 9607971987
+B uniform 1/256 22 13172198435 17081489804
+B local 1/256 22 12356608436 16265900300
+B uniform 1/32 22 44143920217 75586327744
+B local 1/32 22 37426126639 68868789164
+Select45 104.220 s joint 1/512 1/512 1/100 8 unknown 324 43 [1224, 3839, 8192, 2, 2]
+joint 1/512 1/512 1/100 8 unknown 517 76 [3807, 1271, 8192, 2, 2]
+joint 1/512 1/512 1/100 8 OK 615 97 None
+FINISH 1/512 1/100 8 [24, 39, 54, 58, 86, 89, 119, 121] cuts 45 total 298 LP 2044 failed None time 3.44
+joint 1/256 1/256 1/100 8 unknown 265 31 [167, 2751, 8192, 2, 2]
+joint 1/256 1/256 1/100 8 unknown 300 38 [621, 3967, 8192, 2, 2]
+joint 1/256 1/256 1/100 9 unknown 463 65 [3950, 639, 8192, 2, 2]
+joint 1/256 1/256 1/100 9 OK 673 103 None
+FINISH 1/256 1/100 9 [22, 24, 55, 58, 71, 85, 89, 119, 121] cuts 61 total 342 LP 2646 failed None time 5.15
+joint 1/128 1/128 1/100 8 unknown 247 30 [23, 2559, 8192, 2, 2]
+joint 1/128 1/128 1/100 9 unknown 547 75 [2559, 23, 8192, 2, 2]
+joint 1/128 1/128 1/100 9 unknown 371 47 [27, 2751, 8192, 2, 2]
+joint 1/128 1/128 1/100 9 unknown 496 69 [2303, 3398, 8192, 2, 2]
+joint 1/128 1/128 1/100 9 unknown 511 69 [2719, 59, 8192, 2, 2]
+joint 1/128 1/128 1/100 10 unknown 539 80 [3503, 2260, 8192, 2, 2]
+joint 1/128 1/128 1/100 10 OK 548 88 None
+FINISH 1/128 1/100 10 [22, 24, 54, 58, 72, 85, 104, 107, 119, 121] cuts 74 total 398 LP 4092 failed None time 8.88
+joint 1/32 1/32 1/100 11 unknown 332 42 [1150, 1087, 8192, 2, 2]
+joint 1/32 1/32 1/100 11 unknown 275 34 [1147, 1151, 8192, 2, 2]
+joint 1/32 1/32 1/100 11 unknown 392 49 [0, 3812, 8192, 0, 2]
+joint 1/32 1/32 1/100 11 unknown 573 85 [2419, 1695, 8192, 2, 2]
+joint 1/32 1/32 1/100 11 unknown 541 76 [1741, 3967, 8192, 2, 2]
+joint 1/32 1/32 1/100 11 unknown 755 110 [3967, 1741, 8192, 2, 2]
+joint 1/32 1/32 1/100 12 unknown 550 76 [1293, 4095, 8192, 2, 2]
+joint 1/32 1/32 1/100 12 unknown 597 85 [3124, 0, 8192, 2, 0]
+joint 1/32 1/32 1/100 12 unknown 395 53 [1343, 2801, 8192, 2, 2]
+joint 1/32 1/32 1/100 12 unknown 743 106 [3195, 1527, 8192, 2, 2]
+joint 1/32 1/32 1/100 12 OK 936 145 None
+FINISH 1/32 1/100 12 [7, 22, 24, 52, 55, 58, 71, 90, 102, 105, 135, 138] cuts 95 total 502 LP 4828 failed None time 22.02
+joint 1/20 1/20 1/100 13 unknown 290 37 [1663, 1710, 8192, 2, 2]
+joint 1/20 1/20 1/100 13 unknown 445 71 [685, 2779, 8192, 2, 2]
+joint 1/20 1/20 1/100 13 unknown 473 74 [683, 2175, 8192, 2, 2]
+joint 1/20 1/20 1/100 13 unknown 195 22 [414, 1591, 8192, 2, 2]
+joint 1/20 1/20 1/100 13 unknown 251 30 [703, 1751, 8192, 2, 2]
+joint 1/20 1/20 1/100 13 unknown 283 36 [1647, 1719, 8192, 2, 2]
+joint 1/20 1/20 1/100 14 unknown 315 38 [1663, 714, 8192, 2, 2]
+joint 1/20 1/20 1/100 14 unknown 293 36 [1567, 443, 8192, 2, 2]
+joint 1/20 1/20 1/100 14 unknown 357 47 [1136, 1663, 8192, 2, 2]
+joint 1/20 1/20 1/100 14 unknown 290 37 [1151, 1685, 8192, 2, 2]
+joint 1/20 1/20 1/100 14 OK 999 160 None
+FINISH 1/20 1/100 14 [6, 8, 21, 40, 53, 55, 59, 71, 85, 90, 106, 118, 121, 136] cuts 120 total 675 LP 6642 failed None time 45.59
+joint 1/32 1/32 1/100 15 unknown 279 34 [1147, 1151, 8192, 2, 2]
+joint 1/32 1/32 1/100 16 OK 618 100 None
+FINISH 1/32 1/100 16 [2, 3, 5, 6, 7, 8, 11, 13, 15, 16, 17, 18, 20, 22, 23, 24] cuts 19 total 144 LP 1202 failed None time 3.64
+joint 3/50 3/50 1/100 18 OK 1104 211 None
+FINISH 3/50 1/100 18 [1, 2, 3, 5, 6, 7, 8, 10, 11, 13, 15, 16, 17, 18, 20, 22, 23, 24] cuts 18 total 161 LP 960 failed None time 3.78
+FINISH 1/10 1/100 10 [1, 7, 8, 10, 12, 15, 17, 20, 23, 24] cuts 1 total 169 LP 600 failed all witnesses not hit time 0.62
+joint 1/32 1/4096 1/100 7 OK 734 115 None
+joint 1/256 1/256 1/100 7 OK 856 133 None
+joint 1/32 1/4096 1/100 7 OK 645 103 None
+joint 1/256 1/256 1/100 7 OK 818 127 None
+joint 1/32 1/4096 47/5000 7 OK 1106 169 None
+joint 1/32 1/4096 913/100000 7 OK 1271 199 None
+joint 1/256 1/256 493/50000 7 OK 966 151 None
+joint 1/256 1/256 61/6250 7 OK 925 145 None
+joint 1/256 1/256 1/100 8 unknown 133 14 [0, 234, 512, 0, 2]
+joint 1/256 1/256 1/100 8 unknown 99 9 [0, 148, 512, 2, 2]
+joint 1/256 1/256 1/100 8 unknown 125 12 [0, 159, 512, 2, 2]
+joint 1/256 1/256 1/100 8 OK 821 127 None
+Cases45 0.784 s Grid512 45 45
+Grid256 61 61
+Grid128 74 74
+Grid32 95 95
+Grid20 120 120
+delete/restore [6, (Fraction(0, 1), Fraction(3, 8)), 0]
+Ring32 19 19
+Ring50 18 18
+height-only witness 5.010195120086681 (Fraction(95, 464), Fraction(6, 29)) [1, 1, 1]
+Ring10 1 1
+shared-example 1/4 7/32 [1, 1, 1] 4.960982079499627
+shared-example 1/4 7/50 [1, 1, 1] 5.029460169981866
+shared-example 53/200 47/250 [1, 1, 1] 5.003800620616505
+shared-example 1/4 5/32 [1, 1, 1] 4.921651744722502
+Attack45 0.237 s
+Check-UV45 0.066 s u knot 1/4 v knot 3/4 u peak 1/5 height (um) 6 pass <= 5 False
+u knot 3/4 v knot 1/4 u peak 3/7 height (um) 4 pass <= 5 True
+PASS exact geometry. Swapping leaves unordered knot inputs unchanged.
+Check-R44-Seven 0.181 s published 64 22 vertices, loss in nm: (9947646561, 9947646562] / 10^9
+six-bit 64 22 vertices, loss in nm: (9230995302, 9230995303] / 10^9
+eight-bit 256 22 vertices, loss in nm: (8965323259, 8965323260] / 10^9
+Check-R45-XYZ 0.288 s six-bit relaxed vertices 22 nominal excess <= 4750020261/500000000000 um, squared margin 610114463774449764391/1000000000000000000000000
+certified upper bound (nm) 9939109963/1000000000
+eight-bit relaxed vertices 22 nominal excess <= 9235214857/1000000000000 um, squared margin 815865499911469136919/250000000000000000000000
+certified upper bound (nm) 9674294603/1000000000
+Axis45 0.206 s UV 6/4, transpose, inner-only 6/4, normalized scale, two 6-bit collisions and masks checked
+CheckFree44 0.245 s mask count 724 maximal 87 groups [11, 10, 15, 19, 13, 19]
+PASS continuous t=0.01, exact minimum 7. upper vertices 22 lower sources 56
+CheckGrid44 0.478 s PASS at depth 5: min 8, candidates 279 sources 98 maximal columns 99 states 284
+CheckTables45 1.501 s table original vertex (Fraction(471, 10304), Fraction(6563, 20608), Fraction(1907, 20608)) q (Fraction(937314658469769, 20608000000000000), Fraction(13060713595620157, 41216000000000000)) mix 1/2^ 39 nominal 9947646562
+table A vertex (Fraction(47, 160), Fraction(67, 160), Fraction(1, 4)) q (Fraction(46783071610403, 160000000000000), Fraction(66690761657383, 160000000000000)) mix 1/2^ 38 nominal 9230995303
+table B vertex (Fraction(67401, 1289216), Fraction(400815, 1289216), Fraction(14429, 161152)) q (Fraction(134197728247020141, 2578432000000000000), Fraction(159607312791588783, 515686400000000000)) mix 1/2^ 38 nominal 8965323260
+all 21 tables, vertex checks 462
+Verify45 1.934 s Grid512 exact 8 basis checks,max subdivision,distinct multipliers (10260, 32, 467) cuts 45 lower (34, 1)
+Grid256 exact 9 basis checks,max subdivision,distinct multipliers (11124, 64, 523) cuts 61 lower (43, 499)
+Grid128 exact 10 basis checks,max subdivision,distinct multipliers (9396, 32, 422) cuts 74 lower (45, 339)
+Grid32 exact 12 basis checks,max subdivision,distinct multipliers (15552, 64, 748) cuts 95 lower (54, 1208)
+Grid20 exact 14 basis checks,max subdivision,distinct multipliers (17172, 64, 804) cuts 120 lower (61, 5409)
+Ring32 exact 16 basis checks,max subdivision,distinct multipliers (10692, 32, 494) cuts 19 lower (18, 1)
+Ring50 exact 18 basis checks,max subdivision,distinct multipliers (18036, 2048, 894) cuts 18 lower (18, 1)
+Ring10 even full menu fails
+5-bit bridge (13500, 64, 627)
+seven A 1/32 1/4096 1/100 (12312, 32, 556)
+seven A 1/256 1/256 1/100 (14256, 64, 660)
+seven B 1/32 1/4096 1/100 (11016, 32, 486)
+seven B 1/256 1/256 1/100 (13608, 32, 628)
+seven A 1/32 1/4096 47/5000 (17928, 128, 850)
+seven B 1/32 1/4096 913/100000 (20628, 64, 990)
+seven A 1/256 1/256 493/50000 (15984, 64, 716)
+seven B 1/256 1/256 61/6250 (15336, 64, 716)
+CheckNets45 3.048 s actual XYZ sources 433 full code replays, cone comparisons 112811 height relaxation counterexample, deletion, 3 absolute cuts, p7 pass margin -58405123759/33554432000000
+Step45 0.187 s old code 35, absolute triple [1, 1, 1] corner4 12 value at .3,.3 4.960982079499627
+old code 35, absolute triple [1, 1, 1] corner4 13 value at .3,.3 5.029460169981866
+old code 35, absolute triple [1, 1, 1] corner4 12 value at .3,.3 5.003800620616505
+two keys equal, source fields unequal; split-weight fictitious combination checked
+Account45 1.165 s forced 11 survivor subsets 65536 minimum at least 16 still possible at min 6
+forced 13 survivor subsets 16384 minimum at least 18 still possible at min 48
+old 56,98 and 3-bit lower bounds still satisfy the absolute XYZ prefix
+CheckExtra45 1.731 s A 1/32 (Fraction(0, 1), Fraction(1, 4)) (-505983743, -505983742) (10009450929, 10009450930)
+A 1/128 (Fraction(0, 1), Fraction(1, 2)) (-590354559, -590354558) (10008967570, 10008967571)
+B 1/32 (Fraction(0, 1), Fraction(1, 4)) (-757683712, -757683711) (10014199252, 10014199253)
+B 1/128 (Fraction(0, 1), Fraction(1, 2)) (-450631632, -450631631) (10006868862, 10006868863)
+all 1059 five-bit positions (99, 284)
+Grid20 resolution 1e-9 nm (-6752037409, -6752037408) (10054640555, 10054640556)
+Ring10 resolution 1e-9 nm (-987748401, -987748400) (10017016476, 10017016477)
+Ring50 resolution 1e-9 nm (385257151, 385257152) (10195120086, 10195120087)
+PASS extra witnesses 4 and direct five-bit grid
+PASS 16 steps, 16 regenerated data sets match, 117.747 s
+PASS full replay for rounds 45

@@ -1,0 +1,181 @@
+{
+ "holes": [
+  [
+   "1/4",
+   "1/4",
+   "1/16"
+  ],
+  [
+   "3/4",
+   "1/2",
+   "1/12"
+  ]
+ ],
+ "tables": {
+  "original": [
+   64,
+   [
+    [
+     19,
+     19
+    ],
+    [
+     4,
+     27
+    ],
+    [
+     27,
+     4
+    ],
+    [
+     8,
+     16
+    ],
+    [
+     16,
+     8
+    ],
+    [
+     13,
+     25
+    ],
+    [
+     25,
+     13
+    ]
+   ]
+  ],
+  "A": [
+   64,
+   [
+    [
+     20,
+     20
+    ],
+    [
+     3,
+     26
+    ],
+    [
+     26,
+     3
+    ],
+    [
+     9,
+     17
+    ],
+    [
+     17,
+     9
+    ],
+    [
+     12,
+     28
+    ],
+    [
+     28,
+     12
+    ]
+   ]
+  ],
+  "B": [
+   256,
+   [
+    [
+     80,
+     80
+    ],
+    [
+     13,
+     105
+    ],
+    [
+     105,
+     13
+    ],
+    [
+     36,
+     68
+    ],
+    [
+     68,
+     36
+    ],
+    [
+     49,
+     111
+    ],
+    [
+     111,
+     49
+    ]
+   ]
+  ]
+ },
+ "model": "fixed biquadratic 4 by 2 mm, base [4u,2v,0.08uv] mm; W=1+au+bv",
+ "fields": [
+  "a:0..1/2",
+  "b:0..1/2",
+  "c:0..1/4 (excludes left, includes right)"
+ ],
+ "old": [
+  "q=1,1",
+  "step 1/8",
+  "error 5/16",
+  "nearest ties to even, code 35 (odd)"
+ ],
+ "threshold": "5",
+ "goal": "1/100",
+ "moving": "seven poles except (0,0),(2,2)",
+ "candidateGrid": 16,
+ "absoluteExtra": {
+  "point": [
+   2,
+   0
+  ],
+  "units": "um",
+  "XYZ": [
+   [
+    "4000-3/32",
+    "1/16",
+    "01"
+   ],
+   [
+    "-3/32",
+    "1/16",
+    "01"
+   ],
+   [
+    "79/32",
+    "5/4",
+    "01"
+   ]
+  ],
+  "note": "Each triple gives origin, resulting cell width, paid word. Lower endpoints closed."
+ },
+ "selection": {
+  "full": "all legal i,j=0..16 at 1/16",
+  "ring": "nonzero legal 0..8 over 16, both even or on first rim",
+  "amplitudeFull": [
+   "1/512",
+   "1/256",
+   "1/128",
+   "1/32",
+   "1/20"
+  ],
+  "amplitudeRing": [
+   "1/32",
+   "3/50",
+   "1/10"
+  ]
+ },
+ "extraHistory": {
+  "radius": "3/50",
+  "depths": [
+   6,
+   7
+  ],
+  "weights": "a,b in [1/4,1/4+2^-p)",
+  "z": "110 of (5-c)-4"
+ }
+}

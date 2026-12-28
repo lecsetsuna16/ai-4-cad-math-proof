@@ -1,0 +1,98 @@
+3.12.16 --full
+Front47 0.141 s 0 0 0 0 193/189 1.0211640211640212 0 0 0 1 1 1
+1 1 0 0 71/315 0.2253968253968254 1 0 0 1 1 1
+2 2 0 0 71/315 0.2253968253968254 2 0 0 1 1 1
+7 6 0 1 191/4851 0.0393733250876108 38 0 1 2 2 2
+14 8 2 4 2033/206845 0.009828615630061157 153 1 12 64 22 19
+19 10 4 5 763/247551 0.003082193164236864 621 3 29 512 133 126
+25 12 6 7 61099/78865135 0.0007747276410545674 2485 0 108 8192 198 188
+30 14 7 9 19447/78948555 0.0002463249644024517 10008 7 497 65536 777 760
+33 15 8 10 19449/157728155 0.0001233070912418902 20026 1 984 262144 718 700
+totals 873818 6214 6006
+Make47 0.108 s cross [[0, Fraction(2, 1), [Fraction(2, 1)]], [1, Fraction(3, 2), [Fraction(3, 2), Fraction(3, 2)]], [2, Fraction(1, 1), [Fraction(3, 2), Fraction(1, 1), Fraction(3, 2)]], [3, Fraction(7, 8), [Fraction(3, 2), Fraction(1, 1), Fraction(1, 1), Fraction(3, 2)]], [4, Fraction(7, 16), [Fraction(23, 16), Fraction(1, 1), Fraction(7, 16), Fraction(1, 1), Fraction(23, 16)]]]
+axis pairs 15 cross pairs 4
+Bands47 0.094 s ray cases 16 individual alternatives 60
+BlockProof47 0.283 s whole rational panels: 104 replays 312
+Faces47 0.164 s switch3 certified 2 [3, 3] [2, 2] pilot (1, 0, 0)
+both4 certified 4 [4, 4] [4, 4] pilot (0, 0, 0, 0)
+shared3 certified 3 [3, 3] [3, 3] pilot (0, 0, 0)
+aligned3 certified 3 [2, 2] [2, 2] pilot (0, 0, 0)
+contact3 certified 3 [3, 3] [3, 3] pilot (0, 0, 0)
+constant2 certified 0 [0, 0] [0, 0] pilot (0, 0)
+Factor47 0.174 s previous certified ['1', '1', '1'] 3 3
+cross certified ['1', '1'] 2 2
+product4 certified ['1', '1', '1', '1'] 4 2
+cube certified ['1/3', '1/3'] 2/3 2/3
+overlap certified ['1/3', '1', '1'] 7/3 2
+even certified ['0', '1', '1'] 2 2
+aligned certified ['0', '1', '1'] 2 2
+constant certified ['0', '0'] 0 0
+inactive missing pivot None None None
+uncertain no denominator certificate None None None
+Audit47 1.226 s independent all-column tests: 873818 witness pairs 34
+matches 34 supplied regression values after independent audit
+limiting constants and rational lattice slopes [[7, 64, 2, Fraction(301465, 6064128), Fraction(-16384, 19845)], [8, 64, 4, Fraction(80435, 2021376), Fraction(-16384, 19845)], [9, 128, 4, Fraction(127795, 4042752), Fraction(-32768, 19845)]]
+CheckFactors47 0.127 s inactive undecided: missing pivot
+uncertain undecided: no denominator certificate
+certificates 8 finite split examples 38
+CheckLimits47 0.124 s maxima: vertices 41 pivot comparisons 72
+single smoothness-free anchor comparisons 60
+CheckPanels47 2.084 s full grids 38
+two-query policies refuted 8
+Fourier projection minimax design 3 6 tested cells 237
+Fourier projection minimax poles 3 4 tested cells 116
+Fourier projection minimax design 4 8 tested cells 830
+Fourier projection minimax poles 4 5 tested cells 213
+Fourier projection minimax design 5 10 tested cells 2481
+Fourier projection minimax poles 5 6 tested cells 359
+CheckBlocks47 0.590 s net+prefix checks 104
+all binary choices 2 1 product 4 56
+all binary choices 2 1 max 4 54
+all binary choices 2 2 product 6 238
+all binary choices 2 2 max 8 940
+all binary choices 2 3 product 8 1324
+all binary choices 2 3 max 12 9023
+all binary choices 3 2 product 8 1686
+all binary choices 3 2 max 12 30999
+Playback47 0.542 s full old panels 68 example hhhhhrh 1001000 1001001
+factor replays 76 min/max diagnostic reply lengths 12 70
+Verify47 1.067 s slope ratios 0 1 18259/256 448/5
+slope ratios 0 2 18259/768 1344/47
+slope ratios 1 2 5/16 16/47
+0 (0, 0, 0) 193/189
+1 (1, 0, 0) 71/315
+2 (2, 0, 0) 71/315
+3 (3, 0, 0) 53/399
+4 (4, 0, 0) 253/2457
+5 (5, 0, 0) 107/1617
+6 (5, 0, 1) 311/4875
+7 (6, 0, 1) 191/4851
+8 (6, 0, 2) 511/13005
+9 (7, 0, 2) 777/26059
+10 (7, 1, 2) 449/19341
+11 (7, 1, 3) 379/19327
+12 (8, 1, 3) 4725/310351
+13 (8, 2, 3) 463/38595
+14 (8, 2, 4) 2033/206845
+15 (9, 2, 4) 601/77125
+16 (9, 3, 4) 3773/620199
+17 (9, 3, 5) 1517/308535
+18 (10, 3, 5) 917/236113
+19 (10, 4, 5) 763/247551
+20 (10, 4, 6) 8111/3288285
+21 (11, 4, 6) 19309/9878967
+22 (11, 5, 6) 30585/19720219
+23 (11, 5, 7) 6089/4929525
+24 (12, 5, 7) 38713/39486629
+25 (12, 6, 7) 61099/78865135
+26 (12, 6, 8) 24457/39431349
+27 (13, 6, 8) 6481/13160925
+28 (13, 7, 8) 122413/315439607
+29 (13, 7, 9) 16307/52582825
+30 (14, 7, 9) 19447/78948555
+31 (14, 8, 9) 7651/39447865
+32 (14, 8, 10) 4663/30042635
+33 (15, 8, 10) 19449/157728155
+PASS. At margin 15/16, adaptive 3 vs fixed 4.
+PASS 13 programs 11 regenerated data objects, 6.993 s
+PASS full replay for rounds 47

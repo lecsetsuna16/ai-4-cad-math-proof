@@ -2,9 +2,23 @@
 
 **给定一种几何表示，哪些测量和设计依赖必须保留，才能在编辑之后仍然答对指定问题？**
 
-本仓库供独立审计使用，收录四十四轮 AI 辅助研究稿、Lean 4 源码和有限算例。论文均为工作稿，未认定首创性，未经过同行评审或工业验证。算例包括解析构造和由公开 CAD 数据派生的曲面记录。
+本仓库供独立审计使用，收录五十轮 AI 辅助研究稿、Lean 4 源码和有限算例。论文均为工作稿，未认定首创性，未经过同行评审或工业验证。算例包括解析构造和由公开 CAD 数据派生的曲面记录。
 
 [第 31–38 轮导读](papers/Guide-31-38.zh.md) · [第 38 轮先例](papers/Prior-art-38.zh.md) · [第 24–30 轮导读](papers/Guide-24-30.zh.md) · [第 30 轮先例与复核](papers/Prior-art-30.zh.md) · [第 15–22 轮导读](papers/Guide-15-22.zh.md) · [第 1–14 轮导读与勘误](papers/GUIDE.zh.md) · [English audit guide](AUDIT.md) · [定理索引](DECLARATIONS.md) · [验证记录](evidence/axioms.jsonl)
+
+## 第 50 轮 · 修剪面接近到多少，才能共用验收结论？
+
+[第 45–50 轮导读](papers/Guide-45-50.zh.md) · [第 50 轮研究稿](papers/Research-50.md) · [先例与边界](papers/Prior-art-50.zh.md) · [接缝反例](papers/Seam-50.zh.md) · [复算](checks/r50/README-50.md) · [Lean](proofs/Trim50.lean)
+
+在同一个合成面上，52 条弦按固定弦弧比分配时，保留点集误差至少 12.87679 µm。按局部物理误差分配同样的 52 条弦，误差上界降至 4.652054 µm。固定二分规则下，5 µm 目标恰需 52 条。另一个刚好合格的圆孔例中，任意有限内接多边形都会引入超差点。空间近似和判定复用需要分别核验。
+
+![物理误差与分段成本](checks/r50/Figure-50.svg)
+
+~~~sh
+python -B tools/replay.py 50
+python -B checks/r50/Check-Seam-Jets.py
+python -B tools/replay.py 45 46 47 48 49 50
+~~~
 
 ## 第 44 轮 · 只保留七处验算，能否控制整面漏差？
 
@@ -181,12 +195,18 @@ node checks/DecodeSections.mjs base 2.446,2.567,2.427,2.450,2.559,2.410
 | 42 | [未知峰位的二维覆盖](papers/Research-42.md) · [重放](checks/r42/README-42.md) | 8 |
 | 43 | [共享权重与分批查询](papers/Research-43.md) · [重放](checks/r43/README-43.md) | 12 |
 | 44 | [双孔有理曲面的最小验算摘要](papers/Research-44.md) · [重放](checks/r44/README-44.md) | 10 |
+| 45 | [三轴联合偏移与最少验算行](papers/Research-45.md) · [重放](checks/r45/README-45.md) | 11 |
+| 46 | [七处表失效半径与工程去重](papers/Research-46.md) · [重放](checks/r46/README-46.md) | 8 |
+| 47 | [逐位查询的交换定理和信息成本](papers/Research-47.md) · [重放](checks/r47/README-47.md) | 18 |
+| 48 | [可逆坐标系与最坏读取系数](papers/Research-48.md) · [重放](checks/r48/README-48.md) | 9 |
+| 49 | [带孔曲面的整面还原与误差包络](papers/Research-49.md) · [重放](checks/r49/README-49.md) | 8 |
+| 50 | [精确底网、修剪误差与共享边](papers/Research-50.md) · [重放](checks/r50/README-50.md) | 10 |
 
-共 **99 份 Lean 源文件、789 条具名定理声明**，包含辅助引理和特例。按文件只计一次。各轮旧日志会重编部分依赖，不能相加。每条 Lean 声明只保证在其所列假设下的结论。完整的复杂度归约、连续模型与证书之间的对应仍有手证步骤。
+共 **105 份 Lean 源文件、853 条具名定理声明**，包含辅助引理和特例。按文件只计一次。各轮旧日志会重编部分依赖，不能相加。每条 Lean 声明只保证在其所列假设下的结论。完整的复杂度归约、连续模型与证书之间的对应仍有手证步骤。
 
 ## 外部审计从哪里开始
 
-1. 先看 [AUDIT.md](AUDIT.md)、[第 39–44 轮导读](papers/Guide-39-44.zh.md) 和[第 44 轮复算说明](checks/r44/README-44.md)，选取一条可证伪的命题。
+1. 先看 [AUDIT.md](AUDIT.md)、[第 45–50 轮导读](papers/Guide-45-50.zh.md) 和[第 50 轮复算说明](checks/r50/README-50.md)，选取一条可证伪的命题。
 2. 对照 [Lean 声明及位置](DECLARATIONS.md) 逐项检查量词、必要假设、手证和形式化之间的连接。
 3. 重点复核第八轮 §5.3 的中心高度漏项和第九轮 §6.4 的嵌套区间问题。保留了原说法与[勘误和手写补证](papers/GUIDE.zh.md)，欢迎检验补证是否充分。
 4. 下载 [交互示例](checks/Pairing-08.html) 后可离线打开。示例仅展示第八轮的精确初始采样模型。
@@ -203,7 +223,7 @@ python -B tools/check-recent.py
 python -B tools/replay.py
 ```
 
-第一项准备 Mathlib 缓存。第二项在新的输出目录逐个编译所有项目模块，检查公理并比对记录。第三项复核第 1–14 轮的存档算例。第四项在临时副本中检查第 15–23 轮的代表性证据。第五项用 Python 标准库从头重放第 24–44 轮的主要计算，运行时间较长。可在命令末尾追加指定轮次。`--quick` 在有短版的轮次上生效。版本、替代命令和各轮验收范围见[复现说明](AUDIT.md)。
+第一项准备 Mathlib 缓存。第二项在新的输出目录逐个编译所有项目模块，检查公理并比对记录。第三项复核第 1–14 轮的存档算例。第四项在临时副本中检查第 15–23 轮的代表性证据。第五项用 Python 标准库从头重放第 24–50 轮的主要计算，运行时间较长。可在命令末尾追加指定轮次。`--quick` 在有短版的轮次上生效。版本、替代命令和各轮验收范围见[复现说明](AUDIT.md)。
 
 ## 资料范围
 

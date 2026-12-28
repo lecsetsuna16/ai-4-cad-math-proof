@@ -26,3 +26,9 @@ evidence/Run3[1-3].txt -text whitespace=cr-at-eol
 evidence/Replay3[4-8].txt -text whitespace=cr-at-eol
 proofs/*3[1-8].lean whitespace=-blank-at-eol
 evidence/Run31.txt whitespace=-blank-at-eol
+
+# Preserve bytes of rational reconstruction and replay fixtures.
+checks/r4[5-9]/** -text whitespace=-blank-at-eol,-blank-at-eof
+checks/r50/** -text whitespace=-blank-at-eol,-blank-at-eof
+# Keep the archived Lean source byte-identical.
+proofs/Trim50.lean whitespace=-blank-at-eol

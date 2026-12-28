@@ -1,0 +1,35 @@
+(0, 0, 11) 0 10609/441 4.904761905 True
+(0, 0, 12) 0 1296/49 5.142857143 False
+(3, 4, 11) 0 11234/441 5.047169791 False
+(0, 0, 12) 1/8 25280784/1002001 5.022977023 False
+(0, 0, 12) 3/22 25 5.0 True
+(0, 0, 12) 3/20 26896/1089 4.96969697 True
+Exact formula, boundary, peak points and 1681 grid cross-checks passed.
+calibration/CheckInterior.py wall seconds 0.579
+Whole prefix cell with central cut: p <= 109554/269375 maximum distance <= 4.9511492695646435 um
+A no central cut 6/25 319/1000 4.968279024608805 um cut bound 4.9511492695646435
+B no central cut 121/500 8/25 5.032716970907634 um cut bound 4.9511492695646435
+calibration/Check49.py wall seconds 0.28
+flows 100 seconds 14.06
+5 gain [23, 24] 11 0 26
+5 uniform [20, 24] 10 0 24
+5 even [31, 30] 11 0 32
+5 trim_first [21, 30] 11 0 28
+5 whole [124, 114] 31 0 124
+51/10 gain [0, 26] 7 0 15
+51/10 uniform [0, 26] 7 0 15
+51/10 even [0, 42] 13 0 22
+51/10 trim_first [0, 42] 13 0 22
+51/10 whole [124, 114] 31 0 124
+generation seconds 20.949
+Build49.py wall seconds 21.186
+PASS: rational trims, chart swap, Greville-refit insertion and gauge.
+PASS: pointwise and first-derivative tubes, rank minors, 5+4 disjoint balls.
+PASS: 6 center/trim incl equality, 4 original corner controls, 2 axis controls.
+PASS: global M-cell bound, interior/rim exclusion and dual competitors.
+PASS: 10 witnesses, two thresholds, 100 histories, 47 distinct final proofs.
+Audit49.py wall seconds 8.787
+PASS: 16 decoder records, two projections, conic/inside/thin/tangent/orientation, allocation budgets.
+CheckTransfer49.py wall seconds 0.644
+PASS: fresh rebuild. Nine data files and UV illustration identical.
+PASS full replay for rounds 49

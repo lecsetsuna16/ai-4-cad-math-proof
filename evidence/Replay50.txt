@@ -1,0 +1,50 @@
+20 sides; ratio 0.995892735244; max error 12.311659405 um
+Test point (0.994,0) mm: inside original circular hole, outside polygonal hole.
+32 sides; ratio 0.998394393036; max error 4.815273328 um
+33 sides; ratio 0.998490184733; max error 4.528077427 um
+40 sides; ratio 0.998972233249; max error 3.082666267 um
+PASS. The 0.196632 um addend is an illustrative model-error allowance only.
+input/CheckChord.py wall seconds 0.073
+0 T ratio  110  11.468553 12.04356824 26 2417 501
+1 T local 5 82 80 4.698451 4.88534331 19 1707 437
+2 T local 1 174 172 0.951646 0.98751158 42 3977 624
+3 T local 1/5 390 384 0.190439 0.19998776 96 9965 1053
+4 M ratio  52  12.876798 13.25006263 12 1081 364
+5 M local 5 52 52 4.554331 4.65205314 12 1074 357
+6 M local 1 112 112 0.977604 0.9985801 27 2575 477
+7 M local 1/5 254 250 0.192494 0.19807363 63 6572 765
+8 R ratio  84  4.018469 6.23360293 20 1680 438
+9 R local 5 74 62 3.163025 4.90660491 17 1465 412
+10 R local 1 172 136 0.644191 0.99929382 42 3869 609
+11 R local 1/5 372 296 0.121842 0.18900558 92 9332 1013
+12 T4 global 5 84 80 4.429742 4.84847452 19 1751 444
+13 T4 global 1 194 172 0.762136 0.99698044 47 4505 664
+14 T4 global 1/5 3038 384 0.003206 0.19999917 758 98727 6356
+15 T4 local 5 83 80 4.698451 4.82427719 19 1729 441
+16 T4 local 1 181 172 0.951646 0.99417784 44 4157 638
+17 T4 local 1/5 1039 384 0.189872 0.19998656 258 31519 2356
+18 T4 mixed_root 5 83 80 4.698451 4.82427719 19 1729 441
+19 T4 mixed_root 1 180 172 0.951646 0.97697059 43 4136 634
+20 T4 mixed_root 1/5 976 384 0.189872 0.19999182 242 29418 2229
+21 T4 mixed_tiles 5 82 80 4.698451 4.89130028 19 1707 439
+22 T4 mixed_tiles 1 177 172 0.951646 0.99472585 43 4059 631
+23 T4 mixed_tiles 1/5 497 384 0.189872 0.19993292 123 13262 1270
+24 T4Q mixed_16 1/5 540 376 0.169076 0.19972324 133 14603 1373
+25 T4Q mixed_18 1/5 504 382 0.186699 0.1991889 124 13473 1298
+26 T4Q mixed_20 1/5 499 384 0.189157 0.19957032 123 13325 1290
+27 T4Q mixed_22 1/5 498 384 0.189697 0.19947031 123 13292 1292
+28 T4Q mixed_24 1/5 497 384 0.189823 0.19998203 123 13262 1286
+29 T4Q mixed_26 1/5 497 384 0.189859 0.19994565 123 13262 1284
+seconds 22.736
+Build50.py wall seconds 22.859
+PASS: radical and independent alternating series for circle. Counts with/without allowance: [32, 33, 71, 79, 158, 1211]
+PASS: pointwise and first-derivative tubes, rank minors, 5+4 disjoint balls.
+PASS: R49 exact inputs, both triangle orientations, insertion, rounding, 192 local bounds.
+PASS: shared seam (3 intervals, 20 exact tests each), mismatch and all dyadic descendants.
+PASS: nine spatial polyline budgets (independent derivative difference nets).
+PASS: 30 trim trees, 11577 segments, certified lower counts and 4 exact label flips.
+Audit50.py wall seconds 19.763
+PASS: area, rounding stability, 101 strips, and refined family radius.
+CheckExtras50.py wall seconds 0.831
+PASS: 12 files and SVG rebuilt. All 34 on-demand triangles agree.
+PASS full replay for rounds 50

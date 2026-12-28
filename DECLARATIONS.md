@@ -1,6 +1,6 @@
 # Lean declarations by round
 
-789 names across 99 modules. Links point to the theorem statements. The last column gives the direct local imports at module level. See the [axiom ledger](evidence/axioms.jsonl) for the full per-name dependencies on axioms. R1 has no dedicated Lean module.
+853 names across 105 modules. Links point to the theorem statements. The last column gives the direct local imports at module level. See the [axiom ledger](evidence/axioms.jsonl) for the full per-name dependencies on axioms. R1 has no dedicated Lean module.
 
 | Round | Module | Named theorems | Local imports |
 |---|---|---:|---|
@@ -103,6 +103,12 @@
 | [42](papers/Research-42.md) | [Surface42](#surface42) | 8 | [Cover40](proofs/Cover40.lean) |
 | [43](papers/Research-43.md) | [Projection43](#projection43) | 12 | — |
 | [44](papers/Research-44.md) | [Summary44](#summary44) | 10 | — |
+| [45](papers/Research-45.md) | [Coupled45](#coupled45) | 11 | — |
+| [46](papers/Research-46.md) | [Safe46](#safe46) | 8 | — |
+| [47](papers/Research-47.md) | [Exchange47](#exchange47) | 18 | — |
+| [48](papers/Research-48.md) | [Basis48](#basis48) | 9 | — |
+| [49](papers/Research-49.md) | [Atlas49](#atlas49) | 8 | — |
+| [50](papers/Research-50.md) | [Trim50](#trim50) | 10 | — |
 
 ## Recovery
 
@@ -1387,3 +1393,97 @@
 - [`Summary44.repair`](proofs/Summary44.lean#L94)
 - [`Summary44.triple`](proofs/Summary44.lean#L104)
 - [`Summary44.prefixMerge`](proofs/Summary44.lean#L112)
+
+## Coupled45
+
+[Source](proofs/Coupled45.lean) · [R45 manuscript](papers/Research-45.md)
+
+- [`Coupled45.heightCap`](proofs/Coupled45.lean#L11)
+- [`Coupled45.slope`](proofs/Coupled45.lean#L21)
+- [`Coupled45.tilt`](proofs/Coupled45.lean#L31)
+- [`Coupled45.supported`](proofs/Coupled45.lean#L39)
+- [`Coupled45.exposes`](proofs/Coupled45.lean#L50)
+- [`Coupled45.sharedPole`](proofs/Coupled45.lean#L61)
+- [`Coupled45.dualTransfer`](proofs/Coupled45.lean#L70)
+- [`Coupled45.quadLower`](proofs/Coupled45.lean#L75)
+- [`Coupled45.tangent4`](proofs/Coupled45.lean#L81)
+- [`Coupled45.orderLoss`](proofs/Coupled45.lean#L86)
+- [`Coupled45.commonCode`](proofs/Coupled45.lean#L89)
+
+## Safe46
+
+[Source](proofs/Safe46.lean) · [R46 manuscript](papers/Research-46.md)
+
+- [`Safe46.selector`](proofs/Safe46.lean#L11)
+- [`Safe46.refine`](proofs/Safe46.lean#L20)
+- [`Safe46.shrink`](proofs/Safe46.lean#L37)
+- [`Safe46.gapIdentity`](proofs/Safe46.lean#L46)
+- [`Safe46.costGap`](proofs/Safe46.lean#L54)
+- [`Safe46.slopeMaximum`](proofs/Safe46.lean#L65)
+- [`Safe46.align`](proofs/Safe46.lean#L72)
+- [`Safe46.strictCut`](proofs/Safe46.lean#L79)
+
+## Exchange47
+
+[Source](proofs/Exchange47.lean) · [R47 manuscript](papers/Research-47.md)
+
+- [`Exchange47.fixed`](proofs/Exchange47.lean#L41)
+- [`Exchange47.pad`](proofs/Exchange47.lean#L52)
+- [`Exchange47.exchange`](proofs/Exchange47.lean#L61)
+- [`Exchange47.adaptiveToFixed`](proofs/Exchange47.lean#L80)
+- [`Exchange47.fixedToAdaptive`](proofs/Exchange47.lean#L90)
+- [`Exchange47.allBudgets`](proofs/Exchange47.lean#L97)
+- [`Exchange47.childLabels`](proofs/Exchange47.lean#L110)
+- [`Exchange47.chord`](proofs/Exchange47.lean#L120)
+- [`Exchange47.rises`](proofs/Exchange47.lean#L126)
+- [`Exchange47.obstruction`](proofs/Exchange47.lean#L132)
+- [`Exchange47.band`](proofs/Exchange47.lean#L144)
+- [`Exchange47.residualProduct`](proofs/Exchange47.lean#L167)
+- [`Exchange47.blockBill`](proofs/Exchange47.lean#L175)
+- [`Exchange47.cleanBand`](proofs/Exchange47.lean#L180)
+- [`Exchange47.rayBound`](proofs/Exchange47.lean#L195)
+- [`Exchange47.readsGrow`](proofs/Exchange47.lean#L214)
+- [`Exchange47.sameTrace`](proofs/Exchange47.lean#L222)
+- [`Exchange47.pathLower`](proofs/Exchange47.lean#L237)
+
+## Basis48
+
+[Source](proofs/Basis48.lean) · [R48 manuscript](papers/Research-48.md)
+
+- [`Basis48.midpoint`](proofs/Basis48.lean#L14)
+- [`Basis48.oneImpossible`](proofs/Basis48.lean#L23)
+- [`Basis48.reverseTwo`](proofs/Basis48.lean#L37)
+- [`Basis48.noise`](proofs/Basis48.lean#L43)
+- [`Basis48.exchange`](proofs/Basis48.lean#L53)
+- [`Basis48.choose`](proofs/Basis48.lean#L74)
+- [`Basis48.decomp`](proofs/Basis48.lean#L90)
+- [`Basis48.replaceAll`](proofs/Basis48.lean#L103)
+- [`Basis48.kernelPool`](proofs/Basis48.lean#L135)
+
+## Atlas49
+
+[Source](proofs/Atlas49.lean) · [R49 manuscript](papers/Research-49.md)
+
+- [`Atlas49.convexUpper`](proofs/Atlas49.lean#L13)
+- [`Atlas49.positiveRatio`](proofs/Atlas49.lean#L20)
+- [`Atlas49.variance`](proofs/Atlas49.lean#L30)
+- [`Atlas49.covariance`](proofs/Atlas49.lean#L46)
+- [`Atlas49.jetBound`](proofs/Atlas49.lean#L63)
+- [`Atlas49.commonSlope`](proofs/Atlas49.lean#L74)
+- [`Atlas49.separation`](proofs/Atlas49.lean#L84)
+- [`Atlas49.conicContact`](proofs/Atlas49.lean#L91)
+
+## Trim50
+
+[Source](proofs/Trim50.lean) · [R50 manuscript](papers/Research-50.md)
+
+- [`Trim50.weightedChord`](proofs/Trim50.lean#L13)
+- [`Trim50.arcFraction`](proofs/Trim50.lean#L23)
+- [`Trim50.nonuniform`](proofs/Trim50.lean#L37)
+- [`Trim50.ratioSecant`](proofs/Trim50.lean#L49)
+- [`Trim50.ratioGap`](proofs/Trim50.lean#L58)
+- [`Trim50.totalBudget`](proofs/Trim50.lean#L62)
+- [`Trim50.blend`](proofs/Trim50.lean#L66)
+- [`Trim50.nonempty`](proofs/Trim50.lean#L84)
+- [`Trim50.necessary`](proofs/Trim50.lean#L90)
+- [`Trim50.exactCount`](proofs/Trim50.lean#L99)

@@ -1,0 +1,106 @@
+--full 3.12.16
+Limit46 2.417 A 2 nm [4485635205466263, 4485635205466264] v [500864523065410, 500864523065413]
+A 0 nm [4490808074548376, 4490808074548377] v [500864224987358, 500864224987361]
+B 2 nm [5326382497683104, 5326382497683105] v [501492719951371, 501492719951374]
+B 0 nm [5333657810268322, 5333657810268323] v [501492284025353, 501492284025356]
+Tail46 4.437 joint 560704400683283/125000000000000000 560704400683283/125000000000000000 1/100 7 OK 1026 163 None
+joint 0 4490808074548377/1000000000000000000 1/100 7 OK 983 151 None
+joint 1065276499536621/200000000000000000 1065276499536621/200000000000000000 1/100 7 OK 934 145 None
+joint 0 5333657810268323/1000000000000000000 1/100 7 OK 934 145 None
+Reselect46 7.161 joint 31/5000 31/5000 1/100 7 OK 1600 250 None
+joint 4/625 4/625 1/100 7 OK 1367 214 None
+132 4634 454 CacheInfo(hits=250, misses=4104, maxsize=None, currsize=4104) True
+kept 112
+Bits46 0.259 10 fixed 5 [(4, 0, 1), (5, 0, 0)]
+10 tree 5 35 102 accuracy 6 [((5, 0, 1), Fraction(29312, 170625)), ((6, 0, 0), Fraction(1408, 8127))]
+20 fixed 7 [(5, 0, 2), (6, 0, 1)]
+20 tree 7 104 330 accuracy 9 [((6, 0, 3), Fraction(1920, 21371)), ((6, 1, 2), Fraction(69592, 803025)), ((7, 0, 2), Fraction(35200, 447951)), ((7, 1, 1), Fraction(2808, 32125)), ((8, 0, 1), Fraction(40832, 448875))]
+40 fixed 10 [(7, 1, 2)]
+40 tree 10 410 1414 accuracy 12 [((7, 1, 4), Fraction(288152, 6380025)), ((7, 2, 3), Fraction(461432, 10601507)), ((8, 0, 4), Fraction(542720, 11020779)), ((8, 1, 3), Fraction(251672, 6374025)), ((8, 2, 2), Fraction(5608, 127737)), ((9, 0, 3), Fraction(232448, 4713975)), ((9, 1, 2), Fraction(11672, 255225))]
+100 fixed 14 [(8, 2, 4)]
+100 tree 14 843 7267 accuracy 15 [((9, 2, 4), Fraction(1671928, 84479475))]
+Circumscribe46 Discover30.json 11.595 250 14233 1089 CacheInfo(hits=1248, misses=15160, maxsize=None, currsize=15160) True
+excluded any seven at 30 nm 250 nets, positive-denominator Bernstein majorants
+Recheck46 0.316 A nm 1175125/262144 to 1121409/250000 upper-proof (20736, 8192, 696)
+  positive slack in squared um: 25-max7^2 = 52461021157734766641130447204179687446431/79577690931194625922170880090731184128000000000000000000 ; witness^2 - 5.010^2 = 52966534782214842155248820260717315108991457666169927942177/26232446371437366182191690239021183284381906632704000000000000000000
+  approximate squared slacks 6.592428172249207e-16 2.0191229606357382e-09
+B nm 2790375/524288 to 5326383/1000000 upper-proof (18792, 2048, 656)
+  positive slack in squared um: 25-max7^2 = 39671564964644704726997756527138320705440172039/53577213704497813920726760092273232364699648000000000000000000 ; witness^2 - 5.010^2 = 497863899835027749572004562731448788764564764461820491986825188113/440327952553622826308010952649577240616957888424694513664000000000000000000
+  approximate squared slacks 7.404559181343593e-16 1.1306661249819207e-09
+Axis45 0.199 UV 6/4, transpose, inner-only 6/4, normalized scale, two 6-bit collisions and masks checked
+Codec46 7.818 bins [[10, 511, 511, 512, 512], [11, 1023, 1024, 1024, 1024], [12, 2048, 2048, 2048, 2049], [13, 4096, 4098, 4097, 4098]]
+pair, known lower good, upper bad raw 3 5 3
+pair, known lower good, upper bad old 6 6 8
+pair, known lower good, upper bad unit 12 12 14
+face 14 opposite 7 equivalent 5
+Brep6 opposite merged, equal geometry split, same label unequal geometry merged 3 3 2
+Nurbs6 opposite merged, equal geometry split, same label unequal geometry merged 7 5 2
+Nurbs6_UV opposite merged, equal geometry split, same label unequal geometry merged 5 5 2
+nest6_UV opposite merged, equal geometry split, same label unequal geometry merged 3 5 2
+nest12_UV opposite merged, equal geometry split, same label unequal geometry merged 2 5 0
+exactPullback opposite merged, equal geometry split, same label unequal geometry merged 0 0 0
+solid 12 opposite 6 equivalent 4
+Brep6 opposite merged, equal geometry split, same label unequal geometry merged 2 2 1
+Nurbs6 opposite merged, equal geometry split, same label unequal geometry merged 6 4 2
+Nurbs6_UV opposite merged, equal geometry split, same label unequal geometry merged 4 4 2
+nest6_UV opposite merged, equal geometry split, same label unequal geometry merged 2 4 2
+nest12_UV opposite merged, equal geometry split, same label unequal geometry merged 1 4 0
+exactPullback opposite merged, equal geometry split, same label unequal geometry merged 0 0 0
+Check-R45-Bins 0.072 heights 0 8 peaks 4 6
+mse 7.11111095878813e-08
+bits 6 codes 31 31 same True
+bits 9 codes 254 256 same False
+bits 10 codes 510 512 same False
+bits 11 codes 1020 1026 same False
+bits 12 codes 2042 2052 same False
+bits 13 codes 4084 4106 same False
+heights 9/2 5 peaks 64/13 96/19
+mse 2.7777777182766134e-10
+bits 6 codes 31 31 same True
+bits 9 codes 255 255 same True
+bits 10 codes 511 511 same True
+bits 11 codes 1023 1024 same False
+bits 12 codes 2048 2048 same True
+bits 13 codes 4096 4098 same False
+PASS
+CheckCodec46 0.175 codes face 10 511 511 512 512
+codes face 11 1023 1024 1024 1024
+codes face 12 2048 2048 2048 2049
+codes face 13 4096 4098 4097 4098
+codes solid 10 767 767 768 768
+codes solid 11 1535 1535 1536 1536
+codes solid 12 3071 3072 3072 3073
+codes solid 13 6144 6145 6145 6146
+PASS nested boundaries, two full assembled arrays, old and new codes, prefix minima
+CheckBits46 1.153 n 10 classification fixed,adaptive 5 5 root 0 leaves [3, 3, 0] DAG 35 accuracy fixed 6
+n 20 classification fixed,adaptive 7 7 root 0 leaves [4, 4, 0] DAG 104 accuracy fixed 9
+n 40 classification fixed,adaptive 10 10 root 0 leaves [15, 16, 0] DAG 410 accuracy fixed 12
+n 100 classification fixed,adaptive 14 14 root 0 leaves [180, 180, 0] DAG 843 accuracy fixed 15
+Receiver46 0.077 10 101 {'words': ['101', '', ''], 'status': 'fail', 'request': None}
+20 101 {'words': ['101', '', ''], 'status': 'fail', 'request': None}
+40 101 {'words': ['101', '', ''], 'status': 'fail', 'request': None}
+100 101 {'words': ['101', '', ''], 'status': 'fail', 'request': None}
+paid trace 1001011 [['h', 1], ['h', 0], ['h', 0], ['h', 1], ['h', 0], ['h', 1], ['r', 1]] {'words': ['100101', '', '1'], 'status': 'pass', 'request': None}
+paid trace 1001010 [['h', 1], ['h', 0], ['h', 0], ['h', 1], ['h', 0], ['h', 1], ['r', 0]] {'words': ['100101', '', '0'], 'status': 'fail', 'request': None}
+EdgeCheck46 0.301 A 2 end tests -1.2403688084909597e-19 2.1493212345268455e-19 rho in nm 4485635205466263/1000000000000000 560704400683283/125000000000000
+A 0 end tests -2.98946527219889e-19 3.924202583110654e-20 rho in nm 561351009318547/125000000000000 4490808074548377/1000000000000000
+B 2 end tests -1.9577772348516245e-19 1.537264428591625e-19 rho in nm 166449453052597/31250000000000 1065276499536621/200000000000000
+B 0 end tests -1.7099894321670883e-19 1.7755239476590344e-19 rho in nm 2666828905134161/500000000000000 5333657810268323/1000000000000000
+Check46 1.344 A initial interval 4.482746124267578 4.485636 [20736, 0, 1] 6.592428172249207e-16 2.0191229606357382e-09
+B initial interval 5.32221794128418 5.326383 [18792, 0, 1] 7.404559181343593e-16 1.1306661249819207e-09
+A 2 tail [17064, 4, 1] squared margins 3.991669020606149e-55 1.7222994289667071e-18
+A 0 tail [15984, 2, 1] squared margins 0.0 3.144553749851465e-19
+B 2 tail [15336, 2, 1] squared margins 7.057835958665206e-55 1.2315349369202946e-18
+B 0 tail [15336, 2, 1] squared margins 0.0 1.4224109399941706e-18
+CheckFree44 0.219 mask count 724 maximal 87 groups [11, 10, 15, 19, 13, 19]
+PASS continuous t=0.01, exact minimum 7. upper vertices 22 lower sources 56
+Audit46 2.772 disk nets: 112 strict witnesses, 112 heights, two fixed corners, full old code
+56 continuous lower nets pass extra XYZ cells
+C [25380, 0, 15]
+D [21816, 0, 12]
+new address tables [['A', 64, 1043, 77, 58, 12, '060701f09c9a743e9e997b7a', '20/20;3/26;26/3;9/17;17/9;12/28;28/12'], ['B', 256, 15847, 98, 86, 15, '0807006f5499d91481ba586c773506', '80/80;13/105;105/13;36/68;68/36;49/111;111/49'], ['C', 256, 15847, 98, 86, 15, '080700572459189f802a608c767586', '81/81;10/105;105/10;34/67;67/34;48/112;112/48'], ['D', 512, 62843, 112, 100, 16, '090714e545cb613f7fef96bec660d4ba', '162/162;20/210;210/20;69/135;135/69;96/224;224/96']]
+NoSeven46 0.774 112 3259 340 CacheInfo(hits=380, misses=3132, maxsize=None, currsize=3132) True
+Circumscribe46 12.338 250 14233 1089 CacheInfo(hits=1248, misses=15160, maxsize=None, currsize=15160) True
+excluded any seven at 30 nm 250 nets, positive-denominator Bernstein majorants
+PASS 18 steps, 16 objects match, seconds 53.882
+PASS full replay for rounds 46

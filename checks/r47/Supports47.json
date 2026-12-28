@@ -1,0 +1,351 @@
+{
+ "previous": {
+  "status": "certified",
+  "constant": "1",
+  "denLower": "122",
+  "factors": [
+   {
+    "f": {
+     "000": "-178",
+     "001": "-15",
+     "010": "1",
+     "100": "310",
+     "101": "5",
+     "110": "5"
+    },
+    "multiplicity": 1,
+    "support": [
+     0,
+     1,
+     2
+    ],
+    "bound": "514",
+    "lip": "346",
+    "pivot": [
+     "137/235",
+     "1/3",
+     "1/3"
+    ],
+    "kind": "moving"
+   }
+  ],
+  "fields": [
+   "1",
+   "1",
+   "1"
+  ],
+  "fixed": "3",
+  "adaptive": "3"
+ },
+ "cross": {
+  "status": "certified",
+  "constant": "1",
+  "denLower": "1",
+  "factors": [
+   {
+    "f": {
+     "00": "-2",
+     "01": "1",
+     "10": "1",
+     "11": "3"
+    },
+    "multiplicity": 1,
+    "support": [
+     0,
+     1
+    ],
+    "bound": "7",
+    "lip": "8",
+    "pivot": [
+     "5/6",
+     "1/3"
+    ],
+    "kind": "moving"
+   }
+  ],
+  "fields": [
+   "1",
+   "1"
+  ],
+  "fixed": "2",
+  "adaptive": "2"
+ },
+ "product4": {
+  "status": "certified",
+  "constant": "1",
+  "denLower": "1",
+  "factors": [
+   {
+    "f": {
+     "0000": "-1",
+     "0001": "1",
+     "0010": "1"
+    },
+    "multiplicity": 1,
+    "support": [
+     2,
+     3
+    ],
+    "bound": "3",
+    "lip": "2",
+    "pivot": [
+     "1/3",
+     "1/3",
+     "2/3",
+     "1/3"
+    ],
+    "kind": "moving"
+   },
+   {
+    "f": {
+     "0000": "-1",
+     "0100": "1",
+     "1000": "1"
+    },
+    "multiplicity": 1,
+    "support": [
+     0,
+     1
+    ],
+    "bound": "3",
+    "lip": "2",
+    "pivot": [
+     "2/3",
+     "1/3",
+     "1/3",
+     "1/3"
+    ],
+    "kind": "moving"
+   }
+  ],
+  "fields": [
+   "1",
+   "1",
+   "1",
+   "1"
+  ],
+  "fixed": "4",
+  "adaptive": "2"
+ },
+ "cube": {
+  "status": "certified",
+  "constant": "1",
+  "denLower": "1",
+  "factors": [
+   {
+    "f": {
+     "00": "-1",
+     "01": "1",
+     "10": "1"
+    },
+    "multiplicity": 3,
+    "support": [
+     0,
+     1
+    ],
+    "bound": "3",
+    "lip": "2",
+    "pivot": [
+     "2/3",
+     "1/3"
+    ],
+    "kind": "moving"
+   }
+  ],
+  "fields": [
+   "1/3",
+   "1/3"
+  ],
+  "fixed": "2/3",
+  "adaptive": "2/3"
+ },
+ "overlap": {
+  "status": "certified",
+  "constant": "1",
+  "denLower": "1",
+  "factors": [
+   {
+    "f": {
+     "000": "-1",
+     "001": "1",
+     "010": "1"
+    },
+    "multiplicity": 1,
+    "support": [
+     1,
+     2
+    ],
+    "bound": "3",
+    "lip": "2",
+    "pivot": [
+     "1/3",
+     "1/3",
+     "2/3"
+    ],
+    "kind": "moving"
+   },
+   {
+    "f": {
+     "000": "-1",
+     "010": "1",
+     "100": "1"
+    },
+    "multiplicity": 3,
+    "support": [
+     0,
+     1
+    ],
+    "bound": "3",
+    "lip": "2",
+    "pivot": [
+     "2/3",
+     "1/3",
+     "1/3"
+    ],
+    "kind": "moving"
+   }
+  ],
+  "fields": [
+   "1/3",
+   "1",
+   "1"
+  ],
+  "fixed": "7/3",
+  "adaptive": "2"
+ },
+ "even": {
+  "status": "certified",
+  "constant": "1",
+  "denLower": "1",
+  "factors": [
+   {
+    "f": {
+     "000": "-1",
+     "001": "1",
+     "010": "1"
+    },
+    "multiplicity": 1,
+    "support": [
+     1,
+     2
+    ],
+    "bound": "3",
+    "lip": "2",
+    "pivot": [
+     "1/3",
+     "1/3",
+     "2/3"
+    ],
+    "kind": "moving"
+   },
+   {
+    "f": {
+     "000": "-1",
+     "010": "1",
+     "100": "1"
+    },
+    "multiplicity": 2,
+    "support": [
+     0,
+     1
+    ],
+    "bound": "3",
+    "lip": "2",
+    "kind": "even"
+   }
+  ],
+  "fields": [
+   "0",
+   "1",
+   "1"
+  ],
+  "fixed": "2",
+  "adaptive": "2"
+ },
+ "aligned": {
+  "status": "certified",
+  "constant": "1",
+  "denLower": "1",
+  "factors": [
+   {
+    "f": {
+     "000": "-1",
+     "001": "1",
+     "010": "1"
+    },
+    "multiplicity": 1,
+    "support": [
+     1,
+     2
+    ],
+    "bound": "3",
+    "lip": "2",
+    "pivot": [
+     "1/3",
+     "2/3",
+     "1/3"
+    ],
+    "kind": "moving"
+   },
+   {
+    "f": {
+     "000": "-1",
+     "100": "2"
+    },
+    "multiplicity": 1,
+    "support": [
+     0
+    ],
+    "bound": "3",
+    "lip": "2",
+    "pivot": [
+     "1/2",
+     "1/3",
+     "1/3"
+    ],
+    "kind": "aligned"
+   }
+  ],
+  "fields": [
+   "0",
+   "1",
+   "1"
+  ],
+  "fixed": "2",
+  "adaptive": "2"
+ },
+ "constant": {
+  "status": "certified",
+  "constant": "1",
+  "denLower": "1",
+  "factors": [
+   {
+    "f": {
+     "00": "-1",
+     "01": "1",
+     "10": "1"
+    },
+    "multiplicity": 2,
+    "support": [
+     0,
+     1
+    ],
+    "bound": "3",
+    "lip": "2",
+    "kind": "even"
+   }
+  ],
+  "fields": [
+   "0",
+   "0"
+  ],
+  "fixed": "0",
+  "adaptive": "0"
+ },
+ "inactive": {
+  "status": "missing pivot"
+ },
+ "uncertain": {
+  "status": "no denominator certificate"
+ }
+}
