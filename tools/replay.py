@@ -1,4 +1,4 @@
-"""Run the R24–54 mathematical checks in temporary directories using Python 3.11+."""
+"""Run the R24–65 mathematical checks in temporary directories using Python 3.11+."""
 import argparse
 import shutil
 from pathlib import Path
@@ -7,7 +7,7 @@ import sys
 import tempfile
 
 ROOT = Path(__file__).resolve().parents[1]
-ROUNDS = range(24, 55)
+ROUNDS = range(24, 66)
 PROOF_FILES = {31: ['Bridge31.lean',
       'Even31.lean',
       'Glued30.lean',
@@ -104,6 +104,37 @@ def recent(number, quick):
 
 
 def replay(number, quick):
+    if number >= 55:
+        import hashlib
+        print(f"R{number} verifying manifest and running in a temporary copy", flush=True)
+        with tempfile.TemporaryDirectory(prefix=f"cad-r{number}-") as tmp:
+            work = Path(tmp)
+            shutil.copytree(ROOT / "checks" / f"r{number}", work, dirs_exist_ok=True)
+            case = work / f"R{number}"
+            for name in ("Research", "Note", "Open"):
+                fn = f"{name}-{number}.md"
+                text = (ROOT / "papers" / fn).read_text(encoding="utf-8")
+                text = text.replace(f"](../checks/r{number}/R{number}/", f"](R{number}/")
+                (work / fn).write_bytes(text.encode("utf-8"))
+            lean = f"Round{number}.lean"
+            if (ROOT / "proofs" / lean).read_bytes() != (case / lean).read_bytes():
+                raise ValueError("Archived Lean differs from proof source: " + lean)
+            inventory = work / "SHA256SUMS.txt"
+            names = set()
+            for line in inventory.read_text(encoding="ascii").splitlines():
+                digest, fn = line.split("  ", 1)
+                target = (work / fn).resolve()
+                if not target.is_relative_to(work.resolve()) or fn in names:
+                    raise ValueError(fn)
+                if hashlib.sha256(target.read_bytes()).hexdigest() != digest:
+                    raise ValueError("Manifest mismatch: " + fn)
+                names.add(fn)
+            actual = {p.relative_to(work).as_posix() for p in work.rglob("*") if p.is_file() and p != inventory}
+            if names != actual:
+                raise ValueError(names ^ actual)
+            subprocess.run([sys.executable, "-B", "-E", "-X", "utf8", str(case / f"Verify{number}.py")],
+                           cwd=work, check=True)
+        return
     if number >= 39:
         return recent(number, quick)
     if number >= 31:
@@ -141,14 +172,14 @@ def replay(number, quick):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("rounds", nargs="*", type=int, help="default 24 through 54")
+    parser.add_argument("rounds", nargs="*", type=int, help="default 24 through 65")
     parser.add_argument("--quick", action="store_true", help="use each round's short checks")
     args = parser.parse_args()
     if sys.version_info < (3, 11) or not __debug__:
         parser.error("Use Python 3.11 or newer with assertions enabled.")
     selected = args.rounds or list(ROUNDS)
     if any(r not in ROUNDS for r in selected):
-        parser.error("Choose rounds 24 through 54.")
+        parser.error("Choose rounds 24 through 65.")
     for number in selected:
         replay(number, args.quick)
     print("PASS", "short" if args.quick else "full", "replay for rounds", *selected)

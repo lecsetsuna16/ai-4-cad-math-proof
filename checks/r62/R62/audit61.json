@@ -1,0 +1,36 @@
+{
+  "sha256": "303baa2c546f2b1ce14e2c16f46c8fcc121f51b2ffd9f42001f6070f1141a5bc",
+  "counts": [
+    {
+      "file": "R61/dual2.json",
+      "n": 20,
+      "sha256": "020494a296f11e1b9fc6c9cd79643f3297ea9f1c381d149c4537b9020f5b3a1a"
+    },
+    {
+      "file": "R61/dual3.json",
+      "n": 28,
+      "sha256": "aae1c7aedc040ac9e9990f13513a99bea03380ac99002db59ac8a012d47f0faa"
+    },
+    {
+      "file": "R61/dual4.json",
+      "n": 36,
+      "sha256": "487c24a1496e3b662b3482ac739ad2434d0d733ab6a24860ae6bc01c9e34b03b"
+    },
+    {
+      "file": "R61/dual5.json",
+      "n": 46,
+      "sha256": "01a3600c9077c6742f820e45716cbe8fd8a85fc7d0c2aa63074284dc83c2d853"
+    },
+    {
+      "file": "R61/dual6.json",
+      "n": 56,
+      "sha256": "99158547fa25bd659056e57b2221571022e8dce5ad378ff317486b30dade2e5d"
+    },
+    {
+      "file": "R61/dual7.json",
+      "n": 66,
+      "sha256": "8ce4489c2eb74233c3e6210343fb677b24b68924a0c396e1ab0de663523ee7f8"
+    }
+  ],
+  "printed": "  - q=2…7 共 254 份实数模型反例方向"
+}

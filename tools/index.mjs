@@ -52,7 +52,18 @@ const rounds = [[],[],['Recovery'],['EditMemory'],['ReviewB','Constrained'],
   ["Jets51"],
   ["Clearance52"],
   ["Atlas53"],
-  ["Repair54"]]
+  ["Repair54"],
+  ["Round55"],
+  ["Round56"],
+  ["Round57"],
+  ["Round58"],
+  ["Round59"],
+  ["Round60"],
+  ["Round61"],
+  ["Round62"],
+  ["Round63"],
+  ["Round64"],
+  ["Round65"]]
 const records = new Map(readFileSync('evidence/axioms.jsonl','utf8').trim().split(/\r?\n/).map(l=>{const x=JSON.parse(l);return [x.module,x]}))
 const count=[...records.values()].reduce((n,r)=>n+Object.keys(r.axioms).length,0)
 const doc=['# Lean declarations by round','',count+' names across '+records.size+' modules. Links point to the theorem statements. The last column gives the direct local imports at module level. See the [axiom ledger](evidence/axioms.jsonl) for the full per-name dependencies on axioms. R1 has no dedicated Lean module.','','| Round | Module | Named theorems | Local imports |','|---|---|---:|---|']

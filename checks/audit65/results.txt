@@ -1,0 +1,32 @@
+density.py
+h interval 71117768604534090651932697287106224757301267/55751862996326557853839295681620903764951040 1137884297672545450430923156593699596116820273/892029807941224925661428730905934460239216640 v ~ 0.6145575028167751
+gradient sum upper -3.814534559469995
+potential terms 116 |boundary| <= 1991.9042342079226
+leading minor 1 lower ~ 0.13761906670560076
+leading minor 2 lower ~ 0.14432537590428066
+leading minor 3 lower ~ 0.17893072913445016
+leading minor 4 lower ~ 0.2841230706481891
+leading minor 5 lower ~ 0.00613827761161353
+centre tail upper ~ 0.14604466541437866
+boundary upper [4.502657105454745, 4.502657105454745] window loss upper 2.8529135514790642
+fresh partition PASS {'direct': 459, 'multiplier': 2444, 'lambda=1': 425, 'excluded': 61, 'central': 17} leaves 3406 depth 61
+robust implication for F >= - 2129684373/35184372088832 multiplier <= 2
+PASS: robustness 0.00006 at multiplier 2; L/h - 2.86 <= N6(L) <= floor(L/h)
+
+moments.py
+inner weight -2 lower bound 443486757954249/137438953472000000
+inner weight -1 lower bound 4413085015588989/54975581388800000
+inner weight 0 lower bound 11385808279909503/27487790694400000
+inner weight 1 lower bound 4413085015588989/54975581388800000
+inner weight 2 lower bound 443486757954249/137438953472000000
+all seven weights, outer formulas and B passed
+odd 3 65
+odd 5 67
+odd 7 69
+odd 9 23
+PASS: odd checks 224 sixth-order supports 1028 distinct facet tests 44883
+
+square.py
+cover6 | selected 154 | polar identities 4368 | gain 1
+disjoint groups 154 singletons 154 excess 1943309375/2902613683115521545585605738496
+layer moments 29260 diagonal checks q=6..20

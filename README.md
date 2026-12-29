@@ -2,9 +2,23 @@
 
 **给定一种几何表示，哪些测量和设计依赖必须保留，才能在编辑之后仍然答对指定问题？**
 
-本仓库供独立审计使用，收录五十四轮 AI 辅助研究稿、Lean 4 源码和有限算例。论文均为工作稿，未认定首创性，未经过同行评审或工业验证。算例包括解析构造和由公开 CAD 数据派生的曲面记录。
+本仓库供独立审计使用，收录六十五轮 AI 辅助研究稿、Lean 4 源码和有限算例。论文均为工作稿，未认定首创性，未经过同行评审或工业验证。算例包括解析构造和由公开 CAD 数据派生的曲面记录。
 
 [第 31–38 轮导读](papers/Guide-31-38.zh.md) · [第 38 轮先例](papers/Prior-art-38.zh.md) · [第 24–30 轮导读](papers/Guide-24-30.zh.md) · [第 30 轮先例与复核](papers/Prior-art-30.zh.md) · [第 15–22 轮导读](papers/Guide-15-22.zh.md) · [第 1–14 轮导读与勘误](papers/GUIDE.zh.md) · [English audit guide](AUDIT.md) · [定理索引](DECLARATIONS.md) · [验证记录](evidence/axioms.jsonl)
+
+## 第 55–65 轮 · 全部固定次数的奇偶配对与六次最优密度
+
+[十一轮导读](papers/Guide-55-65.zh.md) · [第 65 轮短报](papers/Note-65.md) · [证明](papers/Research-65.md) · [独立复核和文献对照](papers/Prior-art-65.zh.md) · [独立程序](checks/audit65/README.md) · [适用边界](papers/Open-65.md)
+
+在指定的双三角 Bernstein 表上，提前购买一份标量读数清单，随后任意指定查询位置。各项误差独立有界，逐点解码不得放大最坏误差。固定第一轴次数 $p\ge2$ 并令第二轴次数 $q$ 增长，最少行数的首项为 $C_p(p+q)^{3/2}$。偶数次与后一阶奇数次共享首项常数。一般公式为可从两边逼近的变分表述。六、七次的常数约为 **3.283748382436**，任意非等距表的下界使用计算机辅助证明。
+
+有限双六次例中 169 行恰需 154 行，允许直接读母高度时只需 49 项。第 65 轮的九条 Lean 引理只覆盖部分推理。新增的复核程序从 58 项校正独立构造分割，另给出有限高斯窗口内点数的显式界。
+
+~~~sh
+python -B tools/replay.py 65
+python -B checks/audit65/density.py checks/r65/R65
+node tools/index.mjs
+~~~
 
 ## 第 51–54 轮 · 复杂曲面的接缝、全局有效性与稳定恢复
 
@@ -219,12 +233,23 @@ node checks/DecodeSections.mjs base 2.446,2.567,2.427,2.450,2.559,2.410
 | 52 | [全域分离与有限精度下的稳定恢复](papers/Research-52.md) · [重放](checks/r52/README-52.md) | 10 |
 | 53 | [不给空间逆的全点对覆盖与删行证书](papers/Research-53.md) · [重放](checks/r53/README-53.md) | 10 |
 | 54 | [保序重登记、受限修复与最少观测](papers/Research-54.md) · [重放](checks/r54/README-54.md) | 7 |
+| 55 | [锚点与共同修正代价](papers/Research-55.md) · [短报](papers/Note-55.md) · [核验](checks/r55/R55/Verify55.py) | 3 |
+| 56 | [局部可行与整环约束](papers/Research-56.md) · [短报](papers/Note-56.md) · [核验](checks/r56/R56/Verify56.py) | 3 |
+| 57 | [固定字节预算与复验](papers/Research-57.md) · [短报](papers/Note-57.md) · [核验](checks/r57/R57/Verify57.py) | 3 |
+| 58 | [控制网恢复的尺度](papers/Research-58.md) · [短报](papers/Note-58.md) · [核验](checks/r58/R58/Verify58.py) | 3 |
+| 59 | [有效维数与验收任务](papers/Research-59.md) · [短报](papers/Note-59.md) · [核验](checks/r59/R59/Verify59.py) | 4 |
+| 60 | [位置恢复与必要行](papers/Research-60.md) · [短报](papers/Note-60.md) · [核验](checks/r60/R60/Verify60.py) | 6 |
+| 61 | [二次的统一选行](papers/Research-61.md) · [短报](papers/Note-61.md) · [核验](checks/r61/R61/Verify61.py) | 7 |
+| 62 | [三次的错位支撑](papers/Research-62.md) · [短报](papers/Note-62.md) · [核验](checks/r62/R62/Verify62.py) | 6 |
+| 63 | [四次的首项改变](papers/Research-63.md) · [短报](papers/Note-63.md) · [核验](checks/r63/R63/Verify63.py) | 6 |
+| 64 | [五次共用内点](papers/Research-64.md) · [短报](papers/Note-64.md) · [核验](checks/r64/R64/Verify64.py) | 9 |
+| 65 | [一般配对与六次最优密度](papers/Research-65.md) · [短报](papers/Note-65.md) · [核验](checks/r65/R65/Verify65.py) | 9 |
 
-共 **109 份 Lean 源文件、891 条具名定理声明**，包含辅助引理和特例。按文件只计一次。各轮旧日志会重编部分依赖，不能相加。每条 Lean 声明只保证在其所列假设下的结论。完整的复杂度归约、连续模型与证书之间的对应仍有手证步骤。
+共 **120 份 Lean 主源文件、950 条具名定理声明**，包含辅助引理和特例。按文件只计一次。各轮旧日志会重编部分依赖，不能相加。每条 Lean 声明只保证在其所列假设下的结论。完整的复杂度归约、连续模型与证书之间的对应仍有手证步骤。
 
 ## 外部审计从哪里开始
 
-1. 先看 [AUDIT.md](AUDIT.md)、[第 51–54 轮导读](papers/Guide-51-54.zh.md) 和[第 54 轮复算说明](checks/r54/README-54.md)，选取一条可证伪的命题。
+1. 先看 [AUDIT.md](AUDIT.md)、[第 55–65 轮导读](papers/Guide-55-65.zh.md) 和[第 65 轮独立复算说明](checks/audit65/README.md)，选取一条可证伪的命题。
 2. 对照 [Lean 声明及位置](DECLARATIONS.md) 逐项检查量词、必要假设、手证和形式化之间的连接。
 3. 重点复核第八轮 §5.3 的中心高度漏项和第九轮 §6.4 的嵌套区间问题。保留了原说法与[勘误和手写补证](papers/GUIDE.zh.md)，欢迎检验补证是否充分。
 4. 下载 [交互示例](checks/Pairing-08.html) 后可离线打开。示例仅展示第八轮的精确初始采样模型。
@@ -241,7 +266,7 @@ python -B tools/check-recent.py
 python -B tools/replay.py
 ```
 
-第一项准备 Mathlib 缓存。第二项在新的输出目录逐个编译所有项目模块，检查公理并比对记录。第三项复核第 1–14 轮的存档算例。第四项在临时副本中检查第 15–23 轮的代表性证据。第五项用 Python 重放第 24–54 轮的主要计算，运行时间较长。可在命令末尾追加指定轮次。`--quick` 在有短版的轮次上生效。版本、替代命令和各轮验收范围见[复现说明](AUDIT.md)。
+第一项准备 Mathlib 缓存。第二项在新的输出目录逐个编译所有项目模块，检查公理并比对记录。第三项复核第 1–14 轮的存档算例。第四项在临时副本中检查第 15–23 轮的代表性证据。第五项用 Python 重放第 24–65 轮的主要计算，运行时间较长。可在命令末尾追加指定轮次。`--quick` 在有短版的轮次上生效。版本、替代命令和各轮验收范围见[复现说明](AUDIT.md)。
 
 ## 资料范围
 

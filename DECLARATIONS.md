@@ -1,6 +1,6 @@
 # Lean declarations by round
 
-891 names across 109 modules. Links point to the theorem statements. The last column gives the direct local imports at module level. See the [axiom ledger](evidence/axioms.jsonl) for the full per-name dependencies on axioms. R1 has no dedicated Lean module.
+950 names across 120 modules. Links point to the theorem statements. The last column gives the direct local imports at module level. See the [axiom ledger](evidence/axioms.jsonl) for the full per-name dependencies on axioms. R1 has no dedicated Lean module.
 
 | Round | Module | Named theorems | Local imports |
 |---|---|---:|---|
@@ -113,6 +113,17 @@
 | [52](papers/Research-52.md) | [Clearance52](#clearance52) | 10 | — |
 | [53](papers/Research-53.md) | [Atlas53](#atlas53) | 10 | — |
 | [54](papers/Research-54.md) | [Repair54](#repair54) | 7 | — |
+| [55](papers/Research-55.md) | [Round55](#round55) | 3 | — |
+| [56](papers/Research-56.md) | [Round56](#round56) | 3 | — |
+| [57](papers/Research-57.md) | [Round57](#round57) | 3 | — |
+| [58](papers/Research-58.md) | [Round58](#round58) | 3 | — |
+| [59](papers/Research-59.md) | [Round59](#round59) | 4 | — |
+| [60](papers/Research-60.md) | [Round60](#round60) | 6 | — |
+| [61](papers/Research-61.md) | [Round61](#round61) | 7 | — |
+| [62](papers/Research-62.md) | [Round62](#round62) | 6 | — |
+| [63](papers/Research-63.md) | [Round63](#round63) | 6 | — |
+| [64](papers/Research-64.md) | [Round64](#round64) | 9 | — |
+| [65](papers/Research-65.md) | [Round65](#round65) | 9 | — |
 
 ## Recovery
 
@@ -1549,3 +1560,117 @@
 - [`Repair54.twoSources`](proofs/Repair54.lean#L32)
 - [`Repair54.cut`](proofs/Repair54.lean#L36)
 - [`Repair54.telescope`](proofs/Repair54.lean#L44)
+
+## Round55
+
+[Source](proofs/Round55.lean) · [R55 manuscript](papers/Research-55.md)
+
+- [`Round55.reach`](proofs/Round55.lean#L7)
+- [`Round55.cost`](proofs/Round55.lean#L9)
+- [`Round55.margin`](proofs/Round55.lean#L12)
+
+## Round56
+
+[Source](proofs/Round56.lean) · [R56 manuscript](papers/Research-56.md)
+
+- [`Round56.four`](proofs/Round56.lean#L7)
+- [`Round56.locked`](proofs/Round56.lean#L10)
+- [`Round56.telescope`](proofs/Round56.lean#L13)
+
+## Round57
+
+[Source](proofs/Round57.lean) · [R57 manuscript](papers/Research-57.md)
+
+- [`Round57.sideErr`](proofs/Round57.lean#L7)
+- [`Round57.propagate`](proofs/Round57.lean#L9)
+- [`Round57.certificate`](proofs/Round57.lean#L12)
+
+## Round58
+
+[Source](proofs/Round58.lean) · [R58 manuscript](papers/Research-58.md)
+
+- [`Round58.exposed`](proofs/Round58.lean#L7)
+- [`Round58.strictLoss`](proofs/Round58.lean#L9)
+- [`Round58.gap`](proofs/Round58.lean#L11)
+
+## Round59
+
+[Source](proofs/Round59.lean) · [R59 manuscript](papers/Research-59.md)
+
+- [`Round59.opposite`](proofs/Round59.lean#L7)
+- [`Round59.grid`](proofs/Round59.lean#L9)
+- [`Round59.noise`](proofs/Round59.lean#L11)
+- [`Round59.site`](proofs/Round59.lean#L13)
+
+## Round60
+
+[Source](proofs/Round60.lean) · [R60 manuscript](papers/Research-60.md)
+
+- [`Round60.combine`](proofs/Round60.lean#L7)
+- [`Round60.same`](proofs/Round60.lean#L10)
+- [`Round60.flip`](proofs/Round60.lean#L13)
+- [`Round60.separate`](proofs/Round60.lean#L15)
+- [`Round60.angular`](proofs/Round60.lean#L17)
+- [`Round60.depth`](proofs/Round60.lean#L19)
+
+## Round61
+
+[Source](proofs/Round61.lean) · [R61 manuscript](papers/Research-61.md)
+
+- [`Round61.mass`](proofs/Round61.lean#L8)
+- [`Round61.gap_identity`](proofs/Round61.lean#L11)
+- [`Round61.gap_nonnegative`](proofs/Round61.lean#L15)
+- [`Round61.gap_violation`](proofs/Round61.lean#L24)
+- [`Round61.two_strips`](proofs/Round61.lean#L33)
+- [`Round61.midpoint`](proofs/Round61.lean#L35)
+- [`Round61.centered`](proofs/Round61.lean#L37)
+
+## Round62
+
+[Source](proofs/Round62.lean) · [R62 manuscript](papers/Research-62.md)
+
+- [`Round62.forward`](proofs/Round62.lean#L10)
+- [`Round62.backward`](proofs/Round62.lean#L15)
+- [`Round62.cross`](proofs/Round62.lean#L20)
+- [`Round62.splice`](proofs/Round62.lean#L29)
+- [`Round62.controls`](proofs/Round62.lean#L49)
+- [`Round62.tail`](proofs/Round62.lean#L53)
+
+## Round63
+
+[Source](proofs/Round63.lean) · [R63 manuscript](papers/Research-63.md)
+
+- [`Round63.exactGap`](proofs/Round63.lean#L10)
+- [`Round63.span`](proofs/Round63.lean#L16)
+- [`Round63.refSOS`](proofs/Round63.lean#L29)
+- [`Round63.coarseFloor`](proofs/Round63.lean#L35)
+- [`Round63.twoGaps`](proofs/Round63.lean#L42)
+- [`Round63.stencilExtreme`](proofs/Round63.lean#L49)
+
+## Round64
+
+[Source](proofs/Round64.lean) · [R64 manuscript](papers/Research-64.md)
+
+- [`Round64.liftMoment`](proofs/Round64.lean#L11)
+- [`Round64.endpointSign`](proofs/Round64.lean#L25)
+- [`Round64.centroid`](proofs/Round64.lean#L38)
+- [`Round64.shiftedBox`](proofs/Round64.lean#L49)
+- [`Round64.weightedBound`](proofs/Round64.lean#L60)
+- [`Round64.cutoff`](proofs/Round64.lean#L66)
+- [`Round64.centralLower`](proofs/Round64.lean#L75)
+- [`Round64.ratioBound`](proofs/Round64.lean#L84)
+- [`Round64.rayleigh`](proofs/Round64.lean#L89)
+
+## Round65
+
+[Source](proofs/Round65.lean) · [R65 manuscript](papers/Research-65.md)
+
+- [`Round65.hermite`](proofs/Round65.lean#L11)
+- [`Round65.slope`](proofs/Round65.lean#L19)
+- [`Round65.strictGrowth`](proofs/Round65.lean#L24)
+- [`Round65.outer`](proofs/Round65.lean#L30)
+- [`Round65.multiplier`](proofs/Round65.lean#L37)
+- [`Round65.absorb`](proofs/Round65.lean#L43)
+- [`Round65.telescope`](proofs/Round65.lean#L49)
+- [`Round65.period`](proofs/Round65.lean#L58)
+- [`Round65.conflict`](proofs/Round65.lean#L70)

@@ -1,0 +1,270 @@
+Python 3.12.16, NumPy 2.3.5
+python -B -E -X utf8 tools/replay.py 55 56 57 58 59 60 61 62 63 64 65
+
+R55 verifying manifest and running in a temporary copy
+[0, 11, 4] 1 [Fraction(0, 1), Fraction(1, 1), Fraction(1, 1)] 17
+[0, 12, 4] 0 [Fraction(0, 1), Fraction(0, 1), Fraction(0, 1)] 20
+[0, 12, 4] 1 [Fraction(0, 1), Fraction(1, 1), Fraction(1, 1)] 17
+[4, 7, 7] 1 [Fraction(4, 1), Fraction(5, 1), Fraction(4, 1)] 15
+[6, 6, 6] 0 [Fraction(6, 1), Fraction(6, 1), Fraction(6, 1)] 22
+[6, 6, 6] 1 [Fraction(5, 1), Fraction(6, 1), Fraction(4, 1)] 16
+[12, 12, 12] 0 [Fraction(4, 1), Fraction(4, 1), Fraction(4, 1)] 16
+[12, 12, 12] 1 [Fraction(3, 1), Fraction(4, 1), Fraction(4, 1)] 14
+[5, 7, 7] 0 [Fraction(5, 1), Fraction(5, 1), Fraction(5, 1)] 19
+[5, 7, 7] 1 [Fraction(4, 1), Fraction(5, 1), Fraction(4, 1)] 15
+PASS 55: 14 prices and feasibility decisions, positive rational wall identities
+R56 verifying manifest and running in a temporary copy
+negative cycle 0 -4
+negative cycle 1 -1/250
+closed 2 [Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1)]
+closed 3 [Fraction(0, 1), Fraction(1, 1), Fraction(2, 1), Fraction(3, 1)]
+closed 4 [Fraction(0, 1), Fraction(1, 1), Fraction(2, 1), Fraction(3, 1)]
+PASS 56
+R57 verifying manifest and running in a temporary copy
+4.97 pass pass
+4.99 pass pass
+4.995 pass open
+4.999 pass open
+4.9998 pass open
+5.0 open open
+5.0002 reject open
+5.001 reject open
+5.005 reject open
+5.01 reject reject
+5.03 reject reject
+64 records, fixed 6 adaptive 3
+R58 verifying manifest and running in a temporary copy
+2 4 rank 15 unique 49 C 37/10 forced 17 groups 2 extra 2 states 5 bounds 19 19 worst [6, 8]
+2 5 rank 18 unique 64 C 41/10 forced 8 groups 21 extra 10 states 154 bounds 18 18 worst [7, 8, 9, 10]
+3 3 rank 16 unique 49 C 2401/435 forced 18 groups 12 extra 3 states 31 bounds 21 21 worst [5, 10]
+2 4 rank 15 unique 49 C 41/10 forced 5 groups 31 extra 10 states 1319 bounds 15 15 worst []
+attained 65/16
+2 4 rank 15 unique 49 C 4 forced 7 groups 24 extra 10 states 198 bounds 17 17 worst []
+attained 127/32
+32 complete products and full witness images
+target 5 sat 17 supports 2 common 15
+target 10 sat 17 supports 2 common 15
+two-output union cardinalities [20, 20, 20, 20]
+blocked 20 by coordinate 3
+blocked 20 by coordinate 12
+blocked 20 by coordinate 12
+blocked 20 by coordinate 12
+PASS 58
+R59 verifying manifest and running in a temporary copy
+registered peak 6 control height 14706125/248832 um
+finite query family 604200978 before duplicate removal, loss 375/1024 0.3662109375
+6 ball 125 178 sphere 87 178
+12 ball 173 223 sphere 130 223
+24 ball 221 270 sphere 175 270
+60 ball 284 333 sphere 237 332
+120 ball 332 380 sphere 284 379
+PASS 59
+R60 verifying manifest and running in a temporary copy
+all triangular pieces [11, 11] identities 330
+groups [{0}, {1}, {3}, {4}, {5}, {6}, {7}, {9}, {11}, {13}, {15}, {17}, {18}, {19}, {20}, {21}, {23}, {24}, {2, 10}, {14, 22}] minimum gain 4101/4096
+7,5 needed at least 90 missing from original 72 46
+task addresses 39600 loss um 0.4976421868186539
+20-row wires 21 max nodes/depth 22 1
+box-sum p 1 [5.47322, 10.32278, 20.02243]
+box-sum p 2 [5.91452, 36.70135, 143.01151]
+box-sum p 3 [14.63866, 106.16168, 821.0379]
+box-sum p 4 [2.58764, 133.92165, 2043.93718]
+PASS 60
+R61 verifying manifest and running in a temporary copy
+opposite pairs 2 20 min excess 3/1024
+opposite pairs 3 28 min excess 45/262144
+opposite pairs 4 36 min excess 135/16777216
+opposite pairs 5 46 min excess 405/1073741824
+opposite pairs 6 56 min excess 1215/68719476736
+opposite pairs 7 66 min excess 3645/4398046511104
+base/fan 20 leaves 22 depth 5 rows 330 gain 1 1.0
+singles, groups, min, survivors 18 2 20 4
+blend2-1 20 leaves 22 depth 5 rows 330 gain 1 1.0
+all optimal fixed sets 2 intersection 18
+singles, groups, min, survivors 26 2 28 4
+blend3-1 28 leaves 38 depth 7 rows 798 gain 1 1.0
+blend3-2 28 leaves 38 depth 7 rows 798 gain 1 1.0
+blend3 28 leaves 38 depth 7 rows 798 gain 1 1.0
+all optimal fixed sets 3 intersection 26
+singles, groups, min, survivors 32 8 36 4
+blend4-1 36 leaves 52 depth 9 rows 1456 gain 1 1.0
+blend4-2 36 leaves 42 depth 9 rows 1176 gain 1 1.0
+blend4 36 leaves 47 depth 9 rows 1316 gain 1 1.0
+all optimal fixed sets 4 intersection 34
+singles, groups, min, survivors 22 28 27 4
+best101 27 leaves 83 depth 11 rows 1743 gain 330949/327680 1.0099761962890625
+relax 35 leaves 14 depth 5 rows 294 gain 101/100 1.01
+extra5 46 leaves 50 depth 9 rows 1800 gain 1 1.0
+extra6 56 leaves 11 depth 3 rows 495 gain 1 1.0
+extra7 66 leaves 11 depth 3 rows 605 gain 1 1.0
+q 3 forced 26 range (28, 32)
+q 4 forced 32 range (36, 41)
+q 5 forced 38 range (46, 52)
+q 6 forced 44 range (56, 63)
+q 7 forced 50 range (66, 74)
+q 8 forced 56 range (78, 87)
+q 16 forced 104 range (190, 207)
+q 64 forced 392 range (1292, 1357)
+q 256 forced 1544 range (9562, 9819)
+q 1024 forced 6152 range (73020, 74045)
+layer and alternating tests PASS
+57: 11 wires; 9 distinct triangle packets; 4.9998,5,5.0002 collide
+60: true at trigger 3197093/640000 decoder [Fraction(3201093, 640000), Fraction(3201093, 640000)] other true point 102749/20000
+mesh 21402 5418927447/983449600 5.510122173012221
+96 Gram tests + 7,5 PASS
+rational coverage and queries PASS
+R62 verifying manifest and running in a temporary copy
+README count 254 -> 252
+m 3 exact optimum 4 min supports 1
+m 4 exact optimum 5 min supports 1
+m 5 exact optimum 6 min supports 1
+m 6 exact optimum 6 min supports 1
+m 7 exact optimum 7 min supports 2
+m 8 exact optimum 7 min supports 1
+m 9 exact optimum 8 min supports 3
+m 10 exact optimum 8 min supports 1
+m 11 exact optimum 8 min supports 1
+m 12 exact optimum 9 min supports 8
+m 13 exact optimum 9 min supports 4
+all subset checks 32752 feasible 227
+3 selected 40 leaves 24 depth 4 identities 672
+3 disjoint groups 40 singleton groups 40 min excess 1/163840
+16-only omission: all others <=1, at target 163841/163840
+4 selected 54 leaves 11 depth 3 identities 396
+4 disjoint groups 54 singleton groups 52 min excess 1/10485760
+5 selected 66 leaves 11 depth 3 identities 495
+5 disjoint groups 66 singleton groups 62 min excess 1/671088640
+6 selected 80 leaves 12 depth 3 identities 660
+6 disjoint groups 80 singleton groups 72 min excess 1/42949672960
+7 selected 94 leaves 12 depth 3 identities 792
+7 disjoint groups 94 singleton groups 82 min excess 1/2748779069440
+PASS 62
+R63 verifying manifest and running in a temporary copy
+cubic recheck 3..128, exact four-weight comparisons 1426
+strict three-point identity 7310
+cubic but not quartic at 20, all triples insufficient at 9, tangency at 12 PASS
+m,opt,nopt,valid 4 5 1 1
+m,opt,nopt,valid 5 6 1 1
+m,opt,nopt,valid 6 7 1 1
+m,opt,nopt,valid 7 8 1 1
+m,opt,nopt,valid 8 8 1 2
+m,opt,nopt,valid 9 9 2 3
+m,opt,nopt,valid 10 9 1 5
+m,opt,nopt,valid 11 10 3 8
+m,opt,nopt,valid 12 10 1 13
+m,opt,nopt,valid 13 10 1 25
+m,opt,nopt,valid 14 11 5 46
+m,opt,nopt,valid 15 11 2 84
+m,opt,nopt,valid 16 11 1 187
+m,opt,nopt,valid 17 12 11 347
+m,opt,nopt,valid 18 12 4 633
+m,opt,nopt,valid 19 12 1 1177
+m,opt,nopt,valid 20 13 19 2209
+subsets after mandatory positions 16386
+integer lower, local upper, signs 100 22 33 640
+integer lower, local upper, signs 128 24 35 680
+integer lower, local upper, signs 256 32 45 880
+integer lower, local upper, signs 512 44 58 1140
+integer lower, local upper, signs 1000 60 75 1480
+integer lower, local upper, signs 4096 120 136 2700
+integer lower, local upper, signs 10000 184 203 4040
+integer lower, local upper, signs 100000 578 599 11960
+symmetric splice failure and local intervals PASS
+exact tensor inverse [[-2, 3200, 128, 792421466112], [-1, 3200, 0, 55469653622784], [0, 6400, 0, 1211979269505024], [1, 3200, 0, 55469653622784], [2, 3200, 128, 792421466112]]
+five-point box PASS 19200 coefficients
+4 selected 70 leaves 24 depth 4 identities 1080
+forced 70 smallest excess 1/1088391168
+id 10 1/12 1/96 169/168 9217/9216
+square PASS, clipped layers q=4..12, row symmetries, short and general decoder
+lower/upper for squares q=4..64 PASS, last ['64', '4761', '1624', '2215']
+universal schedule 300000 lower 998 read 3485
+universal schedule 300001 lower 998 read 3949
+universal schedule 1000000 lower 1818 read 4651
+universal schedule 10000000 lower 5740 read 8566
+universal schedule 100000000 lower 18142 read 20989
+PASS 63
+R64 verifying manifest and running in a temporary copy
+D1Q5 and centred lattice equations PASS
+unconstrained lift failed -1/512 zero sign test passed
+prefix extremal length, quartic negative -6098332409340633132118077123/80000000000000000000 quintic negative -144658592716296638150385969743712704097/80000000000000000000000000
+standalone quintic endpoint 23979, 23978 fails -206378019660841707712042713600/19959260564010878111970343
+Gram products, determinant, rational margins PASS
+exact tensor inverse [[-2, 3200, 128, 792421466112], [-1, 3200, 0, 55469653622784], [0, 6400, 0, 1211979269505024], [1, 3200, 0, 55469653622784], [2, 3200, 128, 792421466112]]
+five-point box PASS 19200 coefficients
+M / purchased / intersecting cells / signs as endpoints 300001 48406 662 [300002, 0, 300002]
+M / purchased / intersecting cells / signs as endpoints 500000 48703 966 [500001, 500001, 0]
+M / purchased / intersecting cells / signs as endpoints 1000000 49243 1511 [1000001, 0, 0]
+M / purchased / intersecting cells / signs as endpoints 10000000 53192 5464 [10000001, 0, 0]
+M / purchased / intersecting cells / signs as endpoints 100000000 65620 17892 [100000001, 100000001, 100000001]
+5 quartic / fifth / min count / valid 5 6 1 1
+6 quartic / fifth / min count / valid 6 7 1 1
+7 quartic / fifth / min count / valid 7 8 1 1
+8 quartic / fifth / min count / valid 8 9 1 1
+9 quartic / fifth / min count / valid 8 10 1 1
+10 quartic / fifth / min count / valid 9 10 1 2
+11 quartic / fifth / min count / valid 9 11 2 3
+12 quartic / fifth / min count / valid 10 11 1 5
+13 quartic / fifth / min count / valid 10 12 3 8
+14 quartic / fifth / min count / valid 10 12 1 13
+15 quartic / fifth / min count / valid 11 12 1 25
+16 quartic / fifth / min count / valid 11 13 5 46
+17 quartic / fifth / min count / valid 11 13 4 104
+18 quartic / fifth / min count / valid 12 13 1 191
+19 quartic / fifth / min count / valid 12 14 11 347
+20 quartic / fifth / min count / valid 12 14 5 641
+21 quartic / fifth / min count / valid 13 14 1 1201
+22 quartic / fifth / min count / valid 13 15 19 2209
+quintic supports 16387 independent quartic comparison 32770
+one-sided failure m=14 and centre compression failure m=18 PASS
+M+1 / lower / read / tests 100 21 33 2144
+M+1 / lower / read / tests 128 25 35 2288
+M+1 / lower / read / tests 256 33 45 3008
+M+1 / lower / read / tests 512 45 58 3944
+M+1 / lower / read / tests 1000 61 75 5168
+M+1 / lower / read / tests 4096 121 136 9560
+M+1 / lower / read / tests 10000 185 203 14384
+M+1 / lower / read / tests 100000 579 600 42968
+finite direct fifth-order intervals 183064 second pass 1720
+local gap at 4096 and 599 -> 600 strict extension PASS
+centroid search 4096 (68, 68) [0, 1970, 2023, 2076, 2129, 4096]
+centroid search 100000 (300, 300) [0, 49517, 49788, 50059, 50330, 100000]
+square intervals 5..64 PASS ['64', '4900', '1782', '2478']
+5 selected 108 leaves 26 depth 5 identities 1716
+forced 108 smallest excess 3125/2793222295650828288
+id 12 1/16 1/128 361/360 65539/65536
+square PASS, q=5..12 clipped layers, both decoders
+PASS 64
+R65 verifying manifest and running in a temporary copy
+Python 3.12.16 rational and integer checks
+SHA256 manifest entries 22
+BEGIN Hermite and exact stencils
+five-node calibration PASS
+Gaussian weight -2 Bernstein minimum 19433/6000000
+Gaussian weight -1 Bernstein minimum 96361/1200000
+Gaussian weight 0 Bernstein minimum 2982701/7200000
+Gaussian weight 1 Bernstein minimum 96361/1200000
+Gaussian weight 2 Bernstein minimum 19433/6000000
+period 2 negative phase 1 expectation upper (scaled, 1/1e6) -744981
+period 3 negative phase 0 expectation upper (scaled, 1/1e6) -465194
+Gaussian, Hermite and period checks PASS
+PASS Hermite and exact stencils 0.117 s
+BEGIN five-gap inequality [polar form, packed integers]
+packed integer second proof PASS 6813 [459, 2870, 61, 17]
+PASS five-gap inequality [polar form, packed integers] 14.111 s
+NumPy 2.3.5
+BEGIN five-gap inequality [power conversion, int64]
+centre: minors of A-.17I positive; cubic+ tail < .15; coefficient error < 3e-24
+PASS exact joint six-root bound, nodes 6813 depth 61 leaf types [459, 2870, 61, 17] max multiplier numerator 273929598
+PASS five-gap inequality [power conversion, int64] 2.804 s
+BEGIN small finite layers, full facets
+direct odd comparisons 224
+m, minimum, optimal sets, feasible sets [[6, 7, 1, 1], [7, 8, 1, 1], [8, 9, 1, 1], [9, 10, 1, 1], [10, 11, 1, 1], [11, 12, 1, 1], [12, 12, 1, 2], [13, 13, 2, 3], [14, 13, 1, 5], [15, 14, 3, 8], [16, 14, 1, 13], [17, 15, 4, 21], [18, 15, 6, 53], [19, 15, 2, 92], [20, 15, 1, 179]]
+PASS small finite layers, full facets 36.208 s
+BEGIN entire square and 154 distinct obstructions
+6 selected 154 leaves 48 depth 6 identities 4368
+forced 154 smallest excess 1943309375/2902613683115521545585605738496
+id 14 1/20 1/160 661/660 128003/128000 two heights verified
+square PASS
+PASS entire square and 154 distinct obstructions 63.331 s
+R65 Python PASS 116.852 s
+PASS full replay for rounds 55 56 57 58 59 60 61 62 63 64 65
