@@ -1,0 +1,26 @@
+A mm 1.0375 49 grid min um 0.0 off-grid um -0.24922310615887167
+A mm 1.0374 49 grid min um 0.1 off-grid um -0.149247103931772
+A mm 1.0372 49 grid min um 0.3 off-grid um 0.050704900522427286
+A=1.03720000000 mm separate, visited 73, depth 8 positive lower bound mm 3.958333333333333e-05
+A=1.03740000000 mm crossing, visited 24, depth 8 negative witness (mm) (0.49609375, 0.5, -9.915710142508942e-05)
+A=1.03725071449 mm separate, visited 153, depth 19 positive lower bound mm 4.109816708862351e-12
+A=1.03725071450 mm crossing, visited 112, depth 20 negative witness (mm) (0.4960145950317383, 0.4979991912841797, -1.002917633556662e-12)
+band um 10.0 s=.25 angle deg 2.17440463704006 jump 1/mm 30.375 maximum jump 32.0
+band um 5.0 s=.25 angle deg 4.342563916565492 jump 1/mm 121.5 maximum jump 128.0
+circle, tolerance um 5.0 free 32 rational midpoint 48
+circle, tolerance um 4.5 free 34 rational midpoint 52
+R50 chord/arc 0.9958927352435614 sag um 12.31165940486223 registered distance um 8.257340580924815
+R50 Eq.19 submatrix degrees 3 3 condition infinity 303 lower 20
+R50 Eq.19 submatrix degrees 7 5 condition infinity 301887 lower 792
+R50 Eq.19 submatrix degrees 10 10 condition infinity 2846312407 lower 184756
+original checker None {'G0': 28, 'G2': 9} {'method': 'positive-slabs', 'floor': Fraction(0, 1), 'roof': Fraction(1, 1), 'gap': Fraction(1, 1), 'embedded': True, 'outward': True, 'solid': True}
+original checker 83/80 {'G0': 28, 'G2': 9} {'method': 'nonneighbor-hit', 'faces': ['NE', 'floor'], 'xyz': (Fraction(1, 2), Fraction(1, 2), Fraction(83, 80)), 'pair': [[Fraction(1, 3), Fraction(1, 2)], [Fraction(3, 4), Fraction(3, 4)]], 'embedded': False, 'solid': False}
+original checker 5187/5000 {'G0': 28, 'G2': 9} {'method': 'slab-overlap', 'embedded': None, 'solid': None}
+original checker 2593/2500 {'G0': 28, 'G2': 9} {'method': 'slab-overlap', 'embedded': None, 'solid': None}
+PASS
+(3, 3) single 303 two 111 reduction ratio 2.72972972972973 worst rows [(0, 3), (3, 0)]
+(7, 5) single 301887 two 18943 reduction ratio 15.936599271498707 worst rows [(0, 5), (7, 0)]
+(10, 10) single 2846312407 two 127574017 reduction ratio 22.31106673547796 worst rows [(0, 10), (10, 0)]
+(3, 3) size (56, 16) defect < 1.9e-09 lower >= 4 upper <= 8 exact upper 167564758805/21474836442
+(7, 5) size (182, 48) defect < 3.8e-09 lower >= 20 upper <= 41 exact upper 1451935763025/35433480061
+(10, 10) size (462, 121) defect < 7.2e-09 lower >= 240 upper <= 508 exact upper 25166456984267456/49595060759417

@@ -2,6 +2,23 @@
 
 This is a collection of AI-assisted working papers. The manuscripts are in Chinese. Equations, Lean modules, named statements, and test programs are linked below. Please record the commit SHA before starting. A passing build verifies statements as encoded. It cannot establish that a formal hypothesis follows from a geometric construction, that a model is suitable for an application, or that a result is novel.
 
+## R51–54 audit priorities
+
+Begin with the [guide](papers/Guide-51-54.zh.md), [prior art](papers/Prior-art-54.zh.md), [R54 manuscript](papers/Research-54.md) and [open questions](papers/Open-54.md). All four rounds use synthetic fixtures. No private geometry is required or included.
+
+~~~sh
+python -B tools/replay.py 51 52 53 54
+node tools/index.mjs
+~~~
+
+Use Python 3.11+ and install NumPy for the R53 and R54 shell checks. We tested Python 3.12.16 and NumPy 2.3.5. These replays run in full even with --quick. The optional proposal searches also use SciPy. Preserve binary observations and exact coefficient strings. Record the Git SHA and do not use --record during review.
+
+1. Check R51's common tangent, orientation and regularity conditions before reducing the shape-operator test to a trace comparison. Distinguish design folds, periodic uses and unexpected intersections.
+2. For R52 separate the analytic clearance bound from the independent parameter-box certificate. Rebuild the forward matrices and check both primal and dual witnesses. Review what changes when a side wall follows a decoded edge.
+3. For R53 validate coverage at seams and vertices as well as within each chart. Check the counterexample against the exact published proposition and look for extra assumptions. The synthetic checker is specialized to two atlas types.
+4. For R54 distinguish arbitrary point matching from a common strictly increasing map. Reproduce the 72-row claim using an independent matrix expansion and a hitting-set algorithm with a different branching rule. Verify all 13 entries in the cost table. Check the constant-data-path argument only under the stated worst-case observation model.
+5. Report exactly which conclusions follow from the 38 new Lean declarations, which require paper proofs, and which are finite computations. A replay is not a proof of general CAD validity.
+
 ## R45–50 audit priorities
 
 Start with the [round guide](papers/Guide-45-50.zh.md), [R50 paper](papers/Research-50.md), [limitations](papers/Open-50.md), [prior work](papers/Prior-art-50.zh.md) and [new seam diagnostic](papers/Seam-50.zh.md). The six additions have 64 named Lean statements, with separate hand proofs and reproducible finite experiments. No CAD kernel, network or model download is needed for the Python replays.
@@ -103,7 +120,7 @@ python -B tools/check-recent.py
 python -B tools/replay.py
 ```
 
-- [Lean runner](tools/check-lean.mjs) builds the project modules in dependency order, with warnings as errors. Each invocation uses a fresh directory under `.lake/`. It checks the explicit `#print axioms` reports, allowing only `propext`, `Classical.choice` and `Quot.sound`, and compares the named dependencies and source hashes with [axioms.jsonl](evidence/axioms.jsonl). Expected total: 105 modules, 853 named declarations. Do not pass `--record` during review. That maintainer switch replaces the baseline.
+- [Lean runner](tools/check-lean.mjs) builds the project modules in dependency order, with warnings as errors. Each invocation uses a fresh directory under `.lake/`. It checks the explicit `#print axioms` reports, allowing only `propext`, `Classical.choice` and `Quot.sound`, and compares the named dependencies and source hashes with [axioms.jsonl](evidence/axioms.jsonl). Expected total: 109 modules, 891 named declarations. Do not pass `--record` during review. That maintainer switch replaces the baseline.
 - For an independent compilation path, use `lake build CadAudit`. After the build, an individual module can also be checked with `lake env lean -DwarningAsError=true proofs/CriticalTable.lean`. The standard build and the audit runner have separate project output directories.
 - The [declaration index](DECLARATIONS.md) locates every audited name. Inspect statement types, definitions, imports and assumptions in source. Historical [per-round logs](evidence/legacy/) overlap. Their different counts reflect different dependency closures.
 - [Example runner](tools/check-examples.mjs) checks thirteen JSONL suites, regenerates the R12 plan, the R14 proof data and scale example, and verifies both rational endpoints of the R13 edit threshold. It ignores runtime version strings and checks the R10 floating-point peak against the reported tolerance. Each file below can also be run with `node checks/<file>.mjs`. R9 checks satisfiability of finite encodings. The published costs are computed from the formulas, not independently optimized over arbitrary programs.
@@ -163,8 +180,8 @@ Record the commit, module or manuscript section, precise hypothesis, verdict and
 
 Round 1 was reconstructed from the original derivation. Rounds 2–38 retain their historical setting. Links, runner instructions and review notices have been adapted for this repository. The per-round PowerShell scripts used local toolchain layouts and were replaced by the portable runners above. The R9 program locates Z3 through an argument, environment variable or PATH. R11 accepts Z3_PATH, Z3 or PATH in that order. The original Lean sources are preserved. Bridge22 adds five statements and Width23 adds six. The R22 review fixes endpoint quantization and checks all 90 stored prices. The new R23 supplement documents the larger margin for control queries. R22 Test22 copies the Python dependencies without the two unused Lean files. Project-wide Lean verification runs separately. Citations link to the relevant external work rather than redistributing third-party papers.
 
-## Replaying R24–50
+## Replaying R24–54
 
-Run `python -B tools/replay.py 30 --quick` for a short check or `python -B tools/replay.py 27 28` for specific full suites. Without round numbers, the runner selects R24 through R50. This calls the archived Python entry points in temporary working directories with assertions enabled. It includes the full R29 search by default. For R24, it verifies archived paths and certificates without recomputing the optional floating-point location adviser. R25's optional candidate extraction also uses external numerical packages. The standard checks require no network. Run `node checks/r30/CheckView30.cjs` for the offline illustration's state tests.
+Run `python -B tools/replay.py 30 --quick` for a short check or `python -B tools/replay.py 27 28` for specific full suites. Without round numbers, the runner selects R24 through R54. This calls the archived Python entry points in temporary working directories with assertions enabled. It includes the full R29 search by default. For R24, it verifies archived paths and certificates without recomputing the optional floating-point location adviser. R25's optional candidate extraction also uses external numerical packages. The standard checks require no network. Run `node checks/r30/CheckView30.cjs` for the offline illustration's state tests.
 
 The per-round directories in [checks](checks/) retain isolated variants of the geometry libraries. R24–25 share a directory and use the corrected upstream R22 verifier. The small ZIP snapshots in R28–30 are inputs to integrity checks. Preserve their bytes and the original line endings of the listed frozen files. Publication edits adjust relative links, separate the Lean sources and remove local toolchain instructions and unrelated project comparisons. [Proof ledger](evidence/axioms.jsonl) and [declaration index](DECLARATIONS.md) cover every Lean module. R30 adds a public, standalone regression check of the boundary dependence after the archived run.

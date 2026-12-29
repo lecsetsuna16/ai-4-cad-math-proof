@@ -1,6 +1,6 @@
 # Lean declarations by round
 
-853 names across 105 modules. Links point to the theorem statements. The last column gives the direct local imports at module level. See the [axiom ledger](evidence/axioms.jsonl) for the full per-name dependencies on axioms. R1 has no dedicated Lean module.
+891 names across 109 modules. Links point to the theorem statements. The last column gives the direct local imports at module level. See the [axiom ledger](evidence/axioms.jsonl) for the full per-name dependencies on axioms. R1 has no dedicated Lean module.
 
 | Round | Module | Named theorems | Local imports |
 |---|---|---:|---|
@@ -109,6 +109,10 @@
 | [48](papers/Research-48.md) | [Basis48](#basis48) | 9 | — |
 | [49](papers/Research-49.md) | [Atlas49](#atlas49) | 8 | — |
 | [50](papers/Research-50.md) | [Trim50](#trim50) | 10 | — |
+| [51](papers/Research-51.md) | [Jets51](#jets51) | 11 | — |
+| [52](papers/Research-52.md) | [Clearance52](#clearance52) | 10 | — |
+| [53](papers/Research-53.md) | [Atlas53](#atlas53) | 10 | — |
+| [54](papers/Research-54.md) | [Repair54](#repair54) | 7 | — |
 
 ## Recovery
 
@@ -1487,3 +1491,61 @@
 - [`Trim50.nonempty`](proofs/Trim50.lean#L84)
 - [`Trim50.necessary`](proofs/Trim50.lean#L90)
 - [`Trim50.exactCount`](proofs/Trim50.lean#L99)
+
+## Jets51
+
+[Source](proofs/Jets51.lean) · [R51 manuscript](papers/Research-51.md)
+
+- [`Jets51.splitResidual`](proofs/Jets51.lean#L9)
+- [`Jets51.sharedDerivative`](proofs/Jets51.lean#L13)
+- [`Jets51.traceTest`](proofs/Jets51.lean#L18)
+- [`Jets51.pullback`](proofs/Jets51.lean#L24)
+- [`Jets51.orientation`](proofs/Jets51.lean#L30)
+- [`Jets51.normalQuotient`](proofs/Jets51.lean#L36)
+- [`Jets51.compose2`](proofs/Jets51.lean#L43)
+- [`Jets51.typedGap`](proofs/Jets51.lean#L51)
+- [`Jets51.noCommonBox`](proofs/Jets51.lean#L57)
+- [`Jets51.halfOpenGap`](proofs/Jets51.lean#L63)
+- [`Jets51.mixedBlind`](proofs/Jets51.lean#L69)
+
+## Clearance52
+
+[Source](proofs/Clearance52.lean) · [R52 manuscript](papers/Research-52.md)
+
+- [`Clearance52.radial`](proofs/Clearance52.lean#L9)
+- [`Clearance52.projected`](proofs/Clearance52.lean#L13)
+- [`Clearance52.nonneighbor`](proofs/Clearance52.lean#L16)
+- [`Clearance52.displacedPair`](proofs/Clearance52.lean#L26)
+- [`Clearance52.edgeBand`](proofs/Clearance52.lean#L30)
+- [`Clearance52.graphLift`](proofs/Clearance52.lean#L42)
+- [`Clearance52.ambient`](proofs/Clearance52.lean#L45)
+- [`Clearance52.correctedRow`](proofs/Clearance52.lean#L51)
+- [`Clearance52.zeroReport`](proofs/Clearance52.lean#L55)
+- [`Clearance52.mirandaBox`](proofs/Clearance52.lean#L57)
+
+## Atlas53
+
+[Source](proofs/Atlas53.lean) · [R53 manuscript](papers/Research-53.md)
+
+- [`Atlas53.orientedDrop`](proofs/Atlas53.lean#L8)
+- [`Atlas53.tubeArc`](proofs/Atlas53.lean#L12)
+- [`Atlas53.bridge`](proofs/Atlas53.lean#L16)
+- [`Atlas53.radialStep`](proofs/Atlas53.lean#L28)
+- [`Atlas53.blendCross`](proofs/Atlas53.lean#L32)
+- [`Atlas53.quotientBound`](proofs/Atlas53.lean#L36)
+- [`Atlas53.forcedRow`](proofs/Atlas53.lean#L42)
+- [`Atlas53.twoLevel`](proofs/Atlas53.lean#L45)
+- [`Atlas53.splitDistance`](proofs/Atlas53.lean#L51)
+- [`Atlas53.distanceTransfer`](proofs/Atlas53.lean#L59)
+
+## Repair54
+
+[Source](proofs/Repair54.lean) · [R54 manuscript](papers/Research-54.md)
+
+- [`Repair54.station`](proofs/Repair54.lean#L9)
+- [`Repair54.radial`](proofs/Repair54.lean#L17)
+- [`Repair54.mix`](proofs/Repair54.lean#L22)
+- [`Repair54.splitSide`](proofs/Repair54.lean#L28)
+- [`Repair54.twoSources`](proofs/Repair54.lean#L32)
+- [`Repair54.cut`](proofs/Repair54.lean#L36)
+- [`Repair54.telescope`](proofs/Repair54.lean#L44)

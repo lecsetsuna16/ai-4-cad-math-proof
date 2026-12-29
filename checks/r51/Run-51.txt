@@ -1,0 +1,47 @@
+Python 3.12.16
+k=1, G0 only. slope 243/6400 normal angle (deg) 2.17440463704006
+k=2, G1 only. transverse normal curvature jump (1/mm) 243/8
+k=3, G2 control, all derivatives through second order vanish along seam.
+PASS: all three pass the same three sample-point tests.
+20 sides; ratio 0.995892735244; max error 12.311659405 um
+Test point (0.994,0) mm: inside original circular hole, outside polygonal hole.
+32 sides; ratio 0.998394393036; max error 4.815273328 um
+33 sides; ratio 0.998490184733; max error 4.528077427 um
+40 sides; ratio 0.998972233249; max error 3.082666267 um
+PASS. The 0.196632 um addend is an illustrative model-error allowance only.
+PASS: radical and independent alternating series for circle. Counts with/without allowance: [32, 33, 71, 79, 158, 1211]
+PASS: pointwise and first-derivative tubes, rank minors, 5+4 disjoint balls.
+PASS: R49 exact inputs, both triangle orientations, insertion, rounding, 192 local bounds.
+PASS: shared seam (3 intervals, 20 exact tests each), mismatch and all dyadic descendants.
+PASS: nine spatial polyline budgets (independent derivative difference nets).
+PASS: 30 trim trees, 11577 segments, certified lower counts and 4 exact label flips.
+prior regression seconds 15.349
+nominal {'method': 'positive-slabs', 'floor': Fraction(0, 1), 'roof': Fraction(1, 1), 'gap': Fraction(1, 1), 'embedded': True, 'outward': True, 'solid': True} Counter({'G0': 28, 'G2': 9})
+response strata [('0', 'rad3', 'SE', 0), ('1', 'rad3', 'NE', 0), ('2', 'rad3', 'SE', 1), ('3', 'rad3', 'NE', 1), ('4', 'rad3', 'SE', 2), ('5', 'rad3', 'NE', 2)]
+defect 0 [9.9999999e-05, 0.000100000001]
+defect 1 [0.03959811544, 0.039598115441]
+defect 2 [0.494976443007, 0.494976443008]
+prefix tree 8 11
+wall seconds 30.391
+Bands51.json 15829 95b3c50c977c246e035ae8a7a095b2416ab257c707060529e6c79e3b8634b116
+Costs51.json 58702 04595ed584866a1280f29da05d384836a868d44c4b24111d17b39112d6e0b2b3
+Defects51.json 15203 5dacd1d2912353b0ae056c2e640e982c660355b31f489e237ed4b222c1ed0fe5
+Layers51.json 1495 da569a333de4dcf91f0426dcb1b6d8313558ee7917b787d58bcdbd580486eade
+Legacy51.json 5257 af06e01c10bc8562a1f2c379122324f591ea4a734129ad424fdc009a128d807b
+Mutations51.json 10538 f15c985e019e06ab24e596b6606540e0f6aff3f103ee1cc5a9d80e18443e0825
+Network51.json 28316 4472dc22c939fd54452dba58c11ba0405fd892100d211d83be0807bfcd540463
+Proof51.json 9444 7c194acb680eb1307519dc2325a6c69e765b207fda3638eb3df40ea45f182b4d
+Rounding51.json 28660 036fa442dbec1751b1ce121f015b857aa0ea4e9bff961d57b90ca5f2b8cfab81
+Tolerance51.json 1765 dd70d0318e5672fc0f91c824c9994ffa5e437d4ac81bb792fe353c852c08949d
+Vertex51.json 4874 fb5a28e487ce141e5d440149ef29a7316ef0fcb222c3e8742de95b36c65845f7
+source identities + oriented links + shared uses PASS 44 intervals
+six response columns + crossing witness + double fan PASS
+0 location 0.7142857142857143 range 9.9999999e-05 0.000100000001
+1 location 0.7140409670293318 range 0.03959811544 0.039598115441
+2 location 0.7140409670293318 range 0.494976443007 0.494976443008
+all six bands and rounded control nets PASS
+mixed term and exact 3/22 trim threshold PASS
+halfopen 86 leaf certificates + lower tapes PASS 8
+closed_overlap 550 leaf certificates + lower tapes PASS 11
+Independent exact checks PASS, seconds 4.445
+R51 full replay PASS. seconds 51.05

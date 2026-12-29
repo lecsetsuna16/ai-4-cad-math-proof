@@ -1,0 +1,53 @@
+Python 3.12.16 NumPy 2.3.5
+center cross 0 0 -66/5
+number of positive coefficients 16 minimum 46572009/8750000
+common point -6 0 0 normals 33/20 33/20 -528/5 and -33/20 33/20 -528/5
+at most one preimage on the spatial boundary for each double image
+PASS
+degree 3 3 rows 56 unique 49 max control 16
+degree 7 5 rows 182 unique 169 max control 48
+degree 10 10 rows 462 unique 441 max control 121
+restricted 3.995785536140276 0.23616938683910257 97.54322892771945
+depth3 7.004668718742223 0.41885752179394237 91.52546256251556
+direct blossom 9/100 25 2584 2565 0
+6865 {'axis': 1513, 'tilt': 1071, 'trim': 2565} 0.09000374387254273
+mother16 1104 7.498604910714286e-06 0.038147265970546476
+half16 1104 0.6126251220703125 None
+half24 1488 0.0017837285995483398 45.39306690892341
+both16 4186 7.853592305764323e-05 1.0634003761602284
+merge16 3887 7.853592305764323e-05 1.0634003761602284
+pick16 2208 7.853592487663263e-05 1.0634003761602284
+pick22 2784 1.8109670366227094e-06 0.016612155246057077
+pick24 2976 4.0521585365890393e-07 0.004153030168206633
+cover 5 1296 128 Counter({'sep': 1040, 'corner': 96, 'edge': 80, 'split': 48, 'self': 32}) Counter({1: 48}) first []
+cover 6 22488 1940 Counter({'sep': 18161, 'split': 1433, 'bridge': 1089, 'corner': 798, 'edge': 703, 'self': 304}) Counter({4: 614, 2: 361, 8: 238, 1: 136, 16: 82, 32: 2}) first []
+cover 6 57800 7956 Counter({'sep': 51932, 'split': 3640, 'corner': 798, 'edge': 703, 'miss': 423, 'self': 304}) Counter({16: 860, 4: 764, 32: 761, 8: 758, 2: 361, 1: 136}) first [((16, 59, 64), (16, 64, 64))]
+original outward 0 1 56 elapsed 15.67
+cover 7 53428 2824 Counter({'sep': 43947, 'split': 3405, 'bridge': 2666, 'corner': 1460, 'edge': 1340, 'self': 610}) Counter({4: 1748, 2: 803, 8: 539, 16: 167, 1: 136, 32: 12}) first []
+half16 outward 0 1 112 elapsed 19.75
+cover 7 52304 2696 Counter({'sep': 42905, 'split': 3334, 'bridge': 2673, 'corner': 1456, 'edge': 1332, 'self': 604}) Counter({4: 1718, 2: 798, 8: 515, 16: 158, 1: 136, 32: 9}) first []
+pick16 outward 0 1 112 elapsed 22.85
+cover 7 52304 2696 Counter({'sep': 42905, 'split': 3334, 'bridge': 2673, 'corner': 1456, 'edge': 1332, 'self': 604}) Counter({4: 1718, 2: 798, 8: 515, 16: 158, 1: 136, 32: 9}) first []
+mother16 outward 0 1 112 elapsed 25.76
+baseline53.json 10654 d0d0972b0e0ff4cb85cc0b9ad98417cc41db32f4a3ea9079d3a9bec4c2ddaa6c
+Cost53.json 1944 9539ae8e43f6a3de2fc9c82f82e2e77423469ac37b0051c8085fe54ab3cb17c3
+Grid53.json 9495 fb4c27e9cd916dbed212a86543e574831d70525fbaa676eea87dec259690ce46
+half1653.json 283935 d9bdc3654ce3045ad2a5c3839c9128d45f24c993f87a7b0df82103841a2e13c7
+mother16.bin 1104 14e675958da92786bdf4711d815be20938a367ba9ab83ae44fb9b9f93b45b49f
+mother1653.json 282560 b171297668225ccd2fb6e4857fd9a25bbf00bac81a197b3a032501554ee4e30d
+Normal53.json 915 d80b258faf61256102481416bfe8f7f7efec423a6352fa9aea5489ff8809adc0
+original53.json 134838 924559d2f888fe1483440c466594dec2ede97a39c21908bff9492320baa3e276
+pick16.bin 2208 c8d9e53b879929a291115da68b87fae338e1583fbf7bb61104741aadefbfcf2b
+pick1653.json 282604 741de71f887ef5718a129a33384f98839e8f46f240bf33faf07d0aa860405673
+Pick53.json 83876 a4ac1873c04ff4eedf059a92f912d42e10c8d221a57d76155eaebb5cf7485cdb
+Regression53.json 10289 762c98be73fcb50773d039bbf05fe9c938165360652b740c9e66b5d9c1ca3a4f
+pair product + outside ray OK Counter({'sep': 1040, 'corner': 96, 'edge': 80, 'split': 48, 'self': 32})
+pair product + outside ray OK Counter({'sep': 18161, 'split': 1433, 'bridge': 1089, 'corner': 798, 'edge': 703, 'self': 304})
+pair product + outside ray OK Counter({'sep': 43947, 'split': 3405, 'bridge': 2666, 'corner': 1460, 'edge': 1340, 'self': 610})
+pair product + outside ray OK Counter({'sep': 42905, 'split': 3334, 'bridge': 2673, 'corner': 1456, 'edge': 1332, 'self': 604})
+pair product + outside ray OK Counter({'sep': 42905, 'split': 3334, 'bridge': 2673, 'corner': 1456, 'edge': 1332, 'self': 604})
+standalone verifier PASS 15.101
+cover 7 53428 2824 Counter({'sep': 43947, 'split': 3405, 'bridge': 2666, 'corner': 1460, 'edge': 1340, 'self': 610}) Counter({4: 1748, 2: 803, 8: 539, 16: 167, 1: 136, 32: 12}) first []
+embedded outward
+stripped-input replay: no original cap net, no generator, no analytic inverse PASS
+R53 extracted reproducibility PASS 47.959

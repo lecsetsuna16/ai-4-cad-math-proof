@@ -2,9 +2,23 @@
 
 **给定一种几何表示，哪些测量和设计依赖必须保留，才能在编辑之后仍然答对指定问题？**
 
-本仓库供独立审计使用，收录五十轮 AI 辅助研究稿、Lean 4 源码和有限算例。论文均为工作稿，未认定首创性，未经过同行评审或工业验证。算例包括解析构造和由公开 CAD 数据派生的曲面记录。
+本仓库供独立审计使用，收录五十四轮 AI 辅助研究稿、Lean 4 源码和有限算例。论文均为工作稿，未认定首创性，未经过同行评审或工业验证。算例包括解析构造和由公开 CAD 数据派生的曲面记录。
 
 [第 31–38 轮导读](papers/Guide-31-38.zh.md) · [第 38 轮先例](papers/Prior-art-38.zh.md) · [第 24–30 轮导读](papers/Guide-24-30.zh.md) · [第 30 轮先例与复核](papers/Prior-art-30.zh.md) · [第 15–22 轮导读](papers/Guide-15-22.zh.md) · [第 1–14 轮导读与勘误](papers/GUIDE.zh.md) · [English audit guide](AUDIT.md) · [定理索引](DECLARATIONS.md) · [验证记录](evidence/axioms.jsonl)
+
+## 第 51–54 轮 · 复杂曲面的接缝、全局有效性与稳定恢复
+
+[四轮导读](papers/Guide-51-54.zh.md) · [第 54 轮研究稿](papers/Research-54.md) · [已有研究对照](papers/Prior-art-54.zh.md) · [13 组精确结果](checks/r54/evidence/fees.csv) · [独立复核](checks/r54/README-54.md)
+
+同一条空间边可以对应不同的面内轨迹。给定两侧曲面，如何区分走速不一致、必须重画的轨迹，以及即使重画也达不到的误差要求？几何部分从整条缝的导数推进到整壳点对覆盖。稳定恢复部分证明，在七五次矩形网的指定双三角读数中，保留完整表的最优最坏误差放大恰需 **72 行**。若母网可直读，只需 48 行。所有新测试均为合成算例。
+
+~~~sh
+python -B tools/replay.py 54
+python -B tools/replay.py 51 52 53 54
+node tools/index.mjs
+~~~
+
+第 53、54 轮的整壳复验需要 NumPy。四轮合计新增 38 条 Lean 声明，均为局部引理。手证、程序验证和形式化范围见各轮文末。
 
 ## 第 50 轮 · 修剪面接近到多少，才能共用验收结论？
 
@@ -201,19 +215,23 @@ node checks/DecodeSections.mjs base 2.446,2.567,2.427,2.450,2.559,2.410
 | 48 | [可逆坐标系与最坏读取系数](papers/Research-48.md) · [重放](checks/r48/README-48.md) | 9 |
 | 49 | [带孔曲面的整面还原与误差包络](papers/Research-49.md) · [重放](checks/r49/README-49.md) | 8 |
 | 50 | [精确底网、修剪误差与共享边](papers/Research-50.md) · [重放](checks/r50/README-50.md) | 10 |
+| 51 | [共享拓扑、整边导数与闭壳反例](papers/Research-51.md) · [重放](checks/r51/README-51.md) | 11 |
+| 52 | [全域分离与有限精度下的稳定恢复](papers/Research-52.md) · [重放](checks/r52/README-52.md) | 10 |
+| 53 | [不给空间逆的全点对覆盖与删行证书](papers/Research-53.md) · [重放](checks/r53/README-53.md) | 10 |
+| 54 | [保序重登记、受限修复与最少观测](papers/Research-54.md) · [重放](checks/r54/README-54.md) | 7 |
 
-共 **105 份 Lean 源文件、853 条具名定理声明**，包含辅助引理和特例。按文件只计一次。各轮旧日志会重编部分依赖，不能相加。每条 Lean 声明只保证在其所列假设下的结论。完整的复杂度归约、连续模型与证书之间的对应仍有手证步骤。
+共 **109 份 Lean 源文件、891 条具名定理声明**，包含辅助引理和特例。按文件只计一次。各轮旧日志会重编部分依赖，不能相加。每条 Lean 声明只保证在其所列假设下的结论。完整的复杂度归约、连续模型与证书之间的对应仍有手证步骤。
 
 ## 外部审计从哪里开始
 
-1. 先看 [AUDIT.md](AUDIT.md)、[第 45–50 轮导读](papers/Guide-45-50.zh.md) 和[第 50 轮复算说明](checks/r50/README-50.md)，选取一条可证伪的命题。
+1. 先看 [AUDIT.md](AUDIT.md)、[第 51–54 轮导读](papers/Guide-51-54.zh.md) 和[第 54 轮复算说明](checks/r54/README-54.md)，选取一条可证伪的命题。
 2. 对照 [Lean 声明及位置](DECLARATIONS.md) 逐项检查量词、必要假设、手证和形式化之间的连接。
 3. 重点复核第八轮 §5.3 的中心高度漏项和第九轮 §6.4 的嵌套区间问题。保留了原说法与[勘误和手写补证](papers/GUIDE.zh.md)，欢迎检验补证是否充分。
 4. 下载 [交互示例](checks/Pairing-08.html) 后可离线打开。示例仅展示第八轮的精确初始采样模型。
 
 ## 复现
 
-全量核验需要 Lean 4.24.0、Git、Node.js 22+、Python 3.11+ 和 Z3。Lean 工具链由 elan 选择，Mathlib 与传递依赖锁定在 [lake-manifest.json](lake-manifest.json)。首次准备需联网取得公开依赖。请在仓库根目录执行。
+全量核验需要 Lean 4.24.0、Git、Node.js 22+、Python 3.11+、NumPy 和 Z3。Lean 工具链由 elan 选择，Mathlib 与传递依赖锁定在 [lake-manifest.json](lake-manifest.json)。首次准备需联网取得公开依赖。请在仓库根目录执行。
 
 ```sh
 lake exe cache get
@@ -223,7 +241,7 @@ python -B tools/check-recent.py
 python -B tools/replay.py
 ```
 
-第一项准备 Mathlib 缓存。第二项在新的输出目录逐个编译所有项目模块，检查公理并比对记录。第三项复核第 1–14 轮的存档算例。第四项在临时副本中检查第 15–23 轮的代表性证据。第五项用 Python 标准库从头重放第 24–50 轮的主要计算，运行时间较长。可在命令末尾追加指定轮次。`--quick` 在有短版的轮次上生效。版本、替代命令和各轮验收范围见[复现说明](AUDIT.md)。
+第一项准备 Mathlib 缓存。第二项在新的输出目录逐个编译所有项目模块，检查公理并比对记录。第三项复核第 1–14 轮的存档算例。第四项在临时副本中检查第 15–23 轮的代表性证据。第五项用 Python 重放第 24–54 轮的主要计算，运行时间较长。可在命令末尾追加指定轮次。`--quick` 在有短版的轮次上生效。版本、替代命令和各轮验收范围见[复现说明](AUDIT.md)。
 
 ## 资料范围
 

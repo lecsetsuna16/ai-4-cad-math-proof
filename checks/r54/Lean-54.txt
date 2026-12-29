@@ -1,0 +1,11 @@
+Lean (version 4.24.0, x86_64-w64-windows-gnu, commit 797c613eb9b6d4ec95db23e3e00af9ac6657f24b, Release)
+Mathlib v4.24.0 f897ebcf72cd16f89ab4577d0c826cd14afaafc7
+Repair54.lean SHA256 C5C18D7DBCD72927AF3F57A4A7A05A5154CDEE6336DD52990899579600A1F124
+'Repair54.station' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Repair54.radial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Repair54.mix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Repair54.splitSide' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Repair54.twoSources' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Repair54.cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Repair54.telescope' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS Repair54.lean | Lean exit 0 | 7 theorems | 7 axiom reports
