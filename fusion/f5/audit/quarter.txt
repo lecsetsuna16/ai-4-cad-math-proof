@@ -1,0 +1,3 @@
+ring degree (5, 20) old 576 new 504 exact, positive, 4 homogeneous C1 seams PASS
+eccentric degree (5, 20) old 576 new 504 exact, positive, 4 homogeneous C1 seams PASS
+center degree (6, 24) old 784 new 700 exact, positive, 4 homogeneous C1 seams PASS

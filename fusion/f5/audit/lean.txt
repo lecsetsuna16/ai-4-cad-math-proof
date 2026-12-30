@@ -1,0 +1,8 @@
+'FusionFive.circle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FusionFive.angle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FusionFive.gauge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FusionFive.jet_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FusionFive.cusp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FusionFive.positive_direction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FusionFive.lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FusionFive.monotonicity' depends on axioms: [propext, Classical.choice, Quot.sound]

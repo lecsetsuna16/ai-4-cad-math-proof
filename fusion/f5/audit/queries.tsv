@@ -1,0 +1,68 @@
+group	index	method	query
+A	1	web	"untrimming" tangency "singular" parameterization zero angle impossible trimmed NURBS surfaces regular patches tangent knot line regularity polynomial CAD
+A	2	web	"untrimmed" "tangent" "knot lines" parametrization trimmed B-spline surfaces degenerate quadrangular domains zero angle singularity tangent trimming curve exact construction Elber
+A	3	web	quadrangulation "zero angle" "singularity" regular parameterization curved cusp transfinite interpolation tensor product untrimming trimmed surfaces patch decomposition
+A	4	web	"regular parameterization" "cusp" planar domain quadrilateral Bezier patches singular points tangent boundary curve CAD regular patch impossibility zero interior angle
+A	5	web	NURBS trimmed surfaces converting "singularities" "tangential" quadrilateral domain degenerate untrimmed NURBS singular vertices G1 trimmed B-rep tangent edge patches
+A	6	web	tangential intersection trimmed isogeometric "knot lines" "irregular" decomposition tangent trimming curves cut cells singular parametric maps edge vertex trimming Duffy cusps
+A	7	web	analytic surface patches impossibility nonvanishing jacobian reparametrization algebraic singularity tangent cone trimmed surface regular rational patch NURBS cusp stratification
+B	1	web	NURBS exact annulus eccentric circles rational parametrization annular domain ruled surfaces parameterization isogeometric analysis non concentric circles
+B	2	web	"eccentric annulus" exact NURBS "parameterization" ruled surface mesh generation isogeometric analysis nonconcentric circular hole four patches
+B	3	web	"annulus" "NURBS" exact four patches C1 smooth rational parametrization circle isogeometric analysis NURBS geometry G1 periodic homogeneous coordinates
+B	4	web	rational Bezier circle C1 parametrization full circle exact quadratic G1 NURBS homogeneous derivatives reparameterize endpoint speed 4 patches
+B	5	web	"Untrimming" NURBS exact parameterization surfaces with holes quadrilateral decomposition composition regular trimmed NURBS CAD Massarwi conversion
+B	6	web	exact ruled patch quadrilateral annulus planar domain B-spline boundary mapping Hermite interpolation non singular parameterization rational NURBS isogeometric multi patch holes inner outer boundary
+B	7	web	isogeometric analysis ruled patches invertible mapping planar multiply connected domains boundaries trimmed geometries untrimming analysis suitable NURBS geometry escaping degeneracies
+C	1	web	NURBS B-spline transformation truncated power basis conversion de Boor exact polynomial tensor products divided differences knots multiplicities rational spline automatic extraction
+C	2	web	"Bézier extraction" arbitrary NURBS control net exact matrix rational Borden Hughes knot insertion Bernstein span
+C	3	web	spline truncated power basis tensor product polynomial jumps derivative coefficients B-splines Curry Schoenberg truncated powers crossing B-spline knots representation
+C	4	web	rational B-splines geometric continuity remove redundant knots cross multiplication homogeneous exact rational curves weights continuity identical rational splines higher smoothness
+C	5	web	Bézier rational surfaces higher order parametric continuity conditions polynomial cross multiplication syzygy same geometry Ck homogeneous denominator detection of smoothness
+C	6	web	topology preserving approximation rational Bezier curve control polygon isotopy chord error bound convex hull topology planar curves trimming loops
+C	7	web	trimmed isogeometric curves cut cells exact intersections Bezier clipping Bernstein topology preservation rational error bound trimmed NURBS tessellation approximation
+D	1	web	"zero angle" "parametrization" cusp domain "isogeometric" singular mappings multipatch zero internal angles isogeometric geometries singularities
+D	2	web	"zero angle" "quadrilateral" parameterization spline corner singular planar domain quadrilateral touching holes trimmed boundaries cusp mesh jacobian
+D	3	web	planar domains with cusps interior cone condition non Lipschitz cusp bi Lipschitz mapping squares tangential domains finite union regular maps FEM
+D	4	web	"singular" "cusp" "isogeometric analysis" degenerate parameterization collapsed edge cuspidal domains parametric mappings singularities quadrilateral
+D	5	web	"singular parameterizations" "untrimming" B spline treatment near tangencies regularity trimmed domains zero angle singular points software
+D	6	web	"regular" "quadrangulation" "trimming" parametric domain angle trimming curves rational self-intersecting tangent Elber van Sosin untrimming singularities non tangential incident boundaries
+D	7	web	tangent cone finite unions subanalytic analytic map regular patch corner rank obstruction analytic continuation trimmed NURBS algebraic constraints acute angles trimming arcs
+E	1	arXiv literature	"untrimming" holes degenerate singular parametrization trimmed geometry regular patches quadrilateral Bezier tangent knot lines
+E	2	arXiv literature	rational NURBS contact order jump across rational Bézier B-spline knots multiplicity knot removal cross multiplication W N continuity smoothness
+E	3	arXiv literature	"annulus" exact "NURBS" "four patches" eccentric rational boundary fitted parametrization circles ruled blending
+E	4	arXiv literature	shape regular mesh near tangential contact curved domain cusp zero angle non degenerate element cusp conditions isogeometric B-splines singular parameterizations
+E	5	arXiv literature	cone condition finite union curved patches with cusps Lipschitz boundaries cusp semialgebraic desingularization regular parameterization
+E	6	arXiv literature	uniform error bound isogeometric analysis trim curves topology preserving approximation trimmed surfaces with holes watertight
+F	1	web	"cusps" "quadrangulation" singular parameterization trimmed surfaces isogeometric exact splitting interior angle unavoidable jacobian corner tangent singular patches
+F	2	web	"Robust trimmed multipatch IGA with singular maps" tangential boundary cusp mapping singular Jacobian curve trim Hladky
+F	3	web	"singular" "trimmed" "tangency" decomposition trimmed patches parameterizations isogeometric analysis exact trimmed elements tangency of knot line to hole boundary parametrization
+F	4	web	"singular" "quadrilateral" "parameterization" curved domain "cusps" regular quadrilateral map corners rational Bezier parameterization IGA
+F	5	web	"rational" annulus "four" parametrization "C1" annular patch homogeneous reparameterization multi-patch geometry isogeometric circle continuous homogeneous rational splines periodic
+F	6	web	"rational continuity" "knot" Hohmeyer Barsky geometric parametric projection multiple representations removable rational spline basis order
+F	7	web	Bézier NURBS arc-length parameterization exact circle C1 Bernstein higher degree parameter speed uniform derivative endpoint periodic curve piecewise rational curves Piegl Tiller
+G	1	web	"裁剪曲面" "奇异" 无裁剪 四边形 分片 孔洞 结点线 相切 参数化 雅可比 退化 重参数化
+G	2	web	"修剪曲面" 张量积 NURBS 精确 转换 节点线 相切 奇异点 分解 四边化 孔
+G	3	web	"圆环" 非同心圆 NURBS 等几何分析 有理参数化 孔洞 四片 内圆 外圆
+G	4	web	"NURBS" "相切" 奇异点 曲面裁剪 等几何分析 修剪单元 孔洞 分解
+G	5	web	"rational spline" decomposition "continuity" homogeneous jump order quotient derivatives automated detection smoothness NURBS knot removal C k continuity
+G	6	web	"annulus" "eccentric" "four patches" NURBS isogeometric ring inner circle outer ruled geometry parametrization annular cavity
+G	7	web	"trimmed" quadrangulation "curved" "non-degenerate" tensor product surface parametric transformation holes singular quadrilaterals NURBS CAD curvilinear domains injective quadrilateral decomposition
+H	1	web	"rational" continuous conic arcs C1 "circle" rational B-spline parametrization explicit "C1" rational quadratic homogeneous NURBS circle parametrizations
+H	2	web	piecewise rational parameterization of a circle C1 homogeneous control points speed splines normalized rational quartic NURBS continuous full circle Farin Hohmeyer
+H	3	web	"annular" "ruled surfaces" NURBS planar domain parameterization eccentric annulus lofting concentric circles interpolating theta industrial CAGD curved domains
+H	4	web	"knot lines" "singular" "untrimming" parameterization tangential contact tangent Jacobian cannot avoid boundary degeneracy iso curves vertices Israel CAD algorithm 2024 2025
+H	5	web	"untrimming" "tangential" "degenerate" trimmed NURBS singular corner curved quadrilateral cells Taylor forbidden tangencies isogeometric analysis fitted boundary holes
+H	6	web	bivariate tensor splines local power basis multiple knots recovery truncated power polynomial basis everywhere knot difference Marsden de Boor B-spline truncated power
+H	7	web	parameterization planar domains holes curved boundary high order trimmed spline surfaces Jacobian singular points angle zero cusp curved finite element cannot be regular conversion trimmed geometry
+I	1	web	"tangential" "trimmed elements" NURBS touching knot line zero angle trimmed element degeneracies isoparametric decomposition cusp regular reparameterization cut cells boundary tangencies
+I	2	web	"singular" "untrimming" surfaces decomposition CAGD parametric trimmed surfaces regularity tangent points singularity-free subdivision untrim NURBS holes lower bound
+I	3	web	"tangency" "knot line" trimmed surfaces "singular" spline B-Rep tensor product regular parameterization CAD conversion exact patches
+I	4	web	"trimmed" "tangent" "knot line" decomposition element singular corner regular cut element curved trimming edge isogeometric quadrature
+I	5	web	"cusp" "trimming" "untrimmed" CAD parametric surface analytic continuation singular patches untrimming Jacobian topology NURBS theorem
+I	6	web	multipatch regular rational parametrization domains cusps tangent boundary non-Lipschitz exact quadrangulation singular zero opening corners rank 2
+I	7	web	isogeometric exact reparameterization trimmed geometries quadrature splitting components reparametrization mapping single element curves arrangement high order guarantees diagonal tangent Marussig Antolin
+J	1	web	"rational quartic" "circle" C1 B-spline homogeneous Pythagorean rational control points quadrant rational numbers periodic exact circle CAGD
+J	2	web	periodic C1 rational B-spline curves "circle" "homogeneous" quartic geometric rational coefficients full circle rational numbers half angle four quadrants
+J	3	web	"annulus" "eccentric" NURBS parameterization rational Bézier "positive" C1 weights exact computational domain concentric fluid mapping
+J	4	web	"untrimming" "singularities" boundary knot line impossibility cusp reparametrization tangent surfaces analytic parameterization impossibility non singular partition trimmed spline
+J	5	web	"regular" "cusp" curved quadrilateral mesh "zero angle" singular jacobian exact represent CAD quadrangulation curved elements isogeometric analysis

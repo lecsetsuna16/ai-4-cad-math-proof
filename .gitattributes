@@ -41,3 +41,6 @@ proofs/*5[1-4].lean whitespace=-blank-at-eol
 # R55-R65 manifests cover the original file bytes.
 checks/r5[5-9]/** -text whitespace=-blank-at-eol,-blank-at-eof
 checks/r6[0-5]/** -text whitespace=-blank-at-eol,-blank-at-eof
+
+# F5 byte-exact synthetic fixtures and replay materials.
+fusion/f5/** -text whitespace=-blank-at-eol,-blank-at-eof

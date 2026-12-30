@@ -1,0 +1,20 @@
+PASS manifest 115
+PASS independent checks 40 [2074, 4716, 4473] seconds 25.871
+rejected: missing hole
+rejected: one edge reversed
+rejected: move shared trim vertex
+rejected: reverse radial chart
+rejected: changed original positive weight
+rejected: omitted nonempty span
+rejected: false denominator bound
+rejected: change order of tangency
+rejected: false zero chord error
+rejected: overwrite exact radical
+rejected: change homogeneous control
+rejected: substitution of a complete source and record
+PASS fixture-specific regression guards
+F4 corrected CLI 0 pass sufficient
+F4 corrected CLI 1 pass atlas
+F4 corrected CLI 2 unknown no_path_or_state_limit
+PASS implicit four-band CLI round trips: shear, diamond, diamondW
+F5 PASS 40 CLI conversions + demo + receiver + legacy, identical inputs/outputs, ledger and SVG. seconds 54.613

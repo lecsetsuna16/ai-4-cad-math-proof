@@ -6,6 +6,12 @@
 
 [第 31–38 轮导读](papers/Guide-31-38.zh.md) · [第 38 轮先例](papers/Prior-art-38.zh.md) · [第 24–30 轮导读](papers/Guide-24-30.zh.md) · [第 30 轮先例与复核](papers/Prior-art-30.zh.md) · [第 15–22 轮导读](papers/Guide-15-22.zh.md) · [第 1–14 轮导读与勘误](papers/GUIDE.zh.md) · [English audit guide](AUDIT.md) · [定理索引](DECLARATIONS.md) · [验证记录](evidence/axioms.jsonl)
 
+## F5 · 修剪有理曲面的可证转换与相切障碍
+
+[复算入口](fusion/f5/README.md) · [原稿](fusion/f5/Research-F5.md) · [独立审计与补充证明](fusion/f5/audit/Audit.md) · [适用范围](fusion/f5/Open-F5.md)
+
+独立于下列六十五轮编号的专题。给出原生底面提取、指定圆环的精确分片和相切反例。反例要求精确覆盖同一曲面，有限张解析图在闭域处处满秩。另附 40 组合成算例、默认分带接收器修复、独立复算和降低同步四图次数的备选构造。本专题单独运行，不计入下方主线的索引与验证数。
+
 ## 第 55–65 轮 · 全部固定次数的奇偶配对与六次最优密度
 
 [十一轮导读](papers/Guide-55-65.zh.md) · [第 65 轮短报](papers/Note-65.md) · [证明](papers/Research-65.md) · [独立复核和文献对照](papers/Prior-art-65.zh.md) · [独立程序](checks/audit65/README.md) · [适用边界](papers/Open-65.md)

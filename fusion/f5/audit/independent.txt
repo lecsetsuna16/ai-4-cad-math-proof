@@ -1,0 +1,2 @@
+Tangent: two graph identities, arc loci and 36 cusp points PASS
+PASS inputs, blocks, polar vectors, jump comparisons, atlas identities: 40 140 2074 142 4716
